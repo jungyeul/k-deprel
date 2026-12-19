@@ -76,6 +76,8 @@ def evidence(e):
   for d in ds[:3]:
    out+='<li>'+esc(d['lemma'])+' · '+esc({'entry_with_frames':'항목·문형 있음','entry_without_frames':'항목 있음·문형 미기재','predicate_absent':'입력 사전에 항목 없음'}.get(d.get('status'),d.get('status','')))
    fs=d.get('example_frames',[])
+   selected=ev.get('separated_marker_revision',{}).get('selected_frame_evidence',[])
+   if selected:fs=[f for f in selected if f['frame_id'].split(':')[1]==d['lemma']] or fs
    # Prefer attested constructional frames over an unrelated first lexical sense.
    pool=FRAME_CONTEXT.get(d['lemma'],[])
    if d['lemma'] in {'오다','있다','싶다'} and (e['relation']=='ccomp' or 'aux' in ev.get('rule','')):fs=[f for f in pool if 'aux' in f['pattern']] or fs
@@ -93,6 +95,7 @@ def evidence(e):
    for q in v.get('stdict_references',[]):
     for r in q.get('references',[]):
      if r['word_no'] not in {x['word_no'] for x in refs}:refs.append(r)
+ refs.sort(key=lambda r:r['word_no'] not in {421619,473314,421558,100481})
  if refs:out+='<p>실제 확인한 표준국어대사전 항목: '+', '.join('<a href="'+esc(r['url'])+'">'+esc(r['headword'])+'</a>' for r in refs[:5])+'. 동음이의 항목 조회와 해당 어의 확정은 구별합니다.</p>'
  if ev.get('reason'):out+='<p class="metadata">문장별 근거: '+esc(ev['reason'])+'</p>'
  return out+'</details>'
@@ -145,11 +148,12 @@ def relation_page(label):
  page(r['file'],label+' · '+r['name'],body)
 
 DIFFERENCES=[
+ ('case','일반 격조사와 명사 서술 보어 표지','case',['302002-s00029-t8','310004-s00001-t8']),
  ('aux','보조용언의 작용 범위와 복합체의 대표','aux',['303002-s00031-t5',PENN['extra_constructions'].get('aux-spaced')]),
  ('conj','대등접속과 마지막 접속항','conj',['302005-s00004-t1','306003-s00020-t5']),
  ('mark','분리 인용 표지와 내용절','mark',['302002-s00014-t10']),
- ('xcomp','명명·평가와 이차 서술','xcomp',['307000-s00013-t27']),
- ('nmod','이름·제목 수식의 중개','nmod',['303006-s00030-t17']),
+ ('xcomp','명명·평가와 이차 서술','xcomp',['302002-s00029-t8','307000-s00013-t27']),
+ ('nmod','이름·제목 수식의 중개','nmod',['303006-s00030-t17','306000-s00038-t13']),
  ('fixed','문법화된 기능 표현의 내부','fixed',['309009-s00030-t6']),
  ('flat','성명·호칭과 명칭의 대표','flat',['307010-s00024-t1','316009-s00001-t20']),
  ('iobj','수신자와 선택된 사격 논항','iobj',['307008-s00028-t2','320005-s00015-t4']),
@@ -161,6 +165,7 @@ def comparison():
  body+='<p>연구 예문과 Penn 예문은 서로 다른 문장입니다. 같은 문장의 두 주석처럼 취급하지 않습니다. 각 Penn 예문의 접힌 비교에는 원래 Penn UD의 실제 7·8열을 함께 제시합니다. 그것은 이전 지침 원칙을 자동 적용한 설명용 비교안과도 구별됩니다.</p>'
  rows='<div class="table-frame"><table><thead><tr><th>구성</th><th>이전 정의·연구</th><th>현재 채택</th></tr></thead><tbody>'
  brief={
+ 'case':('명사 핵 → 분리 격조사, case','일반 격조사 유지; 서술 보어·명칭 표지는 중개'),
  'aux':('본용언 → 보조용언, aux','마지막 보조용언 → 하위 서술, ccomp'),
  'conj':('첫 접속항 핵이 기본; 일부 연구는 후행 핵','마지막 접속항 대표, 원본 내부 경로 보존'),
  'mark':('내용 술어 → 표지, mark','외부 지배소 → 표지 → 내용 핵'),
@@ -221,7 +226,7 @@ def data_audit():
  body+=section('언어학적 판정의 범위','<p>세종사전의 있다 보조 문형은 선행 서술과의 구성 관계를 기술합니다. 주어가 생략되거나 선행 서술과 같은 주어로 해석된다는 사실만으로 xcomp의 필수 통제를 확정할 수 없습니다. 반대로 기존 xcomp가 기록됐다는 이유만으로 실제 통제 구문이라고 간주하지 않습니다.</p><ul>'+''.join('<li><code>'+esc(f['frame_id'])+'</code> · '+esc(f['pattern'])+'</li>' for f in AUDIT['sejong_frame_evidence'])+'</ul><p>아래 기존 xcomp 사례는 현행 규칙의 모범 예문으로 제시한 것이 아닙니다. 사전 어의·문형, 원본의 본용언·보조용언 범위, 기존 논항과 의미역을 대조할 자료 대응 점검 사례입니다. 1,090쌍 전체를 독립적으로 확인한 오류 건수로 해석하지 않습니다.</p>')
  body+=section('ccomp 기준이 적용된 실제 용례',article(PENN['extra_constructions']['aux-spaced']))
  body+=section('기존 xcomp의 대응 점검 용례',''.join(article(i) for i in AUDIT['review_examples']))
- body+=section('자료와 지침의 갱신 범위','<p>이번 지침 작성은 현재 자료의 HEAD·DEPREL·토큰·기존 의미역을 변경하지 않습니다. 보조용언의 정의와 ccomp 채택 기준은 본문에 기술하고 기존 xcomp 집합의 차이는 이 페이지에 공개합니다. 이후 자료를 고칠 때에는 사전과 원본에 따른 개별 판정과 변경 근거를 기록해야 합니다.</p><p><a href="resources/corpus-correspondence.json">집계·사전 항목과 예문 식별자</a> · '+tag('aux')+' · '+tag('ccomp')+' · '+tag('xcomp')+'</p>')
+ body+=section('자료와 지침의 갱신 범위','<p>이 보조용언 대응 점검은 현재 자료의 HEAD·DEPREL·토큰·기존 의미역을 변경하지 않습니다. 보조용언의 정의와 ccomp 채택 기준은 본문에 기술하고 기존 xcomp 집합의 차이는 이 페이지에 공개합니다. 이후 자료를 고칠 때에는 사전과 원본에 따른 개별 판정과 변경 근거를 기록해야 합니다.</p><p><a href="resources/corpus-correspondence.json">집계·사전 항목과 예문 식별자</a> · '+tag('aux')+' · '+tag('ccomp')+' · '+tag('xcomp')+'</p>')
  page('data-audit.html','지침과 적용 자료의 대응',body)
 
 FRAME_CONTEXT=load('dictionary-context.json') if (ROOT/'resources/dictionary-context.json').exists() else {}

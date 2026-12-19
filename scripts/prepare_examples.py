@@ -39,15 +39,16 @@ def previous(source):
  print(json.dumps({'previous_relations':len(data),'research_examples':sum(x['research_examples'] for x in data),'preserved_diagrams':len(diagrams)},ensure_ascii=False))
 
 PREFERRED={
- 'ccomp':[('302002.fid.utf8-s00014',10),('303002.fid.utf8-s00031',5)],
- 'xcomp':[('307000.fid.utf8-s00013',27)],'conj':[('302005.fid.utf8-s00004',1),('306003.fid.utf8-s00020',5)],
+ 'ccomp':[('302002.fid.utf8-s00014',10),('303002.fid.utf8-s00031',5),('306006.fid.utf8-s00005',19)],
+ 'xcomp':[('307000.fid.utf8-s00013',27),('302002.fid.utf8-s00029',8)],'conj':[('302005.fid.utf8-s00004',1),('306003.fid.utf8-s00020',5)],
  'punct':[('302005.fid.utf8-s00004',4),('303002.fid.utf8-s00031',7),('302002.fid.utf8-s00014',5)],
- 'nmod':[('303006.fid.utf8-s00030',17),('308009.fid.utf8-s00019',1)],'flat':[('307010.fid.utf8-s00024',1),('316009.fid.utf8-s00001',20)],
+ 'nmod':[('303006.fid.utf8-s00030',17),('308009.fid.utf8-s00019',1),('306000.fid.utf8-s00038',13)],'flat':[('307010.fid.utf8-s00024',1),('316009.fid.utf8-s00001',20)],
  'root':[('303002.fid.utf8-s00031',6)],'det':[('316009.fid.utf8-s00001',21),('307010.fid.utf8-s00024',3)],'fixed':[('309009.fid.utf8-s00030',6)],'advcl':[('303001.fid.utf8-s00002',7)],
  'acl:relcl':[('306010.fid.utf8-s00043',3)],'case':[('310004.fid.utf8-s00001',8)],'amod':[('307009.fid.utf8-s00043',5)],'compound':[('310002.fid.utf8-s00022',3)],
  'orphan':[('303003.fid.utf8-s00031',4)],'iobj':[('307008.fid.utf8-s00028',2)],'obl:arg':[('320005.fid.utf8-s00015',4),('320008.fid.utf8-s00041',15)],
  'appos':[('316009.fid.utf8-s00001',24)]}
 BUNDLES={
+ ('302002.fid.utf8-s00029',8):[7,8,9,10],('306006.fid.utf8-s00005',19):[19,21],('306000.fid.utf8-s00038',13):[13,35],
  ('302002.fid.utf8-s00014',10):[5,9,10,11,12,14],('302002.fid.utf8-s00014',5):[5,9,10,11,12,14],
  ('303002.fid.utf8-s00031',5):[4,5,6,7],('303002.fid.utf8-s00031',6):[4,5,6,7],('303002.fid.utf8-s00031',7):[4,5,6,7],
  ('302005.fid.utf8-s00004',1):[1,2,3,4,5],('302005.fid.utf8-s00004',4):[1,2,3,4,5],
@@ -58,7 +59,7 @@ BUNDLES={
 def portable(e):
  keep=['source_sent_id','sent_id','split','token_id','form','head','head_form','proposed_deprel','rule','group','reason','dictionary','dictionary_case_bindings','constituency','propbank','native_analysis','head_native_analysis','predicate_lookup_status']
  z={k:e[k] for k in keep if k in e}
- for typ in ['open_head_rejudgment','residual_rejudgment','quotation_rejudgment','auxiliary_rejudgment','recipient_rejudgment','auxiliary_policy_adoption']:
+ for typ in ['separated_marker_revision','open_head_rejudgment','residual_rejudgment','quotation_rejudgment','auxiliary_rejudgment','recipient_rejudgment','auxiliary_policy_adoption']:
   if not e.get(typ):continue
   p=e[typ];z[typ]={k:p[k] for k in ['dictionary_frame_status','governing_dictionary','inner_dictionary','direct_head_dictionary','original_span','original_category','selected_frame_evidence','lookup_normalizations'] if k in p}
   refs=[]
@@ -110,7 +111,7 @@ def penn(source):
 def dictionary_context(source):
  import sqlite3
  db=sqlite3.connect('file:'+str(source.resolve())+'?mode=ro',uri=True);out={}
- for lemma in ['오다','있다','싶다','설명하다','규정하다','권하다','시키다','위하다']:
+ for lemma in ['오다','있다','싶다','설명하다','규정하다','권하다','시키다','위하다','보다','알려지다']:
   out[lemma]=[{'frame_id':f,'pattern':p,'semantic_class':s} for f,p,s in db.execute('select frame_id,pattern,sem_class from frames where lemma=?',(lemma,))]
  db.close();(ROOT/'resources/dictionary-context.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':
