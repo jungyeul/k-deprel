@@ -1,0 +1,246 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>nsubj · 명사류 주어 | 다시 다시 쓰는 한국어 UD 주석 지침</title><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#main">본문으로 건너뛰기</a><header class="mast"><nav class="shell" aria-label="주 메뉴"><a class="brand" href="index.html">다시 다시 쓰는 한국어 UD 주석 지침</a><div class="nav-links"><a href="index.html#relations">관계 색인</a><a href="principles.html">주석 원칙</a><a href="comparison.html">이전 지침과의 비교</a><a href="data-audit.html">자료 대응</a><a href="sources.html">자료와 출처</a></div></nav></header><main id="main" class="reading"><a class="breadcrumb" href="index.html#relations">← 의존 관계 색인</a><h1 class="relation-title"><code>nsubj</code><span>명사류 주어</span></h1><p class="english" lang="en">nominal subject</p><p class="definition">술어가 서술하는 상태·사건의 통사적 주어인 명사류를 그 술어에 연결한다.</p><section class="section"><h2>적용과 구별</h2><ul class="criteria"><li>명사구의 격과 술어의 문형, 원본의 주어 범위를 함께 확인한다. 은/는은 화제 표지이므로 그것만으로 주어를 결정하지 않는다. 주어 기능을 수행하는 화제 명사구에는 nsubj를 사용한다.</li><li>행위자라는 의미역만으로 주어를 확정하지 않는다. 피동문의 대상·경험자도 통사적 주어일 수 있다. 현재 Penn 자료의 피동 주어에는 기본 nsubj가 기록되며 nsubj:pass를 별도로 쓰지 않았다.</li><li>본용언의 논항은 그 본용언의 선택 영역에 둔다. 후행 보조용언이 복합체의 대표 핵이더라도 주어를 일괄 이동하지 않는다.</li></ul></section><section class="section"><h2>이전 지침과의 관계</h2><p class="previous-definition"><strong>이전 정의</strong> 절에서 통사적 주어로 기능하는 명사류를 술어의 핵에 연결한다. 주어절은 csubj로 분석한다.</p><p>핵심 관계 구분을 유지하며 새로운 공통 핵·토큰·범위 기준에 따라 적용합니다.</p><p class="metadata"><a href="https://jungyeul.github.io/k-ud-deprel/nsubj.html">이전 지침의 원문</a> · 연구별 출처와 차이는 아래에 보존합니다.</p></section><section class="section"><h2>현재 Penn 용례</h2><p>현재 Penn 전체 자료에서 실제 <code>nsubj</code>가 기록된 토큰은 11,642개입니다. 한 건은 이 관계를 갖는 의존소 한 행입니다.</p><article class="penn-example"><h3>거부했다_4 → 피아트측은_2 <code>nsubj</code></h3><p class="sentence">반면 피아트측은 논평을 거부했다.</p><p class="metadata"><code>302003.fid.utf8-s00057</code> · penn-train-s150 · train</p><figure class="dependency-figure current-figure" tabindex="0"><div class="diagram-scroll"><img class="dependency-diagram penn-diagram compact-diagram" src="assets/penn/302003-s00057-t2-current.svg" alt="현재 Penn 분석 · 11·12열" loading="lazy"></div><figcaption>현재 Penn 분석 · 11·12열 · 발췌 토큰 2–4 · <a href="assets/penn/302003-s00057-t2-current.svg" download>SVG 저장</a></figcaption></figure><ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>거부했다_4</span><span class="arrow">→</span><span>피아트측은_2</span></li></ul><details class="evidence"><summary>사전 문형·원본 구구조·기존 의미역 근거</summary><p>아래는 해당 용례에서 조회한 가능한 문형입니다. 어의의 유일 확정과 관계표지의 판정은 구별합니다.</p><ul><li>거부하다 · 항목·문형 있음<ul><li><code>vv:거부하다:1.1.1.1</code> · X=N0-이 Z=N2-에|에게 Y=N1-을 V</li><li><code>vv:거부하다:1.2.1.1</code> · X=N0-이 Y=N1-을 V</li></ul></li></ul><p>Penn 원본 범위: NP-SBJ · 토큰 [2]</p><p>기존 PropBank: keo-pu.01 A0 · 역할 번호를 문법 관계로 자동 치환하지 않습니다.</p><p class="metadata">문장별 근거: 현행 구구조의 명사구 주어가 현재 술어에 연결된다. 은/는이나 PropBank A0만으로 판정하지 않는다.</p></details></article></section><section class="section" aria-labelledby="research-examples"><p class="prior-label">이전 연구의 원래 분석을 보존한 인용 예문입니다. 현재 지침으로 다시 주석한 그림이 아닙니다.</p><h2 id="research-examples">이전 연구의 한국어 예문</h2>
+<p class="diagram-key">화살표는 핵에서 의존소를 향합니다. 그림에는 이 페이지에서 다루는 관계를 표시합니다.</p>
+<div class="example-group"><h3>서샛별 외 2019<small>한국어 적용 제안 및 도입 예시</small></h3><ul class="example-list"><li class="example">
+<p class="sentence">철수는 학교에 갔다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-001.svg" width="180" height="96" alt="nsubj: 갔다 → 철수는" loading="lazy">
+<figcaption><a href="assets/research/nsubj-001.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>갔다</span><span class="arrow">→</span><span>철수는</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 105쪽 (32)</p>
+</li><li class="example">
+<p class="sentence">철수가 학교에 갔어.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-002.svg" width="180" height="96" alt="nsubj: 갔어 → 철수가" loading="lazy">
+<figcaption><a href="assets/research/nsubj-002.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>갔어</span><span class="arrow">→</span><span>철수가</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 103쪽 (30가)</p>
+</li><li class="example">
+<p class="sentence">철수는 학교를 갔어.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-003.svg" width="180" height="96" alt="nsubj: 갔어 → 철수는" loading="lazy">
+<figcaption><a href="assets/research/nsubj-003.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>갔어</span><span class="arrow">→</span><span>철수는</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 103쪽 (30나)</p>
+</li><li class="example">
+<p class="sentence">철수도 학교로 갔어.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-004.svg" width="180" height="96" alt="nsubj: 갔어 → 철수도" loading="lazy">
+<figcaption><a href="assets/research/nsubj-004.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>갔어</span><span class="arrow">→</span><span>철수도</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 103쪽 (30다)</p>
+</li><li class="example">
+<p class="sentence">철수 학교 갔어.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-005.svg" width="150" height="96" alt="nsubj: 갔어 → 철수" loading="lazy">
+<figcaption><a href="assets/research/nsubj-005.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>갔어</span><span class="arrow">→</span><span>철수</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 103쪽 (30라)</p>
+</li><li class="example">
+<p class="sentence">코끼리가 코가 크다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-006.svg" width="212" height="83" alt="nsubj: 크다 → 코가" loading="lazy">
+<figcaption><a href="assets/research/nsubj-006.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>크다</span><span class="arrow">→</span><span>코가</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 108쪽 (41가)</p>
+</li><li class="example">
+<p class="sentence">학생 세 명이 왔다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-007.svg" width="171" height="96" alt="nsubj: 왔다 → 학생" loading="lazy">
+<figcaption><a href="assets/research/nsubj-007.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>왔다</span><span class="arrow">→</span><span>학생</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 111쪽 (53가)</p>
+</li><li class="example">
+<p class="sentence">세 명의 학생이 왔다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-008.svg" width="210" height="83" alt="nsubj: 왔다 → 학생이" loading="lazy">
+<figcaption><a href="assets/research/nsubj-008.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>왔다</span><span class="arrow">→</span><span>학생이</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 111쪽 (53나)</p>
+</li><li class="example">
+<p class="sentence">세 학생이 왔다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-009.svg" width="175" height="83" alt="nsubj: 왔다 → 학생이" loading="lazy">
+<figcaption><a href="assets/research/nsubj-009.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>왔다</span><span class="arrow">→</span><span>학생이</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 111쪽 (53다)</p>
+</li><li class="example">
+<p class="sentence">학생 셋이 왔다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-010.svg" width="150" height="96" alt="nsubj: 왔다 → 학생" loading="lazy">
+<figcaption><a href="assets/research/nsubj-010.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>왔다</span><span class="arrow">→</span><span>학생</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 111쪽 (53라)</p>
+</li><li class="example">
+<p class="sentence">세 명이 왔다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-011.svg" width="168" height="83" alt="nsubj: 왔다 → 명이" loading="lazy">
+<figcaption><a href="assets/research/nsubj-011.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>왔다</span><span class="arrow">→</span><span>명이</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 111쪽 (53마)</p><p class="metadata">내용 명사가 없으므로 분류사가 핵이다.</p>
+</li><li class="example">
+<p class="sentence">셋이 왔다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-012.svg" width="146" height="83" alt="nsubj: 왔다 → 셋이" loading="lazy">
+<figcaption><a href="assets/research/nsubj-012.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>왔다</span><span class="arrow">→</span><span>셋이</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 111쪽 (53바)</p>
+</li><li class="example">
+<p class="sentence">학생이 (어제) 세 명 왔다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-013.svg" width="244" height="96" alt="nsubj: 왔다 → 학생이" loading="lazy">
+<figcaption><a href="assets/research/nsubj-013.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>왔다</span><span class="arrow">→</span><span>학생이</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 111쪽 (54가)</p><p class="metadata">유동 양화사.</p>
+</li><li class="example">
+<p class="sentence">학생이 (어제) 세 명이 왔다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-014.svg" width="260" height="96" alt="nsubj: 왔다 → 학생이" loading="lazy">
+<figcaption><a href="assets/research/nsubj-014.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>왔다</span><span class="arrow">→</span><span>학생이</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 111쪽 (54나)</p><p class="metadata">유동 양화사.</p>
+</li></ul></div><div class="example-group"><h3>이찬영 외 2019<small>논문 주석 예시 및 인용 말뭉치</small></h3><ul class="example-list"><li class="example">
+<p class="sentence">증거보존, 성병-임신방지를 위한 조치, 정신적 후유증 치료가 피해자에게 가장 먼저 필요한 조치.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-015.svg" width="736" height="96" alt="nsubj: 조치. → 치료가" loading="lazy">
+<figcaption><a href="assets/research/nsubj-015.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>조치.</span><span class="arrow">→</span><span>치료가</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.20988/lfp.2019.47..141">이찬영 외 2019</a> · 155쪽 그림 2, 문장 1349</p>
+</li><li class="example">
+<p class="sentence">한 일본잡지의 보도에 따르면 그는 10년전 의대생이었던 장남을 돌연사로 잃었다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-016.svg" width="593" height="96" alt="nsubj: 잃었다. → 그는" loading="lazy">
+<figcaption><a href="assets/research/nsubj-016.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>잃었다.</span><span class="arrow">→</span><span>그는</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.20988/lfp.2019.47..141">이찬영 외 2019</a> · 159–160쪽 그림 3, 문장 189</p>
+</li><li class="example">
+<p class="sentence">새우젓 배 얘기는 너무도 엉뚱했다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-017.svg" width="273" height="96" alt="nsubj: 엉뚱했다. → 얘기는" loading="lazy">
+<figcaption><a href="assets/research/nsubj-017.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>엉뚱했다.</span><span class="arrow">→</span><span>얘기는</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.20988/lfp.2019.47..141">이찬영 외 2019</a> · 161쪽 그림 4, 문장 58492</p>
+</li><li class="example">
+<p class="sentence">제일 가까운 스타벅스가 어디 있지</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-018.svg" width="268" height="96" alt="nsubj: 있지 → 스타벅스가" loading="lazy">
+<figcaption><a href="assets/research/nsubj-018.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>있지</span><span class="arrow">→</span><span>스타벅스가</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.20988/lfp.2019.47..141">이찬영 외 2019</a> · 163쪽 그림 5, GKT 인용</p><p class="metadata">논문이 소개한 기존 말뭉치의 표기이다.</p>
+</li></ul></div><div class="example-group"><h3>Han 외 2020<small>한일 비교의 한국어 관계 분석</small></h3><ul class="example-list"><li class="example">
+<p class="sentence">존은 메리를 좋아한다</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-019.svg" width="181" height="96" alt="nsubj: 좋아한다 → 존은" loading="lazy">
+<figcaption><a href="assets/research/nsubj-019.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>좋아한다</span><span class="arrow">→</span><span>존은</span></li></ul>
+</details>
+<p class="metadata"><a href="https://aclanthology.org/2020.udw-1.12/">Han 외 2020</a> · 105쪽 그림 2</p><p class="metadata">한국어 그림에서 ‘은’은 ‘존은’에 붙어 있다. 이 그림의 case 화살표는 일본어 분석에 있다.</p>
+</li></ul></div><div class="example-group"><h3>박혜진 외 2018<small>형태 주석 보충 자료</small></h3><ul class="example-list"><li class="example">
+<p class="sentence">패턴인식은 감각등록기 내에 머무르고 있는 정보와 장기기억 사이에서 발생하는 복잡한 상호작용이다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nsubj-020.svg" width="740" height="75" alt="nsubj: 핵 미표기 → 패턴인식은" loading="lazy">
+<figcaption><a href="assets/research/nsubj-020.svg" download>SVG 저장</a></figcaption>
+</figure>
+<p class="diagram-note">원문에 핵이 명시되지 않아 연결선을 표시하지 않았습니다.</p>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>핵 미표기</span><span class="arrow">→</span><span>패턴인식은</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.22.3.4">박혜진 외 2018</a> · 78쪽 (2ㄱ)</p><p class="metadata">본문은 두 의존소의 관계 이름을 명시한다. 핵의 표면형은 명시하지 않았다.</p>
+</li></ul></div>
+
+</section><section class="section"><h2>이전 연구의 적용 논의</h2><div class="previous-note"><h2>한국어 적용</h2><p>서샛별 외는 조사 자체보다 술어의 격틀과 통사 기능을 기준으로 삼는다(103쪽). §3.2에서는 피동 주어도 <code>nsubj</code>로 처리한다(105쪽). 도입부 한국어 그림의 <a class="tag" href="nsubj-pass.html"><code>nsubj:pass</code></a>는 그 제안과 구분한다(93쪽).</p></div></section><section class="section"><h2>함께 볼 관계</h2><p class="related"><a class="tag" href="csubj.html"><code>csubj</code></a> · <a class="tag" href="obj.html"><code>obj</code></a> · <a class="tag" href="obl-arg.html"><code>obl:arg</code></a> · <a class="tag" href="dislocated.html"><code>dislocated</code></a></p></section></main><footer><div class="shell">화살표는 핵 → 의존소입니다. 연구 예문은 원래 분석을 보존하고 Penn 예문은 현재 HEAD·DEPREL을 표시합니다. <a href="https://jungyeul.github.io/k-ud-deprel/">이전 지침</a> · <a href="https://github.com/jungyeul/k-deprel">GitHub 저장소</a> · <a href="https://universaldependencies.org/u/dep/index.html">Universal Dependencies</a></div></footer></body></html>

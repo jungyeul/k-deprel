@@ -1,0 +1,101 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>nmod · 명사 수식어 | 다시 다시 쓰는 한국어 UD 주석 지침</title><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#main">본문으로 건너뛰기</a><header class="mast"><nav class="shell" aria-label="주 메뉴"><a class="brand" href="index.html">다시 다시 쓰는 한국어 UD 주석 지침</a><div class="nav-links"><a href="index.html#relations">관계 색인</a><a href="principles.html">주석 원칙</a><a href="comparison.html">이전 지침과의 비교</a><a href="data-audit.html">자료 대응</a><a href="sources.html">자료와 출처</a></div></nav></header><main id="main" class="reading"><a class="breadcrumb" href="index.html#relations">← 의존 관계 색인</a><h1 class="relation-title"><code>nmod</code><span>명사 수식어</span></h1><p class="english" lang="en">nominal modifier</p><p class="definition">명사류 사이의 관형·소속 관계 또는 분리 표지가 중개하는 명칭 수식을 나타낸다.</p><section class="section"><h2>적용과 구별</h2><ul class="criteria"><li>의로 표시된 명사구, 국가·기관의 소속, 대상 명사의 범위를 원본에서 확인한다. 명사류라는 공통점만으로 병렬·동격·수량·생략 관계를 nmod로 채우지 않는다.</li><li>이름을 → 라는 → 쿨리오처럼 분리 표지가 명칭과 뒤 명사의 관계를 매개하면 내부 명칭을 nmod로 연결한다. 이것은 현행 기능핵을 통한 명사 관계 표기이며 보편 UD의 직접 내용어 연결과 구별된다.</li><li>인명 자체의 flat, 소속 기관의 nmod, 약칭의 appos, 수량의 nummod를 구별한다.</li></ul></section><section class="section"><h2>이전 지침과의 관계</h2><p class="previous-definition"><strong>이전 정의</strong> 명사류를 꾸미는 명사류를 피수식 명사류의 핵에 연결한다. 술어에 붙는 비핵심 명사류는 obl의 대상이다.</p><p>일반 관형 명사 관계는 유지한다. 이름·제목 수식의 분리 표지를 핵으로 삼는 범위에서만 명칭과 외부 명사 사이에 중개 경로가 생긴다.</p><p><a href="comparison.html#nmod">구성과 예문의 비교 보기</a></p><p class="metadata"><a href="https://jungyeul.github.io/k-ud-deprel/nmod.html">이전 지침의 원문</a> · 연구별 출처와 차이는 아래에 보존합니다.</p></section><section class="section"><h2>현재 Penn 용례</h2><p>현재 Penn 전체 자료에서 실제 <code>nmod</code>가 기록된 토큰은 15,743개입니다. 한 건은 이 관계를 갖는 의존소 한 행입니다.</p><article class="penn-example"><h3>라는_19 → 쿨리오_17 <code>nmod</code></h3><p class="sentence">미국 로스앤젤레스 경찰은 야후, 아마존 등 유명 인터넷 사이트의 해킹 용의자 중 하나로 지목된 `쿨리오&#x27;라는 인터넷 이름을 사용하는 10 대 해커를 신문했다고 2 일 밝혔다.</p><p class="metadata"><code>303006.fid.utf8-s00030</code> · penn-train-s512 · train</p><figure class="dependency-figure current-figure" tabindex="0"><div class="diagram-scroll"><img class="dependency-diagram penn-diagram compact-diagram" src="assets/penn/303006-s00030-t17-current.svg" alt="현재 Penn 분석 · 11·12열" loading="lazy"></div><figcaption>현재 Penn 분석 · 11·12열 · 발췌 토큰 17–21 · <a href="assets/penn/303006-s00030-t17-current.svg" download>SVG 저장</a></figcaption></figure><ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nmod</code><span>라는_19</span><span class="arrow">→</span><span>쿨리오_17</span></li><li class="edge"><code>nmod</code><span>이름을_21</span><span class="arrow">→</span><span>라는_19</span></li></ul><details class="original"><summary>같은 문장의 원래 Penn UD 주석과 비교</summary><p>이전 지침을 자동 적용한 가상 분석이 아니라, 원래 Penn 자료의 실제 HEAD·DEPREL입니다.</p><figure class="dependency-figure current-figure" tabindex="0"><div class="diagram-scroll"><img class="dependency-diagram penn-diagram compact-diagram" src="assets/penn/303006-s00030-t17-original.svg" alt="원래 Penn UD 주석 · 7·8열" loading="lazy"></div><figcaption>원래 Penn UD 주석 · 7·8열 · 발췌 토큰 17–21 · <a href="assets/penn/303006-s00030-t17-original.svg" download>SVG 저장</a></figcaption></figure><div class="table-frame"><table class="arc-table"><thead><tr><th>토큰</th><th>원래 HEAD·관계</th><th>현재 HEAD·관계</th></tr></thead><tbody><tr><th>쿨리오_17</th><td>이름을_21<br><code>acl</code></td><td>라는_19<br><code>nmod</code></td></tr><tr><th>라는_19</th><td>쿨리오_17<br><code>goeswith</code></td><td>이름을_21<br><code>nmod</code></td></tr></tbody></table></div></details><details class="evidence"><summary>사전 문형·원본 구구조·기존 의미역 근거</summary><p>아래는 해당 용례에서 조회한 가능한 문형입니다. 어의의 유일 확정과 관계표지의 판정은 구별합니다.</p><ul><li>사용하다 · 항목·문형 있음<ul><li><code>vv:사용하다:1.1.1.1</code> · X=N0-이 Z=N2-에 Y=N1-을 V</li></ul></li></ul><p>Penn 원본 범위: @20 · 토큰 [17]</p><p class="metadata">문장별 근거: 원본은 이름·제목을 포함하는 명사 수식 구성이다. 현재 인용 표지가 명사구를 대표하는 방향을 유지하여 내부 이름 핵을 nmod로 연결한다. 표지를 명사로 재태깅하거나 이름 전체를 절로 만들지 않는다.</p></details></article><article class="penn-example"><h3>재산은_3 → 빌게이츠의_1 <code>nmod</code></h3><p class="sentence">빌게이츠의 총 재산은 820 억달러.</p><p class="metadata"><code>308009.fid.utf8-s00019</code> · penn-dev-s133 · dev</p><figure class="dependency-figure current-figure" tabindex="0"><div class="diagram-scroll"><img class="dependency-diagram penn-diagram compact-diagram" src="assets/penn/308009-s00019-t1-current.svg" alt="현재 Penn 분석 · 11·12열" loading="lazy"></div><figcaption>현재 Penn 분석 · 11·12열 · 발췌 토큰 1–3 · <a href="assets/penn/308009-s00019-t1-current.svg" download>SVG 저장</a></figcaption></figure><ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nmod</code><span>재산은_3</span><span class="arrow">→</span><span>빌게이츠의_1</span></li></ul><details class="evidence"><summary>사전 문형·원본 구구조·기존 의미역 근거</summary><p>Penn 원본 범위: NP · 토큰 [1]</p><p class="metadata">문장별 근거: 의로 표시된 명사류 수식이 같은 명사구 내부의 명사류 핵에 연결된다.</p></details></article></section><section class="section" aria-labelledby="research-examples"><p class="prior-label">이전 연구의 원래 분석을 보존한 인용 예문입니다. 현재 지침으로 다시 주석한 그림이 아닙니다.</p><h2 id="research-examples">이전 연구의 한국어 예문</h2>
+<p class="diagram-key">화살표는 핵에서 의존소를 향합니다. 그림에는 이 페이지에서 다루는 관계를 표시합니다.</p>
+<div class="example-group"><h3>서샛별 외 2019<small>한국어 적용 제안 및 도입 예시</small></h3><ul class="example-list"><li class="example">
+<p class="sentence">두 사람은 약 두 시간 동안 이야기를 나누었다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nmod-001.svg" width="393" height="83" alt="nmod: 동안 → 시간" loading="lazy">
+<figcaption><a href="assets/research/nmod-001.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nmod</code><span>동안</span><span class="arrow">→</span><span>시간</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 108쪽 (43나)</p><p class="metadata">관계 표기의 ‘두’는 ‘두 시간’의 ‘두’이다.</p>
+</li><li class="example">
+<p class="sentence">프랑스의 세계적 디자이너</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nmod-002.svg" width="222" height="96" alt="nmod: 디자이너 → 프랑스의; nmod: 디자이너 → 세계적" loading="lazy">
+<figcaption><a href="assets/research/nmod-002.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nmod</code><span>디자이너</span><span class="arrow">→</span><span>프랑스의</span></li><li class="edge"><code>nmod</code><span>디자이너</span><span class="arrow">→</span><span>세계적</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 110쪽 (49)</p>
+</li><li class="example">
+<p class="sentence">만 원의 행복을 누렸다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nmod-003.svg" width="229" height="83" alt="nmod: 행복을 → 원의" loading="lazy">
+<figcaption><a href="assets/research/nmod-003.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nmod</code><span>행복을</span><span class="arrow">→</span><span>원의</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 111쪽 각주 39 (ㄴ)</p>
+</li><li class="example">
+<p class="sentence">한국대 국어 연구소</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nmod-004.svg" width="165" height="96" alt="nmod: 연구소 → 한국대" loading="lazy">
+<figcaption><a href="assets/research/nmod-004.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nmod</code><span>연구소</span><span class="arrow">→</span><span>한국대</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 114쪽 (65가)</p>
+</li><li class="example">
+<p class="sentence">오후 12시 1분</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nmod-005.svg" width="157" height="96" alt="nmod: 시 → 오후" loading="lazy">
+<figcaption><a href="assets/research/nmod-005.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nmod</code><span>시</span><span class="arrow">→</span><span>오후</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 115쪽 (69가), 각주 47</p><p class="metadata">관계 표기는 각주의 분절을 따른다.</p>
+</li></ul></div><div class="example-group"><h3>이찬영 외 2019<small>논문 주석 예시 및 인용 말뭉치</small></h3><ul class="example-list"><li class="example">
+<p class="sentence">프랑스의 세계적인 의상 디자이너</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nmod-006.svg" width="281" height="96" alt="nmod: 디자이너 → 프랑스의; nmod: 디자이너 → 의상" loading="lazy">
+<figcaption><a href="assets/research/nmod-006.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nmod</code><span>디자이너</span><span class="arrow">→</span><span>프랑스의</span></li><li class="edge"><code>nmod</code><span>디자이너</span><span class="arrow">→</span><span>의상</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.20988/lfp.2019.47..141">이찬영 외 2019</a> · 150쪽 그림 1 및 본문</p><p class="metadata">그림에 있는 문장의 일부이며, 본문의 명사구 표기를 따랐다.</p>
+</li><li class="example">
+<p class="sentence">광복 이후의 역사 및 정치</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nmod-007.svg" width="221" height="96" alt="nmod: 정치 → 역사" loading="lazy">
+<figcaption><a href="assets/research/nmod-007.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nmod</code><span>정치</span><span class="arrow">→</span><span>역사</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.20988/lfp.2019.47..141">이찬영 외 2019</a> · 162쪽 그림 4, 문장 20514</p>
+</li></ul></div><div class="example-group"><h3>한지윤 외 2018<small>한일 비교와 기존 주석 예시</small></h3><ul class="example-list"><li class="example">
+<p class="sentence">1969년 경영에서 은퇴하며 전문경영인에게 유한양행의 경영권을 인계하였다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/nmod-008.svg" width="576" height="96" alt="nmod: 은퇴하며 → 1969년" loading="lazy">
+<figcaption><a href="assets/research/nmod-008.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nmod</code><span>은퇴하며</span><span class="arrow">→</span><span>1969년</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.21049/ccs.2018.53..163">한지윤 외 2018</a> · 187쪽 표 7</p><p class="metadata">논문이 인용한 주석을 그대로 옮겼다. 표의 마지막 행은 표면형이 공란이고 XPOS가 SF여서 예문과 관계에 온점을 보충했다.</p>
+</li></ul></div>
+
+</section><section class="section"><h2>이전 연구의 적용 논의</h2><div class="previous-note"><h2>한국어 적용</h2><p>서샛별 외는 ‘프랑스의’, ‘세계적’을 ‘디자이너’에 연결한다(110쪽). 한지윤 외의 표 7은 술어 ‘은퇴하며’의 시간 표현에도 <code>nmod</code>를 기록한 기존 주석이다(187쪽).</p></div></section><section class="section"><h2>함께 볼 관계</h2><p class="related"><a class="tag" href="flat.html"><code>flat</code></a> · <a class="tag" href="appos.html"><code>appos</code></a> · <a class="tag" href="nummod.html"><code>nummod</code></a> · <a class="tag" href="mark.html"><code>mark</code></a></p></section></main><footer><div class="shell">화살표는 핵 → 의존소입니다. 연구 예문은 원래 분석을 보존하고 Penn 예문은 현재 HEAD·DEPREL을 표시합니다. <a href="https://jungyeul.github.io/k-ud-deprel/">이전 지침</a> · <a href="https://github.com/jungyeul/k-deprel">GitHub 저장소</a> · <a href="https://universaldependencies.org/u/dep/index.html">Universal Dependencies</a></div></footer></body></html>

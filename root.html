@@ -1,0 +1,101 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>root · 문장 최상위 핵 | 다시 다시 쓰는 한국어 UD 주석 지침</title><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#main">본문으로 건너뛰기</a><header class="mast"><nav class="shell" aria-label="주 메뉴"><a class="brand" href="index.html">다시 다시 쓰는 한국어 UD 주석 지침</a><div class="nav-links"><a href="index.html#relations">관계 색인</a><a href="principles.html">주석 원칙</a><a href="comparison.html">이전 지침과의 비교</a><a href="data-audit.html">자료 대응</a><a href="sources.html">자료와 출처</a></div></nav></header><main id="main" class="reading"><a class="breadcrumb" href="index.html#relations">← 의존 관계 색인</a><h1 class="relation-title"><code>root</code><span>문장 최상위 핵</span></h1><p class="english" lang="en">root</p><p class="definition">문장 전체의 현재 대표 핵을 가상의 ROOT에 연결한다. 그 토큰만 HEAD=0과 root를 갖는다.</p><section class="section"><h2>적용과 구별</h2><ul class="criteria"><li>어휘 술어·명사 술어·마지막 보조용언·접속 전체의 마지막 핵 가운데 문장 전체를 대표하는 실제 핵을 선택한다.</li><li>문장부호를 루트로 삼지 않는다. 실제 단편은 명시된 구조를 보존하고 root를 만들기 위해 빈 술어를 추가하지 않는다.</li><li>문장의 마지막 표면 토큰을 기계적으로 root로 삼지 않는다. 수식절·인용 내부 핵과 문장 전체의 핵은 다를 수 있다.</li></ul></section><section class="section"><h2>이전 지침과의 관계</h2><p class="previous-definition"><strong>이전 정의</strong> 문장 전체를 대표하는 하나의 토큰을 가상의 ROOT 노드에 연결한다.</p><p>문장당 하나의 루트라는 원칙은 같다. 보조·접속·인용의 핵을 재정의한 구성에서는 루트를 담당하는 실제 토큰이 달라질 수 있다.</p><p><a href="comparison.html#root">구성과 예문의 비교 보기</a></p><p class="metadata"><a href="https://jungyeul.github.io/k-ud-deprel/root.html">이전 지침의 원문</a> · 연구별 출처와 차이는 아래에 보존합니다.</p></section><section class="section"><h2>현재 Penn 용례</h2><p>현재 Penn 전체 자료에서 실제 <code>root</code>가 기록된 토큰은 5,010개입니다. 한 건은 이 관계를 갖는 의존소 한 행입니다.</p><article class="penn-example"><h3>ROOT_0 → 왔다_6 <code>root</code></h3><p class="sentence">IMF 총재는 전통적으로 유럽인사가 맡아왔다.</p><p class="metadata"><code>303002.fid.utf8-s00031</code> · penn-train-s332 · train</p><p class="unit-note">원문에서 공백 없이 이어지는 행: 맡아_5 + 왔다_6. 그림의 토큰 번호는 현재 자료의 행을 보존합니다.</p><figure class="dependency-figure current-figure" tabindex="0"><div class="diagram-scroll"><img class="dependency-diagram penn-diagram compact-diagram" src="assets/penn/303002-s00031-t6-current.svg" alt="현재 Penn 분석 · 11·12열" loading="lazy"></div><figcaption>현재 Penn 분석 · 11·12열 · 발췌 토큰 4–7 · <a href="assets/penn/303002-s00031-t6-current.svg" download>SVG 저장</a></figcaption></figure><ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>nsubj</code><span>맡아_5</span><span class="arrow">→</span><span>유럽인사가_4</span></li><li class="edge"><code>ccomp</code><span>왔다_6</span><span class="arrow">→</span><span>맡아_5</span></li><li class="edge"><code>root</code><span>ROOT_0</span><span class="arrow">→</span><span>왔다_6</span></li><li class="edge"><code>punct</code><span>왔다_6</span><span class="arrow">→</span><span>._7</span></li></ul><details class="original"><summary>같은 문장의 원래 Penn UD 주석과 비교</summary><p>이전 지침을 자동 적용한 가상 분석이 아니라, 원래 Penn 자료의 실제 HEAD·DEPREL입니다.</p><figure class="dependency-figure current-figure" tabindex="0"><div class="diagram-scroll"><img class="dependency-diagram penn-diagram compact-diagram" src="assets/penn/303002-s00031-t6-original.svg" alt="원래 Penn UD 주석 · 7·8열" loading="lazy"></div><figcaption>원래 Penn UD 주석 · 7·8열 · 발췌 토큰 4–7 · <a href="assets/penn/303002-s00031-t6-original.svg" download>SVG 저장</a></figcaption></figure><div class="table-frame"><table class="arc-table"><thead><tr><th>토큰</th><th>원래 HEAD·관계</th><th>현재 HEAD·관계</th></tr></thead><tbody><tr><th>유럽인사가_4</th><td>맡아_5<br><code>nsubj</code></td><td>맡아_5<br><code>nsubj</code></td></tr><tr><th>맡아_5</th><td>ROOT_0<br><code>root</code></td><td>왔다_6<br><code>ccomp</code></td></tr><tr><th>왔다_6</th><td>맡아_5<br><code>aux</code></td><td>ROOT_0<br><code>root</code></td></tr><tr><th>._7</th><td>맡아_5<br><code>punct</code></td><td>왔다_6<br><code>punct</code></td></tr></tbody></table></div></details><details class="evidence"><summary>사전 문형·원본 구구조·기존 의미역 근거</summary><p class="metadata">문장별 근거: 현재 HEAD=0인 문장 대표 핵이다.</p></details></article><article class="penn-example"><h3>ROOT_0 → 거부했다_4 <code>root</code></h3><p class="sentence">반면 피아트측은 논평을 거부했다.</p><p class="metadata"><code>302003.fid.utf8-s00057</code> · penn-train-s150 · train</p><figure class="dependency-figure current-figure" tabindex="0"><div class="diagram-scroll"><img class="dependency-diagram penn-diagram compact-diagram" src="assets/penn/302003-s00057-t4-current.svg" alt="현재 Penn 분석 · 11·12열" loading="lazy"></div><figcaption>현재 Penn 분석 · 11·12열 · 발췌 토큰 4–4 · <a href="assets/penn/302003-s00057-t4-current.svg" download>SVG 저장</a></figcaption></figure><ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>root</code><span>ROOT_0</span><span class="arrow">→</span><span>거부했다_4</span></li></ul><details class="evidence"><summary>사전 문형·원본 구구조·기존 의미역 근거</summary><p class="metadata">문장별 근거: 현재 HEAD=0인 문장 대표 핵이다.</p></details></article></section><section class="section" aria-labelledby="research-examples"><p class="prior-label">이전 연구의 원래 분석을 보존한 인용 예문입니다. 현재 지침으로 다시 주석한 그림이 아닙니다.</p><h2 id="research-examples">이전 연구의 한국어 예문</h2>
+<p class="diagram-key">화살표는 핵에서 의존소를 향합니다. 그림에는 이 페이지에서 다루는 관계를 표시합니다.</p>
+<div class="example-group"><h3>서샛별 외 2019<small>한국어 적용 제안 및 도입 예시</small></h3><ul class="example-list"><li class="example">
+<p class="sentence">서울에서 부산까지.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/root-001.svg" width="231" height="83" alt="root: ROOT → 서울에서" loading="lazy">
+<figcaption><a href="assets/research/root-001.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>root</code><span>ROOT</span><span class="arrow">→</span><span>서울에서</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 117쪽 (82나), 118쪽 (88나)</p>
+</li><li class="example">
+<p class="sentence">내가 사과를 다 먹었다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/root-002.svg" width="257" height="96" alt="root: ROOT → 먹었다" loading="lazy">
+<figcaption><a href="assets/research/root-002.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>root</code><span>ROOT</span><span class="arrow">→</span><span>먹었다</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 117쪽 (85), 118쪽 (88가)</p>
+</li><li class="example">
+<p class="sentence">서지연 대리(31).</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/root-003.svg" width="254" height="83" alt="root: ROOT → 서지연" loading="lazy">
+<figcaption><a href="assets/research/root-003.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>root</code><span>ROOT</span><span class="arrow">→</span><span>서지연</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.23.1.5">서샛별 외 2019</a> · 118쪽 (88다)</p>
+</li></ul></div><div class="example-group"><h3>이찬영 외 2019<small>논문 주석 예시 및 인용 말뭉치</small></h3><ul class="example-list"><li class="example">
+<p class="sentence">우리옷을 만들고 싶어 하는 이들에게 도움을 주기 위한 것이다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/root-004.svg" width="527" height="96" alt="root: ROOT → 위한" loading="lazy">
+<figcaption><a href="assets/research/root-004.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>root</code><span>ROOT</span><span class="arrow">→</span><span>위한</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.20988/lfp.2019.47..141">이찬영 외 2019</a> · 155쪽 그림 2, 문장 933</p>
+</li></ul></div><div class="example-group"><h3>한지윤 외 2018<small>한일 비교와 기존 주석 예시</small></h3><ul class="example-list"><li class="example">
+<p class="sentence">1969년 경영에서 은퇴하며 전문경영인에게 유한양행의 경영권을 인계하였다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/root-005.svg" width="631" height="96" alt="root: ROOT → 인계하였다" loading="lazy">
+<figcaption><a href="assets/research/root-005.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>root</code><span>ROOT</span><span class="arrow">→</span><span>인계하였다</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.21049/ccs.2018.53..163">한지윤 외 2018</a> · 187쪽 표 7</p><p class="metadata">논문이 인용한 주석을 그대로 옮겼다. 표의 마지막 행은 표면형이 공란이고 XPOS가 SF여서 예문과 관계에 온점을 보충했다.</p>
+</li></ul></div><div class="example-group"><h3>Noh 외 2018<small>GKT와 KTB의 보조 용언 관계 비교</small></h3><ul class="example-list"><li class="example">
+<p class="sentence">이야기를 하려 하지 않았다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/root-006.svg" width="288" height="96" alt="root: ROOT → 하려" loading="lazy">
+<figcaption><a href="assets/research/root-006.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>root</code><span>ROOT</span><span class="arrow">→</span><span>하려</span></li></ul>
+</details>
+<p class="metadata"><a href="https://aclanthology.org/W18-6013/">Noh 외 2018</a> · 110쪽 (6), GKT 인용</p><p class="metadata">보조 용언이 flat으로 제시된 기존 주석이다.</p>
+</li><li class="example">
+<p class="sentence">말을 하지 않았다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/root-007.svg" width="222" height="96" alt="root: ROOT → 하지" loading="lazy">
+<figcaption><a href="assets/research/root-007.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>root</code><span>ROOT</span><span class="arrow">→</span><span>하지</span></li></ul>
+</details>
+<p class="metadata"><a href="https://aclanthology.org/W18-6013/">Noh 외 2018</a> · 110쪽 (7), KTB 인용</p><p class="metadata">보조 용언이 aux로 제시된 기존 주석이다.</p>
+</li></ul></div><div class="example-group"><h3>박혜진 외 2018<small>형태 주석 보충 자료</small></h3><ul class="example-list"><li class="example">
+<p class="sentence">철수가 밥을 먹었다.</p>
+<!-- ud-diagram:start -->
+<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림">
+<img class="dependency-diagram" src="assets/research/root-008.svg" width="237" height="96" alt="root: ROOT → 먹었다" loading="lazy">
+<figcaption><a href="assets/research/root-008.svg" download>SVG 저장</a></figcaption>
+</figure>
+<!-- ud-diagram:end -->
+<details class="dependency-text"><summary>관계 텍스트</summary>
+<ul class="edges" aria-label="핵에서 의존소로"><li class="edge"><code>root</code><span>ROOT</span><span class="arrow">→</span><span>먹었다</span></li></ul>
+</details>
+<p class="metadata"><a href="https://doi.org/10.29403/LI.22.3.4">박혜진 외 2018</a> · 72쪽 그림 2</p><p class="metadata">그림의 nsubj 행은 핵 번호를 2(밥을)로 인쇄했다. 그 연결은 검증된 주어 분석으로 옮기지 않았다.</p>
+</li></ul></div>
+
+</section><section class="section"><h2>이전 연구의 적용 논의</h2><div class="previous-note"><h2>한국어 적용</h2><p>서샛별 외는 일반적인 술어, 술어 생략으로 인상된 성분, 술어 없는 구의 핵을 각각 예로 든다(118쪽).</p></div></section><section class="section"><h2>함께 볼 관계</h2><p class="related"><a class="tag" href="aux.html"><code>aux</code></a> · <a class="tag" href="conj.html"><code>conj</code></a> · <a class="tag" href="punct.html"><code>punct</code></a> · <a class="tag" href="orphan.html"><code>orphan</code></a></p></section></main><footer><div class="shell">화살표는 핵 → 의존소입니다. 연구 예문은 원래 분석을 보존하고 Penn 예문은 현재 HEAD·DEPREL을 표시합니다. <a href="https://jungyeul.github.io/k-ud-deprel/">이전 지침</a> · <a href="https://github.com/jungyeul/k-deprel">GitHub 저장소</a> · <a href="https://universaldependencies.org/u/dep/index.html">Universal Dependencies</a></div></footer></body></html>

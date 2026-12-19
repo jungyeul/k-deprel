@@ -1,0 +1,42 @@
+{
+  "scope": "현재 source-confirmed auxiliary pairs and their actual recorded labels; no annotation changes",
+  "auxiliary_pairs": 4058,
+  "relations": {
+    "xcomp": 1090,
+    "ccomp": 2968
+  },
+  "unassigned_in_this_set": 0,
+  "guideline": "Confirmed functional-head predicative complements use ccomp in the adopted extension. An existing xcomp is not by itself evidence for obligatory control.",
+  "adopted_ccomp_applied": 2968,
+  "existing_xcomp_correspondence_review": 1090,
+  "interpretation": "1090 is a criterion-correspondence audit set, not unassigned DEPREL and not 1090 independently confirmed annotation errors. Review dictionary, original Penn and existing roles before a new application.",
+  "review_examples": [
+    "307008-s00029-t7",
+    "306010-s00043-t8"
+  ],
+  "sejong_frame_evidence": [
+    {
+      "frame_id": "va:있다:3.1.1.1",
+      "pattern": "V-고 Aaux"
+    },
+    {
+      "frame_id": "va:있다:3.2.1.1",
+      "pattern": "V-고 Aaux"
+    }
+  ],
+  "stdict_references": [
+    {
+      "word_no": 275069,
+      "headword": "있다 1",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3"
+    },
+    {
+      "word_no": 275070,
+      "headword": "있다 2",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275070&searchKeywordTo=3"
+    }
+  ],
+  "HEAD_changed": false,
+  "DEPREL_changed": false,
+  "old_guideline_modified": false
+}

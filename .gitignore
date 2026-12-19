@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.cache/
+output/
+private/
+node_modules/
+.DS_Store
+*.sqlite
+*.conllu
+*.conll9

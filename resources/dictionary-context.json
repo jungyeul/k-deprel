@@ -1,0 +1,438 @@
+{
+  "오다": [
+    {
+      "frame_id": "vv:오다:1.1.1.1",
+      "pattern": "X=N0-이 V",
+      "semantic_class": "현상"
+    },
+    {
+      "frame_id": "vv:오다:1.2.1.1",
+      "pattern": "X=N0-이 V",
+      "semantic_class": "현상"
+    },
+    {
+      "frame_id": "vv:오다:1.3.1.1",
+      "pattern": "Z=N2-에게|에게는 Y=N1-이 X=N0-이 V",
+      "semantic_class": "심리행위"
+    },
+    {
+      "frame_id": "vv:오다:1.4.1.1",
+      "pattern": "Y=N1-에|에게|로|에게로 X=N0-이 V",
+      "semantic_class": "피동적행위"
+    },
+    {
+      "frame_id": "vv:오다:1.5.1.1",
+      "pattern": "Y=N1-에|에게|로|에게로 X=N0-이 V",
+      "semantic_class": "이동행위"
+    },
+    {
+      "frame_id": "vv:오다:1.6.1.1",
+      "pattern": "X=N0-이 Y=N1-에 V",
+      "semantic_class": "상태"
+    },
+    {
+      "frame_id": "vv:오다:1.7.1.1",
+      "pattern": "X=N0-이 Y=N1-에서 V",
+      "semantic_class": "상태"
+    },
+    {
+      "frame_id": "vv:오다:1.8.1.1",
+      "pattern": "X=N0-이 Y=N1-에서 V",
+      "semantic_class": "상태"
+    },
+    {
+      "frame_id": "vv:오다:1.9.1.1",
+      "pattern": "X=N0-이 Y=N1-에 Z=N2-로 V",
+      "semantic_class": "상태변화"
+    },
+    {
+      "frame_id": "vv:오다:1.10.1.1",
+      "pattern": "X=N0-이 Z=S2-러 Y=N1-에|에게|로|에게로 V",
+      "semantic_class": "이동행위"
+    },
+    {
+      "frame_id": "vv:오다:1.10.2.1",
+      "pattern": "X=N0-이 Z=S2-러 Y=N1-에서|에게서 V",
+      "semantic_class": "이동행위"
+    },
+    {
+      "frame_id": "vv:오다:1.11.1.1",
+      "pattern": "X=N0-이 Z=S2-러 Y=N1-을 V",
+      "semantic_class": "이동행위"
+    },
+    {
+      "frame_id": "vv:오다:1.12.1.1",
+      "pattern": "X=N0-이 Z=S2-러 Y=N1-에|을 V",
+      "semantic_class": "이동행위"
+    },
+    {
+      "frame_id": "vv:오다:1.13.1.1",
+      "pattern": "X=N0-이 Y=N1-에|을 V",
+      "semantic_class": "이동행위"
+    },
+    {
+      "frame_id": "vv:오다:2.1.1.1",
+      "pattern": "Npr0-이 V",
+      "semantic_class": "현상"
+    },
+    {
+      "frame_id": "vv:오다:2.2.1.1",
+      "pattern": "X=N1-로 Y=N2-에|에게 Npr0-이 V",
+      "semantic_class": "상태변화"
+    },
+    {
+      "frame_id": "vv:오다:2.3.1.1",
+      "pattern": "Npr0-이 X=N1-에서|에게서 Y=N2-에|에게|에게로 V",
+      "semantic_class": "피동적행위"
+    },
+    {
+      "frame_id": "vv:오다:2.4.1.1",
+      "pattern": "X=N0-이 Z=N3-에서 Y=N2-에|로 Npr1-을 V",
+      "semantic_class": "이동행위"
+    },
+    {
+      "frame_id": "vv:오다:2.5.1.1",
+      "pattern": "X=N0-이 Y=N2-에|에게|로|에게로 Npr1-을 V",
+      "semantic_class": "이동행위"
+    },
+    {
+      "frame_id": "vv:오다:3.1.1.1",
+      "pattern": "V-어 Vaux",
+      "semantic_class": "이동행위"
+    },
+    {
+      "frame_id": "vv:오다:3.2.1.1",
+      "pattern": "A-어 Vaux",
+      "semantic_class": "감각행위"
+    }
+  ],
+  "있다": [
+    {
+      "frame_id": "va:있다:1.1.1.1",
+      "pattern": "X=N0-이 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:1.2.1.1",
+      "pattern": "X=N0-이 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:1.2.2.1",
+      "pattern": "X=N0-이 Y=N1-에 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:1.2.3.1",
+      "pattern": "X=N0-이 Y=N1-이 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:1.3.1.1",
+      "pattern": "X=N0-이 A",
+      "semantic_class": "사건"
+    },
+    {
+      "frame_id": "va:있다:1.4.1.1",
+      "pattern": "X=N0-이 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:1.5.1.1",
+      "pattern": "ADV A",
+      "semantic_class": "상태변화"
+    },
+    {
+      "frame_id": "va:있다:1.5.2.1",
+      "pattern": "X=N0-이 A",
+      "semantic_class": "상태변화"
+    },
+    {
+      "frame_id": "va:있다:1.6.1.1",
+      "pattern": "X=N0-이 Y=N1-에 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:1.7.1.1",
+      "pattern": "X=N0-이 Y=N1-에 A",
+      "semantic_class": "정적사태"
+    },
+    {
+      "frame_id": "va:있다:1.8.1.1",
+      "pattern": "X=N0-이 Y=N1-에 A",
+      "semantic_class": "상태"
+    },
+    {
+      "frame_id": "va:있다:1.9.1.1",
+      "pattern": "X=N0-이 Y=N1-에 A",
+      "semantic_class": "상태"
+    },
+    {
+      "frame_id": "va:있다:1.10.1.1",
+      "pattern": "Y=N1-에|에게|이 X=N0-이 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:1.10.2.1",
+      "pattern": "X=N0-이 Y=N1-이 Z=N2-에 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:1.11.1.1",
+      "pattern": "Y=N1-에|에게|이 X=N0-이 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:1.12.1.1",
+      "pattern": "Y=N1-에|에게|이 X=N0-이 A",
+      "semantic_class": "상태"
+    },
+    {
+      "frame_id": "va:있다:1.13.1.1",
+      "pattern": "X=N0-이 Z=N2-에 Y=N1-로 A",
+      "semantic_class": "단독행위"
+    },
+    {
+      "frame_id": "va:있다:2.1.1.1",
+      "pattern": "X=N0-이 Z=N2-와 (서로) Npr1-이 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:2.1.2.1",
+      "pattern": "X+Z=N0-이 (서로) Npr1-이 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:2.1.3.1",
+      "pattern": "X=N0-이 Z=N2-에|에게|에대해 Npr1-이 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:2.1.4.1",
+      "pattern": "Z=N2-에게는|이 X=N0-이 Npr1-이 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:2.1.5.1",
+      "pattern": "X=N0-이 Z=N2-로 Npr1-이 A",
+      "semantic_class": "속성"
+    },
+    {
+      "frame_id": "va:있다:3.1.1.1",
+      "pattern": "V-고 Aaux",
+      "semantic_class": "행위"
+    },
+    {
+      "frame_id": "va:있다:3.2.1.1",
+      "pattern": "V-고 Aaux",
+      "semantic_class": "상태"
+    },
+    {
+      "frame_id": "va:있다:3.2.2.1",
+      "pattern": "V-어 Aaux",
+      "semantic_class": "상태"
+    },
+    {
+      "frame_id": "vv:있다:1.1.1.1",
+      "pattern": "X=N0-이 Y=N1-에|에서 V",
+      "semantic_class": "결과행위"
+    },
+    {
+      "frame_id": "vv:있다:1.2.1.1",
+      "pattern": "X=N0-이 Z=N2-에 Y=N1-로 V",
+      "semantic_class": "결과행위"
+    }
+  ],
+  "싶다": [
+    {
+      "frame_id": "vv:싶다:1.1.1.1",
+      "pattern": "X=S0-을듯 A",
+      "semantic_class": "심리상태"
+    },
+    {
+      "frame_id": "vv:싶다:1.1.2.1",
+      "pattern": "X=S0-을성 A",
+      "semantic_class": "심리상태"
+    },
+    {
+      "frame_id": "vv:싶다:1.1.3.1",
+      "pattern": "X=S0 A",
+      "semantic_class": "심리상태"
+    },
+    {
+      "frame_id": "vv:싶다:1.1.4.1",
+      "pattern": "X=Q0 A",
+      "semantic_class": "심리상태"
+    },
+    {
+      "frame_id": "vv:싶다:1.2.1.1",
+      "pattern": "X=N0-이 Y=S1-면 A",
+      "semantic_class": "심리상태"
+    },
+    {
+      "frame_id": "vv:싶다:2.1.1.1",
+      "pattern": "V-고 Aaux",
+      "semantic_class": "심리상태"
+    }
+  ],
+  "설명하다": [
+    {
+      "frame_id": "vv:설명하다:1.1.1.1",
+      "pattern": "X=N0-이 Z=N2-에게 Y=N1-을|에대해 V",
+      "semantic_class": "소통행위"
+    },
+    {
+      "frame_id": "vv:설명하다:1.1.2.1",
+      "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V",
+      "semantic_class": "소통행위"
+    }
+  ],
+  "규정하다": [
+    {
+      "frame_id": "vv:규정하다:1.1.1.1",
+      "pattern": "X=N0-이 Y=N1-을|에대해 V",
+      "semantic_class": "인지적행위"
+    },
+    {
+      "frame_id": "vv:규정하다:1.2.1.1",
+      "pattern": "X=N0-이 Y=N1-을|에대해 Z=N2-로 V",
+      "semantic_class": "평가"
+    },
+    {
+      "frame_id": "vv:규정하다:1.2.2.1",
+      "pattern": "X=N0-이 Y=N1-을|에대해 ADV V",
+      "semantic_class": "평가"
+    }
+  ],
+  "권하다": [
+    {
+      "frame_id": "vv:권하다:1.1.1.1",
+      "pattern": "X=N0-이 Z=N2-에게 Y=N1-을 V",
+      "semantic_class": "방향성행위"
+    },
+    {
+      "frame_id": "vv:권하다:1.2.1.1",
+      "pattern": "X=N0-이 Z=N2-에게 Y=N1-을 V",
+      "semantic_class": "방향성행위"
+    },
+    {
+      "frame_id": "vv:권하다:1.3.1.1",
+      "pattern": "X=N0-이 Z=N2-에게 Y=S것1-을 V",
+      "semantic_class": "보고제안"
+    },
+    {
+      "frame_id": "vv:권하다:1.3.2.1",
+      "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V",
+      "semantic_class": "보고제안"
+    },
+    {
+      "frame_id": "vv:권하다:1.3.3.1",
+      "pattern": "X=N0-이 Z=N2-에게 Y=S1-도록 V",
+      "semantic_class": "보고제안"
+    }
+  ],
+  "시키다": [
+    {
+      "frame_id": "vv:시키다:1.1.1.1",
+      "pattern": "X=N0-이 Z=N2-에|에게 Y=N1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:1.2.1.1",
+      "pattern": "X=N0-이 Y=N1-을 Z=N2-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:1.3.1.1",
+      "pattern": "X=N0-이 Y=N1-을 Z=N2-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:1.4.1.1",
+      "pattern": "X=N0-이 Z=N2-에게|을 Y=S1-라고|도록|게 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:1.5.1.1",
+      "pattern": "X=N0-이 Z=N2-에게|을 Y=N1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:1.6.1.1",
+      "pattern": "X=N0-이 Z=N2-에게|을 Y=N1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:1.7.1.1",
+      "pattern": "X=N0-이 Z=N2-에게|을 Y=N1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:1.8.1.1",
+      "pattern": "X=N0-이 Z=N2-에게|을 Y=N1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:1.9.1.1",
+      "pattern": "X=N0-이 Z=N2-에게|을 Y=N1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:2.1.1.1",
+      "pattern": "X=N0-이 Y=N2-에게|을 Npr1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:2.1.2.1",
+      "pattern": "X=N0-이 Y=N2-을 Npr1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:2.1.3.1",
+      "pattern": "X=N0-이 Y=N2-을 Z=N3-와 (서로) Npr1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:2.1.4.1",
+      "pattern": "X=N0-이 Y+Z=N2-을 (서로) Npr1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:2.1.5.1",
+      "pattern": "X=N0-이 Z=N3-에게 Y=N2-을 Npr1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:2.1.6.1",
+      "pattern": "X=N0-이 Z=N3-에 Y=N2-을 Npr1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:2.1.7.1",
+      "pattern": "X=N0-이 Z=N3-에서 Y=N2-을 Npr1-을 V",
+      "semantic_class": "사동적행위"
+    },
+    {
+      "frame_id": "vv:시키다:2.1.8.1",
+      "pattern": "X=N0-이 Y=N2-을 Z=N3-로부터 Npr1-을 V",
+      "semantic_class": "사동적행위"
+    }
+  ],
+  "위하다": [
+    {
+      "frame_id": "vv:위하다:1.1.1.1",
+      "pattern": "X=N0-이 Y=N1-을 V",
+      "semantic_class": "결과행위"
+    },
+    {
+      "frame_id": "vv:위하다:1.2.1.1",
+      "pattern": "X=N0-이 Y=N1-을 V",
+      "semantic_class": "결과행위"
+    },
+    {
+      "frame_id": "vv:위하다:1.3.1.1",
+      "pattern": "X=N0-이 Y=S기1 V",
+      "semantic_class": "결과행위"
+    }
+  ]
+}
