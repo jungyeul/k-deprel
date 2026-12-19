@@ -35,7 +35,7 @@
 
 ## 로컬 확인과 재생성
 
-Python 3.10 이상과 표준 라이브러리를 사용합니다. 브라우저 JavaScript나 외부 CDN은 필요하지 않습니다.
+HTML 생성·대응 검사는 Python 3.10 이상과 표준 라이브러리를 사용합니다. SVG를 다시 그릴 때에는 아래의 brat·Playwright 환경을 사용합니다. 브라우저 JavaScript나 외부 CDN은 필요하지 않습니다.
 
 ```sh
 python3 scripts/build_site.py
@@ -65,6 +65,7 @@ python3 scripts/prepare_examples.py \
 python3 scripts/audit_corpus.py \
   --corpus "$PENN_DEPENDENCY" --heads "$PENN_HEAD_EVIDENCE" \
   --dictionary "$SEJONG_DICTIONARY" --stdict "$STDICT_SNAPSHOT"
+python3 scripts/build_diagrams.py
 python3 scripts/build_site.py
 python3 scripts/validate_site.py \
   --previous "$PREVIOUS_GUIDELINE" \
@@ -81,7 +82,8 @@ python3 scripts/validate_site.py \
 - `resources/dictionary-context.json`: 설명에 직접 관련되는 실제 세종사전 문형
 - `scripts/audit_corpus.py`: 보조용언 전체의 실제 표지·현행 기준 대응 점검
 - `resources/corpus-correspondence.json`: 대응 점검 집계와 대표 예문 근거
-- `scripts/build_site.py`: 지침 페이지와 현재 Penn SVG 생성
+- `scripts/build_site.py`: 지침 페이지 생성과 현재 Penn SVG 연결
+- `scripts/build_diagrams.py`: 기존 지침과 같은 brat 엔진으로 Penn SVG 생성
 - `scripts/validate_site.py`: 링크·출처·관계·SVG의 원자료 대응 검사
 - `research-examples.txt`: 이전 연구 예문 텍스트
 - `validation.json`: 검증 결과
@@ -96,3 +98,21 @@ python3 scripts/validate_site.py \
 `많은 공화당원들은 … 매케인을 … 이단자로 보고 …`의 현재 연결은 **보고_11 → 로_10 → 이단자_8**입니다. 보다의 `N0-이 N1-을 N2-로` 문형과 원본의 목적어·보어 대응을 근거로 하며 조사 품사나 따옴표만으로 판정하지 않습니다. [일반 격조사와의 구별](https://jungyeul.github.io/k-deprel/comparison.html#case) · [수정 예문과 사전 근거](https://jungyeul.github.io/k-deprel/xcomp.html)
 
 원래 10열과 내부 수식·인용부호·PropBank는 보존했습니다. 이 표지 수정은 위 보조용언의 기존 xcomp 집합을 일괄 재판정한 작업과 구별합니다.
+
+
+## 화면과 SVG 재현
+
+기존 `k-ud-deprel`과 동일한 기본 CSS, 관계 분류표, 알파벳순 색인과 예문 표시 방식을 사용합니다. 새 Penn 그림도 같은 고정 버전의 brat 렌더러로 생성합니다. 분석·토큰·HEAD·DEPREL은 바꾸지 않으며 그림의 간선과 토큰 번호를 실제 예문 자료와 대조합니다. 기존 연구 SVG 204개는 그대로 보존합니다.
+
+```sh
+npm ci
+npx playwright install chromium
+npm run build:diagrams
+npm run build
+npm run check:diagrams
+npm run check
+```
+
+이미 설치된 Chrome을 사용할 수도 있습니다. 렌더러 자산은 기존 사이트와 같은 고정 소스에서 받아 내용의 일치를 확인하고 `.cache/`에 보관합니다. 이 캐시와 실행 환경은 Git에 포함하지 않습니다. 게시되는 페이지는 정적 HTML·CSS·SVG이므로 사이트를 읽을 때 별도 프로그램이나 브라우저 스크립트가 필요하지 않습니다. HTML만 다시 생성할 때도 최신 SVG가 필요하며, 예문·HEAD·표지가 바뀌면 그림을 먼저 다시 생성해야 합니다.
+
+`style.css`는 이전 사이트의 기본 스타일과 동일하고 새 비교·근거 내용에 필요한 최소한의 배치만 `site-extra.css`에 둡니다. SVG 출처·고정 버전·스타일 검증은 `scripts/renderer-assets.json`과 `resources/diagram-style-validation.json`에 기록합니다.

@@ -21,6 +21,9 @@ def check(previous=None,corpus=None):
  for p in ROOT.glob('*.html'):
   x=Page();x.feed(p.read_text());assert len(set(x.ids))==len(x.ids),('duplicate_id',p.name);assert x.scripts==0;pages[p.name]=x
  assert len(pages)==71 and len(previous_data['relations'])==66
+ assert (ROOT/'style.css').read_bytes()==(ROOT/'resources/previous-style.css').read_bytes()
+ if previous:assert (ROOT/'style.css').read_bytes()==(previous/'style.css').read_bytes()
+ from build_diagrams import make_graph,fingerprint
  links=0
  for name,x in pages.items():
   for tag,k,value in x.links:
@@ -41,7 +44,7 @@ def check(previous=None,corpus=None):
    ident=e['id']+('-original' if original else '-current');p=ROOT/'assets/penn'/(ident+'.svg')
    if not p.exists():
     assert original;continue
-   xml=ET.parse(p).getroot();assert xml.attrib['data-example']==ident;assert 'NaN' not in p.read_text();seen={}
+   xml=ET.parse(p).getroot();assert xml.attrib['data-example']==ident;assert xml.attrib['data-graph-sha256']==fingerprint(make_graph(e,original));assert xml.findall('.//{http://www.w3.org/2000/svg}g[@class="arcs"]');assert 'NaN' not in p.read_text();seen={}
    for edge in xml.iter():
     if edge.attrib.get('class')=='edge':seen[int(edge.attrib['data-dependent'])]=(int(edge.attrib['data-head']),edge.attrib['data-relation'])
    expected={i:(ts[i]['original_head' if original else 'head'],ts[i]['original_relation' if original else 'relation']) for i in e['focus']}
@@ -71,7 +74,7 @@ def check(previous=None,corpus=None):
  # Ensure changes explicitly supported by the guide are not silent rewrites of the old source.
  assert rules['relations']['ccomp']['change'] and rules['relations']['aux']['change'] and rules['relations']['mark']['change']
  assert not any(p.suffix in {'.sqlite','.conllu','.conll9'} for p in ROOT.rglob('*') if '.git' not in p.parts)
- report={'passed':True,'HTML_pages':len(pages),'relation_pages':66,'checked_local_links':links,'preserved_research_examples':old_count,'preserved_research_SVGs':len(old_diagrams),'Penn_relation_types':len(data['relation_counts']),'selected_Penn_examples':len(data['examples']),'selected_Penn_source_sentences':len({e['source_sent_id'] for e in data['examples']}),'Penn_SVGs_checked':graphs,'Penn_SVG_arcs_match_actual_rows':arcs,'current_example_graphs_single_root_acyclic':True,'original_and_current_Penn_columns_distinguished':True,'research_analyses_preserved':True,'corpus_rows_verified':selected_checked,'corpus_modified':False,'previous_guideline_modified':False,'browser_scripts_required':False,'auxiliary_existing_xcomp_correspondence_review':1090,'full_corpus_linguistic_conformity_claimed':False}
+ report={'passed':True,'HTML_pages':len(pages),'relation_pages':66,'checked_local_links':links,'preserved_research_examples':old_count,'preserved_research_SVGs':len(old_diagrams),'Penn_relation_types':len(data['relation_counts']),'selected_Penn_examples':len(data['examples']),'selected_Penn_source_sentences':len({e['source_sent_id'] for e in data['examples']}),'Penn_SVGs_checked':graphs,'Penn_SVG_arcs_match_actual_rows':arcs,'current_example_graphs_single_root_acyclic':True,'original_and_current_Penn_columns_distinguished':True,'research_analyses_preserved':True,'corpus_rows_verified':selected_checked,'corpus_modified':False,'previous_guideline_modified':False,'browser_scripts_required':False,'same_base_stylesheet_as_previous':True,'Penn_SVG_renderer':'same pinned brat engine as k-ud-deprel','Penn_SVG_fingerprints_match_source_edges':True,'auxiliary_existing_xcomp_correspondence_review':1090,'full_corpus_linguistic_conformity_claimed':False}
  (ROOT/'validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n');print(json.dumps(report,ensure_ascii=False,indent=2));return report
 if __name__=='__main__':
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--previous',type=Path);p.add_argument('--corpus',type=Path);a=p.parse_args();check(a.previous,a.corpus)

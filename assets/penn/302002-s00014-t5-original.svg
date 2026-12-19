@@ -1,1 +1,596 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1172" height="284" viewBox="0 0 1172 284" role="img" aria-labelledby="title desc" data-example="302002-s00014-t5-original"><title id="title">북한당국은 농민시장과 관련, &quot;사회주의 계획경제의 필요악으로 인식하고 있다&quot;고 보고서는 설명했다.</title><desc id="desc">punct: 인식하고_9 → &quot;_5; advcl: 설명했다_14 → 인식하고_9; aux: 인식하고_9 → 있다_10; punct: 인식하고_9 → &quot;_11; goeswith: 인식하고_9 → 고_12; root: ROOT_0 → 설명했다_14</desc><metadata>{&quot;source_sent_id&quot;: &quot;302002.fid.utf8-s00014&quot;, &quot;displayed_token_range&quot;: [5, 14], &quot;edges&quot;: [{&quot;dependent&quot;: 5, &quot;head&quot;: 9, &quot;relation&quot;: &quot;punct&quot;}, {&quot;dependent&quot;: 9, &quot;head&quot;: 14, &quot;relation&quot;: &quot;advcl&quot;}, {&quot;dependent&quot;: 10, &quot;head&quot;: 9, &quot;relation&quot;: &quot;aux&quot;}, {&quot;dependent&quot;: 11, &quot;head&quot;: 9, &quot;relation&quot;: &quot;punct&quot;}, {&quot;dependent&quot;: 12, &quot;head&quot;: 9, &quot;relation&quot;: &quot;goeswith&quot;}, {&quot;dependent&quot;: 14, &quot;head&quot;: 0, &quot;relation&quot;: &quot;root&quot;}]}</metadata><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3f465d" stroke-width="1.3"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Arial,sans-serif}.edge path{fill:none;stroke:#3f465d;stroke-width:1.15}.word{font-size:17px;fill:#22273a}.number{font-size:11px;fill:#697183}.rel{font-family:ui-monospace,Menlo,monospace;font-size:12px;fill:#303574}</style><g class="edge" data-dependent="5" data-head="9" data-relation="punct"><path marker-end="url(#arrow)" d="M 639.0 224 C 639.0 98 164.5 98 164.5 224"/><rect x="376.75" y="121.0" width="50.0" height="19" rx="3" fill="white"/><text class="rel" x="401.75" y="134.0" text-anchor="middle">punct</text></g><g class="edge" data-dependent="9" data-head="14" data-relation="advcl"><path marker-end="url(#arrow)" d="M 1104.0 224 C 1104.0 66 639.0 66 639.0 224"/><rect x="846.5" y="97.0" width="50.0" height="19" rx="3" fill="white"/><text class="rel" x="871.5" y="110.0" text-anchor="middle">advcl</text></g><g class="edge" data-dependent="10" data-head="9" data-relation="aux"><path marker-end="url(#arrow)" d="M 639.0 224 C 639.0 194 735.5 194 735.5 224"/><rect x="669.85" y="193.0" width="34.8" height="19" rx="3" fill="white"/><text class="rel" x="687.25" y="206.0" text-anchor="middle">aux</text></g><g class="edge" data-dependent="11" data-head="9" data-relation="punct"><path marker-end="url(#arrow)" d="M 639.0 224 C 639.0 162 814.5 162 814.5 224"/><rect x="701.75" y="169.0" width="50.0" height="19" rx="3" fill="white"/><text class="rel" x="726.75" y="182.0" text-anchor="middle">punct</text></g><g class="edge" data-dependent="12" data-head="9" data-relation="goeswith"><path marker-end="url(#arrow)" d="M 639.0 224 C 639.0 130 893.5 130 893.5 224"/><rect x="729.85" y="145.0" width="72.8" height="19" rx="3" fill="white"/><text class="rel" x="766.25" y="158.0" text-anchor="middle">goeswith</text></g><g class="edge" data-dependent="14" data-head="0" data-relation="root"><path marker-end="url(#arrow)" d="M 68.0 224 C 68.0 34 1104.0 34 1104.0 224"/><rect x="564.8" y="73.0" width="42.4" height="19" rx="3" fill="white"/><text class="rel" x="586.0" y="86.0" text-anchor="middle">root</text></g><text class="word" x="68.0" y="246" text-anchor="middle">ROOT</text><text class="number" x="68.0" y="264" text-anchor="middle">0</text><text class="word" x="164.5" y="246" text-anchor="middle">&quot;</text><text class="number" x="164.5" y="264" text-anchor="middle">5</text><text class="word" x="261.0" y="246" text-anchor="middle">사회주의</text><text class="number" x="261.0" y="264" text-anchor="middle">6</text><text class="word" x="384.0" y="246" text-anchor="middle">계획경제의</text><text class="number" x="384.0" y="264" text-anchor="middle">7</text><text class="word" x="516.0" y="246" text-anchor="middle">필요악으로</text><text class="number" x="516.0" y="264" text-anchor="middle">8</text><text class="word" x="639.0" y="246" text-anchor="middle">인식하고</text><text class="number" x="639.0" y="264" text-anchor="middle">9</text><text class="word" x="735.5" y="246" text-anchor="middle">있다</text><text class="number" x="735.5" y="264" text-anchor="middle">10</text><text class="word" x="814.5" y="246" text-anchor="middle">&quot;</text><text class="number" x="814.5" y="264" text-anchor="middle">11</text><text class="word" x="893.5" y="246" text-anchor="middle">고</text><text class="number" x="893.5" y="264" text-anchor="middle">12</text><text class="word" x="990.0" y="246" text-anchor="middle">보고서는</text><text class="number" x="990.0" y="264" text-anchor="middle">13</text><text class="word" x="1104.0" y="246" text-anchor="middle">설명했다</text><text class="number" x="1104.0" y="264" text-anchor="middle">14</text></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-8 0 452 98" width="611" height="133" style="width:100%;height:100%;background:white" role="img" aria-labelledby="title description" data-example="302002-s00014-t5-original" data-edge-count="6" data-graph-sha256="f7b888587fa6aa20f065b6cf6b2f0f6f0b63b8cd19e0998fa0a2689c225053c5"><title id="title">북한당국은 농민시장과 관련, "사회주의 계획경제의 필요악으로 인식하고 있다"고 보고서는 설명했다.</title><desc id="description">punct: 인식하고_9 → "_5; advcl: 설명했다_14 → 인식하고_9; aux: 인식하고_9 → 있다_10; punct: 인식하고_9 → "_11; goeswith: 인식하고_9 → 고_12; root: ROOT_0 → 설명했다_14</desc><style>/* -*- Mode: CSS; tab-width: 2; indent-tabs-mode: nil; -*- */
+/* vim:set ft=css ts=2 sw=2 sts=2 autoindent: */
+
+/* Styling for annotations */
+
+#svg {
+  margin: 34px auto 100px;
+  padding-top: 15px;
+}
+
+.center_wrapper {
+  display: table;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+}
+.center_wrapper &gt; div {
+  display: table-cell;
+  vertical-align: middle;
+}
+.center_wrapper &gt; div &gt; div {
+  /* match jQuery UI .ui-widget-content color */
+  color: #2e6e9e;
+  margin-left: auto;
+  margin-right: auto;
+  width: 30em;
+  font-size: 12px;
+  font-family: 'Liberation Sans', Verdana, Arial, Helvetica, sans-serif;
+}
+.center_wrapper &gt; div &gt; div h1 {
+  text-align: center;
+  font-size: 14px;
+}
+#no_svg_wrapper {
+  display: none;
+}
+
+svg {
+  width: 100%;
+  height: 1px;
+  border: 1px solid #7fa2ff;
+  font-size: 15px;
+  /* font-size: 14px; */
+}
+svg.reselect {
+  border: 1px solid #ff3333;
+}
+div.haserror &gt; svg {
+  border: 1px solid red;
+}
+
+/* "basic" font */
+text {
+  font-size: 13px;
+  font-family: 'Liberation Sans', Verdana, Arial, Helvetica, sans-serif;
+}
+
+@-webkit-keyframes pulse {
+  0% { color: #9999ff; margin-top: 0; }
+  50% { color: #ffffff; margin-top: 7px; }
+  100% { color: #9999ff; margin-top: 0; }
+}
+
+path {
+  pointer-events: none;
+}
+
+/* "basic" font */
+.span text {
+  /*  font-size: 10.5px; */
+  font-size: 10px;
+  text-anchor: middle;
+  font-family: 'PT Sans Caption', sans-serif;
+  pointer-events: none;
+}
+
+/* this should likely match span font */
+.span_type_label {
+  font-size: 11px;
+  font-family: 'PT Sans Caption', sans-serif;
+}
+/* this should likely match arc font */
+.arc_type_label {
+  font-size: 11px;
+  font-family: 'PT Sans Caption', sans-serif;
+}
+.attribute_type_label .ui-button-text {
+  font-size: 11px;
+  font-family: 'PT Sans Caption', sans-serif;
+}
+
+.span rect {
+  stroke-width: 0.75;
+}
+
+.glyph {
+  fill: #444444;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+.attribute_warning {
+  baseline-shift: super;
+  font-size: 70%;
+}
+
+.span rect.False_positive {
+  stroke: #ff4141;
+  stroke-width: 2;
+}
+
+.shadow_True_positive {
+  fill: #00ff00;
+}
+
+.shadow_False_positive {
+  fill: #ff4141;
+}
+
+#commentpopup.comment_False_positive {
+  background-color: #ff4141;
+}
+
+.span rect.False_negative {
+  stroke: #c20000;
+  fill: #ffffff;
+  stroke-width: 2;
+}
+
+.shadow_False_negative {
+  fill: #c20000;
+}
+
+#commentpopup.comment_False_negative {
+  background-color: #c20000;
+}
+
+.span rect.AnnotationError {
+  stroke-width: 1;
+}
+
+.shadow_AnnotationError {
+  fill: #ff0000;
+}
+
+#commentpopup.comment_AnnotationError {
+  background-color: #ff7777;
+}
+
+.span rect.AnnotationWarning {
+  stroke-width: 1;
+}
+
+.shadow_AnnotationWarning {
+  fill: #ff8800;
+}
+
+#commentpopup.comment_AnnotationWarning {
+  background-color: #ff9900;
+}
+
+.shadow_AnnotatorNotes {
+  /* fill: #00cc00; */
+  fill: #3ab7ee;
+}
+#commentpopup.comment_AnnotatorNotes {
+  /* background-color: #00cc00; */
+  /* background-color: #DAF7DC; */
+  background-color: #d7e7ee;
+}
+
+.shadow_Normalized {
+  /* fill: #00cc00; */
+  fill: #3aee37;
+}
+#commentpopup.comment_Normalized {
+  /* background-color: #00cc00; */
+  /* background-color: #DAF7DC; */
+  background-color: #d7eee7;
+}
+rect.Normalized {
+  stroke-width: 1.5;
+}
+
+.shadow_AnnotationIncomplete {
+  fill: #aaaaaa;
+}
+.span rect.AnnotationIncomplete {
+  stroke: #002200;
+  stroke-width: 0.5;
+  fill: #ffffff;
+}
+#commentpopup.comment_AnnotationIncomplete {
+  background-color: #ffff77;
+}
+
+.shadow_AnnotationUnconfirmed {
+  fill: #eeeeee;
+}
+.span rect.AnnotationUnconfirmed {
+  stroke: #002200;
+  stroke-width: 0.5;
+  opacity : 0.5;
+}
+#commentpopup.comment_AnnotationUnconfirmed {
+  background-color: #ddddff;
+}
+
+.span rect.True_positive {
+  /* stroke: #007700; */
+}
+
+rect.shadow_EditHighlight {
+  fill: #ffff99;
+}
+.shadow_EditHighlight_arc {
+  stroke: #ffff99;
+}
+
+.span path {
+  fill: none;
+}
+
+.span path.curly {
+  /* 'stroke' def here blocks 'stroke' set in JS..? */
+  /* stroke: grey; */
+  stroke-width: 0.5;
+}
+
+.span path.boxcross {
+  stroke: black;
+  opacity: 0.5;
+}
+
+.arcs path {
+  stroke: #989898;
+  fill: none;
+  stroke-width: 1;
+}
+
+.arcs .highlight path {
+  stroke: #000000;
+  stroke-width: 1.5;
+  opacity: 1;
+}
+.arcs .highlight text {
+  stroke: black;
+  fill: black;
+  stroke-width: 0.5;
+}
+.span.highlight rect {
+  stroke-width: 2px;
+}
+.span rect.reselect {
+  stroke-width: 2px;
+}
+.span rect.reselectTarget {
+  stroke-width: 2px;
+}
+.arcs .reselect path {
+  stroke-width: 2px;
+  stroke: #ff0000 !important;
+}
+.arcs .reselect text {
+  fill: #ff0000 !important;
+}
+
+.span rect.badTarget {
+  stroke: #f00;
+}
+
+.arcs text {
+  font-size: 9px;
+  text-anchor: middle;
+  font-family: 'PT Sans Caption', sans-serif;
+  /* dominant-baseline: central; */
+  cursor: default;
+}
+
+.background0 {
+  stroke: none;
+  fill: #ffffff;
+}
+
+.background1 {
+  stroke: none;
+  fill: #eeeeee;
+}
+
+.backgroundHighlight {
+  stroke: none;
+  fill: #ffff99;
+}
+
+.sentnum text {
+  display: none; /* sentence number disabled for the time being. */
+  fill: #999999;
+  text-anchor: end;
+}
+
+.sentnum path {
+  display: none; /* sentence number disabled for the time being. */
+  stroke: #999999;
+  stroke-width: 1px;
+}
+
+.span_cue {
+  fill: #eeeeee !important;
+}
+
+.drag_stroke {
+  stroke: black;
+}
+.drag_fill {
+  fill: black;
+}
+
+
+.dialog {
+  display: none;
+}
+#span_free_div, #arc_free_div {
+  float: left;
+}
+fieldset {
+  /* match relevant parts of jQuery UI .ui-widget-content */
+  border: 1px solid #a6c9e2;
+  /* round corners, same as jQuery UI .ui-corner-all */
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  border-radius: 5px;
+  /* to prevent border from running into legend */
+  margin-top: 5px;
+}
+fieldset legend {
+  font-weight: bold;
+  font-size: 90%;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  border-radius: 3px;
+  background-color: #70a8d2;
+  color: white;
+  padding-left: 0.5em;
+  padding-right: 0.5em;
+}
+.label-like {
+   /* for UI consistency, this should match the "fieldset legend" style;
+      sorry about the duplication. */
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 90%;
+  /* match jQuery UI .ui-widget-content color */
+  color: #2e6e9e;
+}
+
+.accesskey {
+  text-decoration: underline;
+}
+
+
+.shadow {
+  -moz-box-shadow: 5px 5px 5px #444444;
+  -webkit-box-shadow: 5px 5px 5px #444444;
+  box-shadow: 5px 5px 5px #444444;
+}
+
+#span_selected, #arc_origin, #arc_target {
+  font-weight: bold;
+}
+
+#commentpopup {
+  font-family: 'Liberation Sans', Verdana, Arial, Helvetica, sans-serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  opacity: 0.95;
+  padding: 10px;
+  display: none;
+  border: 1px outset #000000;
+  background-color: #f5f5f9;
+  /* background-color: #d7e7ee; */
+  /* background-color: #eeeeee; */
+  color: #000000;
+  z-index: 20;
+  -moz-box-shadow: 5px 5px 5px #aaaaaa;
+  -webkit-box-shadow: 5px 5px 5px #aaaaaa;
+  box-shadow: 5px 5px 5px #aaaaaa;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  border-radius: 3px;
+  max-width: 80%;
+}
+#more_info_readme {
+  height: 350px;
+}
+#readme_container {
+  position: relative;
+}
+#more_readme_button {
+  padding: 2px 5px;
+  position: absolute;
+  top: -2px;
+  right: -2px;
+}
+
+.comment_id {
+  vertical-align: top;
+  float:right;
+  font-size: 75%;
+  font-family: monospace;
+  color: #333333;
+}
+.comment_type {
+  /* font-weight: bold; */
+}
+.comment_text {
+  font-weight: bold;
+}
+.comment_type_id_wrapper {
+  /* padding for floating ID */
+  padding-right: 2em;
+}
+.norm_info_label {
+  font-weight: bold;
+  font-size: 80%;
+}
+.norm_info_value {
+  font-size: 80%;
+}
+.norm_info_img {
+  float: right;
+  margin-left: 1em;
+}
+
+#search_form select {
+  width: 100%; /* deal with overflowing selectboxes */
+}
+
+.scroll_fset {
+  height: 200px;
+}
+.scroll_fset fieldset {
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+/* HACK to display &lt;legend&gt; properly */
+  .scroll_fset {
+    margin-bottom: 2.5em;
+  }
+  .scroll_fset fieldset {
+    padding-bottom: 2em;
+  }
+/* end HACK */
+.scroll_fset div.scroller {
+  overflow: auto;
+  width: 100%;
+  height: 100%;
+}
+
+#span_highlight_link, #arc_highlight_link, #viewspan_highlight_link {
+  float: right;
+}
+
+.unselectable {
+   -moz-user-select: -moz-none;
+   -khtml-user-select: none;
+   -webkit-user-select: none;
+   -o-user-select: none;
+   user-select: none;
+   cursor: default;
+}
+
+
+
+/* Apple iPad, iPhone, iPod */
+
+* {
+   -webkit-tap-highlight-color: rgba(0,0,0,0);
+   -webkit-text-size-adjust: none;
+   select: none;
+}
+
+.span rect.AddedAnnotation {
+  stroke: #ff4141;
+  stroke-width: 2;
+}
+.shadow_AddedAnnotation {
+  fill: #ff4141;
+}
+#commentpopup.comment_AddedAnnotation {
+  background-color: #ffcccc;
+}
+.span rect.MissingAnnotation {
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+.shadow_MissingAnnotation {
+  fill: #ff4141;
+  opacity: 0.3;
+}
+#commentpopup.comment_MissingAnnotation {
+  background-color: #ffcccc;
+}
+.span rect.MissingAnnotation + text {
+  opacity: 0.5;
+}
+.span rect.ChangedAnnotation {
+  stroke: #ffff99;
+  stroke-width: 2;
+}
+.shadow_ChangedAnnotation {
+  fill: #ff4141;
+}
+#commentpopup.comment_ChangedAnnotation {
+  background-color: #ffcccc;
+}
+
+/* embedding */
+pre.embedding {
+  padding: 0;
+  border: none;
+  overflow: visible;
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  border-radius: 0;
+  background: none;
+  white-space: normal;
+}
+
+/* same margins for &lt;div&gt; and &lt;pre&gt;&lt;div&gt; variants */
+.embedding,
+.embedding.embedded-wrapper {
+  margin: 0.5em 0;
+}
+
+pre.embedded-wrapper,
+code.embedded-wrapper,
+.embedded-wrapper {
+  margin: 0;
+  padding: 0;
+  border: none;
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  border-radius: 0;
+  background: none;
+  white-space: normal;
+}
+
+.show-hide-div {
+  text-align: right;
+}
+.show-hide-toggle {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  margin-left: 10px;
+  margin-right: 10px;
+  -moz-border-bottom-left-radius: 0px;
+  -moz-border-bottom-right-radius: 0px;
+  -webkit-border-bottom-left-radius: 0px;
+  -webkit-border-bottom-right-radius: 0px;
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
+.show-hide-toggle .ui-button-text {
+  padding: 1px 4px;
+  font-size: 9px;
+}
+.embedded-brat-data {
+  display: block;
+  width: 100%;
+  height: 100px;
+  font-size: 11px;
+  border: 2px inset
+}
+a.doclink {
+/*   text-decoration: none; */
+}
+a.doclabel {
+  /* doc link with type label as text (#72), style based on .code */
+  line-height: 1.4;
+/*   font: 12px 'Bitstream Vera Sans Mono','Courier',monospace; */
+  font-family: 'Bitstream Vera Sans Mono','Courier',monospace;
+  margin: 0 2px;
+/*   padding: 0 5px; */
+}
+
+.ui-tabs .ui-tabs-nav li {
+    /* override tab font text */
+    font-size: 90%;
+}
+
+svg{border:0;background:white} text{font-family:"Liberation Sans",Arial,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+.span text,.arcs text{font-family:"PT Sans Caption",Arial,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}</style><metadata>{"source_sent_id":"302002.fid.utf8-s00014","displayed_token_range":[5,14],"tokens":[{"id":0,"form":"ROOT"},{"id":5,"form":"\""},{"id":6,"form":"사회주의"},{"id":7,"form":"계획경제의"},{"id":8,"form":"필요악으로"},{"id":9,"form":"인식하고"},{"id":10,"form":"있다"},{"id":11,"form":"\""},{"id":12,"form":"고"},{"id":13,"form":"보고서는"},{"id":14,"form":"설명했다"}],"edges":[{"dependent_id":5,"head_id":9,"relation":"punct","dependent":"\"_5","head":"인식하고_9"},{"dependent_id":9,"head_id":14,"relation":"advcl","dependent":"인식하고_9","head":"설명했다_14"},{"dependent_id":10,"head_id":9,"relation":"aux","dependent":"있다_10","head":"인식하고_9"},{"dependent_id":11,"head_id":9,"relation":"punct","dependent":"\"_11","head":"인식하고_9"},{"dependent_id":12,"head_id":9,"relation":"goeswith","dependent":"고_12","head":"인식하고_9"},{"dependent_id":14,"head_id":0,"relation":"root","dependent":"설명했다_14","head":"ROOT_0"}]}</metadata><!-- document: undefined/undefined --><defs><filter id="Gaussian_Blur"><fegaussianblur in="SourceGraphic" stddeviation="2"/></filter><marker id="drag_arrow" refX="5" refY="2.5" markerWidth="5" markerHeight="5" orient="auto" markerUnits="strokeWidth" class="drag_fill"><polyline points="0,0 5,2.5 0,5 0.2,2.5"/></marker><marker id="arrow_triangle_5_black" refX="5" refY="2.5" markerWidth="5" markerHeight="5" orient="auto" markerUnits="strokeWidth" fill="black"><polyline points="0,0 5,2.5 0,5 0.4166666666666667,2.5"/></marker><marker id="arrow_triangle_3_5_black" refX="3" refY="2.5" markerWidth="3" markerHeight="5" orient="auto" markerUnits="strokeWidth" fill="black"><polyline points="0,0 3,2.5 0,5 0.25,2.5"/></marker></defs><g class="background"><rect x="0" y="4" width="2500" height="85" class="background0"/></g><g class="glow"/><g class="highlight"><rect x="4" y="72" width="37.5625" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="47.0625" y="72" width="4.625" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="59.390625" y="72" width="44.984375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="108.375" y="72" width="56.234375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="168.609375" y="72" width="56.234375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="228.84375" y="72" width="44.984375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="282.046875" y="72" width="22.5" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="310.046875" y="72" width="4.625" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="322.375" y="72" width="11.25" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="337.625" y="72" width="44.984375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="386.609375" y="72" width="44.984375" height="14" fill="#e5ecfe" rx="3" ry="3"/></g><g class="text"><text x="0" y="0"><tspan x="4" y="83" data-chunk-id="0">ROOT </tspan><tspan x="47.0625" y="83" data-chunk-id="1">" </tspan><tspan x="59.390625" y="83" data-chunk-id="2">사회주의 </tspan><tspan x="108.375" y="83" data-chunk-id="3">계획경제의 </tspan><tspan x="168.609375" y="83" data-chunk-id="4">필요악으로 </tspan><tspan x="228.84375" y="83" data-chunk-id="5">인식하고 </tspan><tspan x="282.046875" y="83" data-chunk-id="6">있다 </tspan><tspan x="310.046875" y="83" data-chunk-id="7">" </tspan><tspan x="322.375" y="83" data-chunk-id="8">고 </tspan><tspan x="337.625" y="83" data-chunk-id="9">보고서는 </tspan><tspan x="386.609375" y="83" data-chunk-id="10">설명했다</tspan></text></g><g transform="translate(0, 83)"><g/><g transform="translate(4, 0)"><g/><g class="span"><rect x="13.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T1" data-fragment-id="0"/><text x="18.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 18.5,-11.5 18.5,-15.5C18.5,-11.5 37.5625,-15.5 37.5625,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(47.0625, 0)"><g/><g class="span"><rect x="-1.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T2" data-fragment-id="0"/><text x="2.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 2.5,-11.5 2.5,-15.5C2.5,-11.5 4.625,-15.5 4.625,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(59.390625, 0)"><g/><g class="span"><rect x="17.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T3" data-fragment-id="0"/><text x="22.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 22.5,-11.5 22.5,-15.5C22.5,-11.5 44.984375,-15.5 44.984375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(108.375, 0)"><g/><g class="span"><rect x="23.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T4" data-fragment-id="0"/><text x="28.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 28.5,-11.5 28.5,-15.5C28.5,-11.5 56.234375,-15.5 56.234375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(168.609375, 0)"><g/><g class="span"><rect x="23.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T5" data-fragment-id="0"/><text x="28.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 28.5,-11.5 28.5,-15.5C28.5,-11.5 56.234375,-15.5 56.234375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(228.84375, 0)"><g/><g class="span"><rect x="17.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T6" data-fragment-id="0"/><text x="22.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 22.5,-11.5 22.5,-15.5C22.5,-11.5 44.984375,-15.5 44.984375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(282.046875, 0)"><g/><g class="span"><rect x="6.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T7" data-fragment-id="0"/><text x="11.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 11.5,-11.5 11.5,-15.5C11.5,-11.5 22.5,-15.5 22.5,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(310.046875, 0)"><g/><g class="span"><rect x="-1.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T8" data-fragment-id="0"/><text x="2.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 2.5,-11.5 2.5,-15.5C2.5,-11.5 4.625,-15.5 4.625,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(322.375, 0)"><g/><g class="span"><rect x="0.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T9" data-fragment-id="0"/><text x="5.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 5.5,-11.5 5.5,-15.5C5.5,-11.5 11.25,-15.5 11.25,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(337.625, 0)"><g/><g class="span"><rect x="17.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T10" data-fragment-id="0"/><text x="22.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 22.5,-11.5 22.5,-15.5C22.5,-11.5 44.984375,-15.5 44.984375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(386.609375, 0)"><g/><g class="span"><rect x="17.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T11" data-fragment-id="0"/><text x="22.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 22.5,-11.5 22.5,-15.5C22.5,-11.5 44.984375,-15.5 44.984375,-11.5" class="curly" stroke="#000000"/></g></g><g class="arcs"><g data-from="T6" data-to="T7" class="edge" data-dependent="10" data-head="9" data-relation="aux"><text x="272.359375" y="-26" fill="black" data-arc-role="aux" data-arc-origin="T6" data-arc-target="T7" data-arc-ed="R3">aux</text><path d="M263.171875,-28.5L262.171875,-28.5Q259.171875,-28.5 256.171875,-22" style="stroke: black"/><path d="M284.546875,-28.5L285.546875,-28.5Q287.046875,-28.5 288.546875,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/></g><g data-from="T6" data-to="T8" class="edge" data-dependent="11" data-head="9" data-relation="punct"><text x="282.359375" y="-36" fill="black" data-arc-role="punct" data-arc-origin="T6" data-arc-target="T8" data-arc-ed="R4">punct</text><path d="M268.53125,-38.5L267.53125,-38.5Q261.8515625,-38.5 256.171875,-22" style="stroke: black"/><path d="M299.1875,-38.5L300.1875,-38.5Q304.3671875,-38.5 308.546875,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/></g><g data-from="T6" data-to="T9" class="edge" data-dependent="12" data-head="9" data-relation="goeswith"><text x="289.5234375" y="-45" fill="black" data-arc-role="goeswith" data-arc-origin="T6" data-arc-target="T9" data-arc-ed="R5">goeswith</text><path d="M268.0078125,-47.5L267.0078125,-47.5Q261.58984375,-47.5 256.171875,-22" style="stroke: black"/><path d="M314.0390625,-47.5L315.0390625,-47.5Q318.95703125,-47.5 322.875,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/></g><g data-from="T11" data-to="T6" class="edge" data-dependent="9" data-head="14" data-relation="advcl"><text x="330.140625" y="-54" fill="black" data-arc-role="advcl" data-arc-origin="T11" data-arc-target="T6" data-arc-ed="R2">advcl</text><path d="M314.390625,-56.5L271.171875,-56.5Q263.671875,-56.5 256.171875,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/><path d="M342.890625,-56.5L389.109375,-56.5Q396.609375,-56.5 404.109375,-22" style="stroke: black"/></g><g data-from="T6" data-to="T2" class="edge" data-dependent="5" data-head="9" data-relation="punct"><text x="150.8671875" y="-36" fill="black" data-arc-role="punct" data-arc-origin="T6" data-arc-target="T2" data-arc-ed="R1">punct</text><path d="M134.0390625,-38.5L70.390625,-38.5Q62.890625,-38.5 55.390625,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/><path d="M164.6953125,-38.5L231.34375,-38.5Q238.84375,-38.5 246.34375,-22" style="stroke: black"/></g><g data-from="T1" data-to="T11" class="edge" data-dependent="14" data-head="0" data-relation="root"><text x="215.71875" y="-63" fill="black" data-arc-role="root" data-arc-origin="T1" data-arc-target="T11" data-arc-ed="R6">root</text><path d="M205.5,-65.5L42.328125,-65.5Q34.828125,-65.5 27.328125,-22" style="stroke: black"/><path d="M228.9375,-65.5L389.109375,-65.5Q396.609375,-65.5 404.109375,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/></g></g></g><path marker-end="url(#drag_arrow)" class="drag_stroke" fill="none" visibility="hidden"/><g class="sentnum"><a xmlns:ns1="http://www.w3.org/1999/xlink" ns1:href="#undefined?focus=sent~1"><text x="-2" y="83" data-sent="1">1</text></a><path d="M0,0L0,87"/></g></svg>

@@ -1,0 +1,13 @@
+{
+  "name": "k-deprel",
+  "private": true,
+  "scripts": {
+    "build": "python3 scripts/build_site.py",
+    "build:diagrams": "python3 scripts/build_diagrams.py",
+    "check:diagrams": "python3 scripts/build_diagrams.py --check",
+    "check": "python3 scripts/validate_site.py"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

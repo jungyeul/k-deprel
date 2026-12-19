@@ -2,7 +2,7 @@
   "passed": true,
   "HTML_pages": 71,
   "relation_pages": 66,
-  "checked_local_links": 1716,
+  "checked_local_links": 1634,
   "preserved_research_examples": 204,
   "preserved_research_SVGs": 204,
   "Penn_relation_types": 30,
@@ -17,6 +17,9 @@
   "corpus_modified": false,
   "previous_guideline_modified": false,
   "browser_scripts_required": false,
+  "same_base_stylesheet_as_previous": true,
+  "Penn_SVG_renderer": "same pinned brat engine as k-ud-deprel",
+  "Penn_SVG_fingerprints_match_source_edges": true,
   "auxiliary_existing_xcomp_correspondence_review": 1090,
   "full_corpus_linguistic_conformity_claimed": false
 }

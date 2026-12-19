@@ -1,1 +1,596 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2310" height="156" viewBox="0 0 2310 156" role="img" aria-labelledby="title desc" data-example="306000-s00038-t13-original"><title id="title">더구나 베트남은 양국 업체의 과당경쟁을 교묘히 이용해 다른 나라에서는 찾아보기 힘든 디스카운트 오퍼(입찰을 할 때 입찰가 외에 만약 낙찰이 어려울 때는 이 가격까지라도 디스카운트를 해서 공사를 하겠다는 액수를 적어내는 일)라는 새로운 방식을 만들어 출혈경쟁을 유도하고 있다.</title><desc id="desc">acl: 방식을_37 → 오퍼_13; goeswith: 오퍼_13 → 라는_35</desc><metadata>{&quot;source_sent_id&quot;: &quot;306000.fid.utf8-s00038&quot;, &quot;displayed_token_range&quot;: [13, 37], &quot;edges&quot;: [{&quot;dependent&quot;: 13, &quot;head&quot;: 37, &quot;relation&quot;: &quot;acl&quot;}, {&quot;dependent&quot;: 35, &quot;head&quot;: 13, &quot;relation&quot;: &quot;goeswith&quot;}]}</metadata><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3f465d" stroke-width="1.3"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Arial,sans-serif}.edge path{fill:none;stroke:#3f465d;stroke-width:1.15}.word{font-size:17px;fill:#22273a}.number{font-size:11px;fill:#697183}.rel{font-family:ui-monospace,Menlo,monospace;font-size:12px;fill:#303574}</style><g class="edge" data-dependent="13" data-head="37" data-relation="acl"><path marker-end="url(#arrow)" d="M 2251.0 96 C 2251.0 34 50.5 34 50.5 96"/><rect x="1133.35" y="41.0" width="34.8" height="19" rx="3" fill="white"/><text class="rel" x="1150.75" y="54.0" text-anchor="middle">acl</text></g><g class="edge" data-dependent="35" data-head="13" data-relation="goeswith"><path marker-end="url(#arrow)" d="M 50.5 96 C 50.5 66 2067.5 66 2067.5 96"/><rect x="1022.6" y="65.0" width="72.8" height="19" rx="3" fill="white"/><text class="rel" x="1059.0" y="78.0" text-anchor="middle">goeswith</text></g><text class="word" x="50.5" y="118" text-anchor="middle">오퍼</text><text class="number" x="50.5" y="136" text-anchor="middle">13</text><text class="word" x="129.5" y="118" text-anchor="middle">(</text><text class="number" x="129.5" y="136" text-anchor="middle">14</text><text class="word" x="217.0" y="118" text-anchor="middle">입찰을</text><text class="number" x="217.0" y="136" text-anchor="middle">15</text><text class="word" x="304.5" y="118" text-anchor="middle">할</text><text class="number" x="304.5" y="136" text-anchor="middle">16</text><text class="word" x="383.5" y="118" text-anchor="middle">때</text><text class="number" x="383.5" y="136" text-anchor="middle">17</text><text class="word" x="471.0" y="118" text-anchor="middle">입찰가</text><text class="number" x="471.0" y="136" text-anchor="middle">18</text><text class="word" x="558.5" y="118" text-anchor="middle">외에</text><text class="number" x="558.5" y="136" text-anchor="middle">19</text><text class="word" x="637.5" y="118" text-anchor="middle">만약</text><text class="number" x="637.5" y="136" text-anchor="middle">20</text><text class="word" x="725.0" y="118" text-anchor="middle">낙찰이</text><text class="number" x="725.0" y="136" text-anchor="middle">21</text><text class="word" x="821.0" y="118" text-anchor="middle">어려울</text><text class="number" x="821.0" y="136" text-anchor="middle">22</text><text class="word" x="908.5" y="118" text-anchor="middle">때는</text><text class="number" x="908.5" y="136" text-anchor="middle">23</text><text class="word" x="987.5" y="118" text-anchor="middle">이</text><text class="number" x="987.5" y="136" text-anchor="middle">24</text><text class="word" x="1102.0" y="118" text-anchor="middle">가격까지라도</text><text class="number" x="1102.0" y="136" text-anchor="middle">25</text><text class="word" x="1252.0" y="118" text-anchor="middle">디스카운트를</text><text class="number" x="1252.0" y="136" text-anchor="middle">26</text><text class="word" x="1366.5" y="118" text-anchor="middle">해서</text><text class="number" x="1366.5" y="136" text-anchor="middle">27</text><text class="word" x="1454.0" y="118" text-anchor="middle">공사를</text><text class="number" x="1454.0" y="136" text-anchor="middle">28</text><text class="word" x="1559.0" y="118" text-anchor="middle">하겠다는</text><text class="number" x="1559.0" y="136" text-anchor="middle">29</text><text class="word" x="1664.0" y="118" text-anchor="middle">액수를</text><text class="number" x="1664.0" y="136" text-anchor="middle">30</text><text class="word" x="1751.5" y="118" text-anchor="middle">적어</text><text class="number" x="1751.5" y="136" text-anchor="middle">31</text><text class="word" x="1830.5" y="118" text-anchor="middle">내는</text><text class="number" x="1830.5" y="136" text-anchor="middle">32</text><text class="word" x="1909.5" y="118" text-anchor="middle">일</text><text class="number" x="1909.5" y="136" text-anchor="middle">33</text><text class="word" x="1988.5" y="118" text-anchor="middle">)</text><text class="number" x="1988.5" y="136" text-anchor="middle">34</text><text class="word" x="2067.5" y="118" text-anchor="middle">라는</text><text class="number" x="2067.5" y="136" text-anchor="middle">35</text><text class="word" x="2155.0" y="118" text-anchor="middle">새로운</text><text class="number" x="2155.0" y="136" text-anchor="middle">36</text><text class="word" x="2251.0" y="118" text-anchor="middle">방식을</text><text class="number" x="2251.0" y="136" text-anchor="middle">37</text></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-8 0 815 80" width="1101" height="108" style="width:100%;height:100%;background:white" role="img" aria-labelledby="title description" data-example="306000-s00038-t13-original" data-edge-count="2" data-graph-sha256="1b90028f00083dfe9bd31df15c82232d28cfa41270dfeea31a76695661e18d0b"><title id="title">더구나 베트남은 양국 업체의 과당경쟁을 교묘히 이용해 다른 나라에서는 찾아보기 힘든 디스카운트 오퍼(입찰을 할 때 입찰가 외에 만약 낙찰이 어려울 때는 이 가격까지라도 디스카운트를 해서 공사를 하겠다는 액수를 적어내는 일)라는 새로운 방식을 만들어 출혈경쟁을 유도하고 있다.</title><desc id="description">acl: 방식을_37 → 오퍼_13; goeswith: 오퍼_13 → 라는_35</desc><style>/* -*- Mode: CSS; tab-width: 2; indent-tabs-mode: nil; -*- */
+/* vim:set ft=css ts=2 sw=2 sts=2 autoindent: */
+
+/* Styling for annotations */
+
+#svg {
+  margin: 34px auto 100px;
+  padding-top: 15px;
+}
+
+.center_wrapper {
+  display: table;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+}
+.center_wrapper &gt; div {
+  display: table-cell;
+  vertical-align: middle;
+}
+.center_wrapper &gt; div &gt; div {
+  /* match jQuery UI .ui-widget-content color */
+  color: #2e6e9e;
+  margin-left: auto;
+  margin-right: auto;
+  width: 30em;
+  font-size: 12px;
+  font-family: 'Liberation Sans', Verdana, Arial, Helvetica, sans-serif;
+}
+.center_wrapper &gt; div &gt; div h1 {
+  text-align: center;
+  font-size: 14px;
+}
+#no_svg_wrapper {
+  display: none;
+}
+
+svg {
+  width: 100%;
+  height: 1px;
+  border: 1px solid #7fa2ff;
+  font-size: 15px;
+  /* font-size: 14px; */
+}
+svg.reselect {
+  border: 1px solid #ff3333;
+}
+div.haserror &gt; svg {
+  border: 1px solid red;
+}
+
+/* "basic" font */
+text {
+  font-size: 13px;
+  font-family: 'Liberation Sans', Verdana, Arial, Helvetica, sans-serif;
+}
+
+@-webkit-keyframes pulse {
+  0% { color: #9999ff; margin-top: 0; }
+  50% { color: #ffffff; margin-top: 7px; }
+  100% { color: #9999ff; margin-top: 0; }
+}
+
+path {
+  pointer-events: none;
+}
+
+/* "basic" font */
+.span text {
+  /*  font-size: 10.5px; */
+  font-size: 10px;
+  text-anchor: middle;
+  font-family: 'PT Sans Caption', sans-serif;
+  pointer-events: none;
+}
+
+/* this should likely match span font */
+.span_type_label {
+  font-size: 11px;
+  font-family: 'PT Sans Caption', sans-serif;
+}
+/* this should likely match arc font */
+.arc_type_label {
+  font-size: 11px;
+  font-family: 'PT Sans Caption', sans-serif;
+}
+.attribute_type_label .ui-button-text {
+  font-size: 11px;
+  font-family: 'PT Sans Caption', sans-serif;
+}
+
+.span rect {
+  stroke-width: 0.75;
+}
+
+.glyph {
+  fill: #444444;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+.attribute_warning {
+  baseline-shift: super;
+  font-size: 70%;
+}
+
+.span rect.False_positive {
+  stroke: #ff4141;
+  stroke-width: 2;
+}
+
+.shadow_True_positive {
+  fill: #00ff00;
+}
+
+.shadow_False_positive {
+  fill: #ff4141;
+}
+
+#commentpopup.comment_False_positive {
+  background-color: #ff4141;
+}
+
+.span rect.False_negative {
+  stroke: #c20000;
+  fill: #ffffff;
+  stroke-width: 2;
+}
+
+.shadow_False_negative {
+  fill: #c20000;
+}
+
+#commentpopup.comment_False_negative {
+  background-color: #c20000;
+}
+
+.span rect.AnnotationError {
+  stroke-width: 1;
+}
+
+.shadow_AnnotationError {
+  fill: #ff0000;
+}
+
+#commentpopup.comment_AnnotationError {
+  background-color: #ff7777;
+}
+
+.span rect.AnnotationWarning {
+  stroke-width: 1;
+}
+
+.shadow_AnnotationWarning {
+  fill: #ff8800;
+}
+
+#commentpopup.comment_AnnotationWarning {
+  background-color: #ff9900;
+}
+
+.shadow_AnnotatorNotes {
+  /* fill: #00cc00; */
+  fill: #3ab7ee;
+}
+#commentpopup.comment_AnnotatorNotes {
+  /* background-color: #00cc00; */
+  /* background-color: #DAF7DC; */
+  background-color: #d7e7ee;
+}
+
+.shadow_Normalized {
+  /* fill: #00cc00; */
+  fill: #3aee37;
+}
+#commentpopup.comment_Normalized {
+  /* background-color: #00cc00; */
+  /* background-color: #DAF7DC; */
+  background-color: #d7eee7;
+}
+rect.Normalized {
+  stroke-width: 1.5;
+}
+
+.shadow_AnnotationIncomplete {
+  fill: #aaaaaa;
+}
+.span rect.AnnotationIncomplete {
+  stroke: #002200;
+  stroke-width: 0.5;
+  fill: #ffffff;
+}
+#commentpopup.comment_AnnotationIncomplete {
+  background-color: #ffff77;
+}
+
+.shadow_AnnotationUnconfirmed {
+  fill: #eeeeee;
+}
+.span rect.AnnotationUnconfirmed {
+  stroke: #002200;
+  stroke-width: 0.5;
+  opacity : 0.5;
+}
+#commentpopup.comment_AnnotationUnconfirmed {
+  background-color: #ddddff;
+}
+
+.span rect.True_positive {
+  /* stroke: #007700; */
+}
+
+rect.shadow_EditHighlight {
+  fill: #ffff99;
+}
+.shadow_EditHighlight_arc {
+  stroke: #ffff99;
+}
+
+.span path {
+  fill: none;
+}
+
+.span path.curly {
+  /* 'stroke' def here blocks 'stroke' set in JS..? */
+  /* stroke: grey; */
+  stroke-width: 0.5;
+}
+
+.span path.boxcross {
+  stroke: black;
+  opacity: 0.5;
+}
+
+.arcs path {
+  stroke: #989898;
+  fill: none;
+  stroke-width: 1;
+}
+
+.arcs .highlight path {
+  stroke: #000000;
+  stroke-width: 1.5;
+  opacity: 1;
+}
+.arcs .highlight text {
+  stroke: black;
+  fill: black;
+  stroke-width: 0.5;
+}
+.span.highlight rect {
+  stroke-width: 2px;
+}
+.span rect.reselect {
+  stroke-width: 2px;
+}
+.span rect.reselectTarget {
+  stroke-width: 2px;
+}
+.arcs .reselect path {
+  stroke-width: 2px;
+  stroke: #ff0000 !important;
+}
+.arcs .reselect text {
+  fill: #ff0000 !important;
+}
+
+.span rect.badTarget {
+  stroke: #f00;
+}
+
+.arcs text {
+  font-size: 9px;
+  text-anchor: middle;
+  font-family: 'PT Sans Caption', sans-serif;
+  /* dominant-baseline: central; */
+  cursor: default;
+}
+
+.background0 {
+  stroke: none;
+  fill: #ffffff;
+}
+
+.background1 {
+  stroke: none;
+  fill: #eeeeee;
+}
+
+.backgroundHighlight {
+  stroke: none;
+  fill: #ffff99;
+}
+
+.sentnum text {
+  display: none; /* sentence number disabled for the time being. */
+  fill: #999999;
+  text-anchor: end;
+}
+
+.sentnum path {
+  display: none; /* sentence number disabled for the time being. */
+  stroke: #999999;
+  stroke-width: 1px;
+}
+
+.span_cue {
+  fill: #eeeeee !important;
+}
+
+.drag_stroke {
+  stroke: black;
+}
+.drag_fill {
+  fill: black;
+}
+
+
+.dialog {
+  display: none;
+}
+#span_free_div, #arc_free_div {
+  float: left;
+}
+fieldset {
+  /* match relevant parts of jQuery UI .ui-widget-content */
+  border: 1px solid #a6c9e2;
+  /* round corners, same as jQuery UI .ui-corner-all */
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  border-radius: 5px;
+  /* to prevent border from running into legend */
+  margin-top: 5px;
+}
+fieldset legend {
+  font-weight: bold;
+  font-size: 90%;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  border-radius: 3px;
+  background-color: #70a8d2;
+  color: white;
+  padding-left: 0.5em;
+  padding-right: 0.5em;
+}
+.label-like {
+   /* for UI consistency, this should match the "fieldset legend" style;
+      sorry about the duplication. */
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 90%;
+  /* match jQuery UI .ui-widget-content color */
+  color: #2e6e9e;
+}
+
+.accesskey {
+  text-decoration: underline;
+}
+
+
+.shadow {
+  -moz-box-shadow: 5px 5px 5px #444444;
+  -webkit-box-shadow: 5px 5px 5px #444444;
+  box-shadow: 5px 5px 5px #444444;
+}
+
+#span_selected, #arc_origin, #arc_target {
+  font-weight: bold;
+}
+
+#commentpopup {
+  font-family: 'Liberation Sans', Verdana, Arial, Helvetica, sans-serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  opacity: 0.95;
+  padding: 10px;
+  display: none;
+  border: 1px outset #000000;
+  background-color: #f5f5f9;
+  /* background-color: #d7e7ee; */
+  /* background-color: #eeeeee; */
+  color: #000000;
+  z-index: 20;
+  -moz-box-shadow: 5px 5px 5px #aaaaaa;
+  -webkit-box-shadow: 5px 5px 5px #aaaaaa;
+  box-shadow: 5px 5px 5px #aaaaaa;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  border-radius: 3px;
+  max-width: 80%;
+}
+#more_info_readme {
+  height: 350px;
+}
+#readme_container {
+  position: relative;
+}
+#more_readme_button {
+  padding: 2px 5px;
+  position: absolute;
+  top: -2px;
+  right: -2px;
+}
+
+.comment_id {
+  vertical-align: top;
+  float:right;
+  font-size: 75%;
+  font-family: monospace;
+  color: #333333;
+}
+.comment_type {
+  /* font-weight: bold; */
+}
+.comment_text {
+  font-weight: bold;
+}
+.comment_type_id_wrapper {
+  /* padding for floating ID */
+  padding-right: 2em;
+}
+.norm_info_label {
+  font-weight: bold;
+  font-size: 80%;
+}
+.norm_info_value {
+  font-size: 80%;
+}
+.norm_info_img {
+  float: right;
+  margin-left: 1em;
+}
+
+#search_form select {
+  width: 100%; /* deal with overflowing selectboxes */
+}
+
+.scroll_fset {
+  height: 200px;
+}
+.scroll_fset fieldset {
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+/* HACK to display &lt;legend&gt; properly */
+  .scroll_fset {
+    margin-bottom: 2.5em;
+  }
+  .scroll_fset fieldset {
+    padding-bottom: 2em;
+  }
+/* end HACK */
+.scroll_fset div.scroller {
+  overflow: auto;
+  width: 100%;
+  height: 100%;
+}
+
+#span_highlight_link, #arc_highlight_link, #viewspan_highlight_link {
+  float: right;
+}
+
+.unselectable {
+   -moz-user-select: -moz-none;
+   -khtml-user-select: none;
+   -webkit-user-select: none;
+   -o-user-select: none;
+   user-select: none;
+   cursor: default;
+}
+
+
+
+/* Apple iPad, iPhone, iPod */
+
+* {
+   -webkit-tap-highlight-color: rgba(0,0,0,0);
+   -webkit-text-size-adjust: none;
+   select: none;
+}
+
+.span rect.AddedAnnotation {
+  stroke: #ff4141;
+  stroke-width: 2;
+}
+.shadow_AddedAnnotation {
+  fill: #ff4141;
+}
+#commentpopup.comment_AddedAnnotation {
+  background-color: #ffcccc;
+}
+.span rect.MissingAnnotation {
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+.shadow_MissingAnnotation {
+  fill: #ff4141;
+  opacity: 0.3;
+}
+#commentpopup.comment_MissingAnnotation {
+  background-color: #ffcccc;
+}
+.span rect.MissingAnnotation + text {
+  opacity: 0.5;
+}
+.span rect.ChangedAnnotation {
+  stroke: #ffff99;
+  stroke-width: 2;
+}
+.shadow_ChangedAnnotation {
+  fill: #ff4141;
+}
+#commentpopup.comment_ChangedAnnotation {
+  background-color: #ffcccc;
+}
+
+/* embedding */
+pre.embedding {
+  padding: 0;
+  border: none;
+  overflow: visible;
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  border-radius: 0;
+  background: none;
+  white-space: normal;
+}
+
+/* same margins for &lt;div&gt; and &lt;pre&gt;&lt;div&gt; variants */
+.embedding,
+.embedding.embedded-wrapper {
+  margin: 0.5em 0;
+}
+
+pre.embedded-wrapper,
+code.embedded-wrapper,
+.embedded-wrapper {
+  margin: 0;
+  padding: 0;
+  border: none;
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  border-radius: 0;
+  background: none;
+  white-space: normal;
+}
+
+.show-hide-div {
+  text-align: right;
+}
+.show-hide-toggle {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  margin-left: 10px;
+  margin-right: 10px;
+  -moz-border-bottom-left-radius: 0px;
+  -moz-border-bottom-right-radius: 0px;
+  -webkit-border-bottom-left-radius: 0px;
+  -webkit-border-bottom-right-radius: 0px;
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
+.show-hide-toggle .ui-button-text {
+  padding: 1px 4px;
+  font-size: 9px;
+}
+.embedded-brat-data {
+  display: block;
+  width: 100%;
+  height: 100px;
+  font-size: 11px;
+  border: 2px inset
+}
+a.doclink {
+/*   text-decoration: none; */
+}
+a.doclabel {
+  /* doc link with type label as text (#72), style based on .code */
+  line-height: 1.4;
+/*   font: 12px 'Bitstream Vera Sans Mono','Courier',monospace; */
+  font-family: 'Bitstream Vera Sans Mono','Courier',monospace;
+  margin: 0 2px;
+/*   padding: 0 5px; */
+}
+
+.ui-tabs .ui-tabs-nav li {
+    /* override tab font text */
+    font-size: 90%;
+}
+
+svg{border:0;background:white} text{font-family:"Liberation Sans",Arial,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+.span text,.arcs text{font-family:"PT Sans Caption",Arial,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}</style><metadata>{"source_sent_id":"306000.fid.utf8-s00038","displayed_token_range":[13,37],"tokens":[{"id":13,"form":"오퍼"},{"id":14,"form":"("},{"id":15,"form":"입찰을"},{"id":16,"form":"할"},{"id":17,"form":"때"},{"id":18,"form":"입찰가"},{"id":19,"form":"외에"},{"id":20,"form":"만약"},{"id":21,"form":"낙찰이"},{"id":22,"form":"어려울"},{"id":23,"form":"때는"},{"id":24,"form":"이"},{"id":25,"form":"가격까지라도"},{"id":26,"form":"디스카운트를"},{"id":27,"form":"해서"},{"id":28,"form":"공사를"},{"id":29,"form":"하겠다는"},{"id":30,"form":"액수를"},{"id":31,"form":"적어"},{"id":32,"form":"내는"},{"id":33,"form":"일"},{"id":34,"form":")"},{"id":35,"form":"라는"},{"id":36,"form":"새로운"},{"id":37,"form":"방식을"}],"edges":[{"dependent_id":13,"head_id":37,"relation":"acl","dependent":"오퍼_13","head":"방식을_37"},{"dependent_id":35,"head_id":13,"relation":"goeswith","dependent":"라는_35","head":"오퍼_13"}]}</metadata><!-- document: undefined/undefined --><defs><filter id="Gaussian_Blur"><fegaussianblur in="SourceGraphic" stddeviation="2"/></filter><marker id="drag_arrow" refX="5" refY="2.5" markerWidth="5" markerHeight="5" orient="auto" markerUnits="strokeWidth" class="drag_fill"><polyline points="0,0 5,2.5 0,5 0.2,2.5"/></marker><marker id="arrow_triangle_5_black" refX="5" refY="2.5" markerWidth="5" markerHeight="5" orient="auto" markerUnits="strokeWidth" fill="black"><polyline points="0,0 5,2.5 0,5 0.4166666666666667,2.5"/></marker><marker id="arrow_triangle_3_5_black" refX="3" refY="2.5" markerWidth="3" markerHeight="5" orient="auto" markerUnits="strokeWidth" fill="black"><polyline points="0,0 3,2.5 0,5 0.25,2.5"/></marker></defs><g class="background"><rect x="0" y="4" width="2500" height="67" class="background0"/></g><g class="glow"/><g class="highlight"><rect x="4" y="54" width="22.5" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="32" y="54" width="4.34375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="44.328125" y="54" width="33.75" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="82.078125" y="54" width="11.25" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="97.328125" y="54" width="11.25" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="112.578125" y="54" width="33.75" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="150.328125" y="54" width="22.5" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="176.828125" y="54" width="22.5" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="203.328125" y="54" width="33.75" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="241.078125" y="54" width="33.75" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="278.828125" y="54" width="22.5" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="305.328125" y="54" width="11.25" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="320.578125" y="54" width="67.484375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="392.0625" y="54" width="67.484375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="463.546875" y="54" width="22.5" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="490.046875" y="54" width="33.75" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="527.796875" y="54" width="44.984375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="576.78125" y="54" width="33.75" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="614.53125" y="54" width="22.5" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="641.03125" y="54" width="22.5" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="667.53125" y="54" width="11.25" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="684.28125" y="54" width="4.34375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="696.609375" y="54" width="22.5" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="723.109375" y="54" width="33.75" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="760.859375" y="54" width="33.75" height="14" fill="#e5ecfe" rx="3" ry="3"/></g><g class="text"><text x="0" y="0"><tspan x="4" y="65" data-chunk-id="0">오퍼 </tspan><tspan x="32" y="65" data-chunk-id="1">( </tspan><tspan x="44.328125" y="65" data-chunk-id="2">입찰을 </tspan><tspan x="82.078125" y="65" data-chunk-id="3">할 </tspan><tspan x="97.328125" y="65" data-chunk-id="4">때 </tspan><tspan x="112.578125" y="65" data-chunk-id="5">입찰가 </tspan><tspan x="150.328125" y="65" data-chunk-id="6">외에 </tspan><tspan x="176.828125" y="65" data-chunk-id="7">만약 </tspan><tspan x="203.328125" y="65" data-chunk-id="8">낙찰이 </tspan><tspan x="241.078125" y="65" data-chunk-id="9">어려울 </tspan><tspan x="278.828125" y="65" data-chunk-id="10">때는 </tspan><tspan x="305.328125" y="65" data-chunk-id="11">이 </tspan><tspan x="320.578125" y="65" data-chunk-id="12">가격까지라도 </tspan><tspan x="392.0625" y="65" data-chunk-id="13">디스카운트를 </tspan><tspan x="463.546875" y="65" data-chunk-id="14">해서 </tspan><tspan x="490.046875" y="65" data-chunk-id="15">공사를 </tspan><tspan x="527.796875" y="65" data-chunk-id="16">하겠다는 </tspan><tspan x="576.78125" y="65" data-chunk-id="17">액수를 </tspan><tspan x="614.53125" y="65" data-chunk-id="18">적어 </tspan><tspan x="641.03125" y="65" data-chunk-id="19">내는 </tspan><tspan x="667.53125" y="65" data-chunk-id="20">일 </tspan><tspan x="684.28125" y="65" data-chunk-id="21">) </tspan><tspan x="696.609375" y="65" data-chunk-id="22">라는 </tspan><tspan x="723.109375" y="65" data-chunk-id="23">새로운 </tspan><tspan x="760.859375" y="65" data-chunk-id="24">방식을</tspan></text></g><g transform="translate(0, 65)"><g/><g transform="translate(4, 0)"><g/><g class="span"><rect x="6.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T1" data-fragment-id="0"/><text x="11.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 11.5,-11.5 11.5,-15.5C11.5,-11.5 22.5,-15.5 22.5,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(32, 0)"><g/><g class="span"><rect x="-1.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T2" data-fragment-id="0"/><text x="2.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 2.5,-11.5 2.5,-15.5C2.5,-11.5 4.34375,-15.5 4.34375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(44.328125, 0)"><g/><g class="span"><rect x="11.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T3" data-fragment-id="0"/><text x="16.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 16.5,-11.5 16.5,-15.5C16.5,-11.5 33.75,-15.5 33.75,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(82.078125, 0)"><g/><g class="span"><rect x="0.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T4" data-fragment-id="0"/><text x="5.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 5.5,-11.5 5.5,-15.5C5.5,-11.5 11.25,-15.5 11.25,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(97.328125, 0)"><g/><g class="span"><rect x="0.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T5" data-fragment-id="0"/><text x="5.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 5.5,-11.5 5.5,-15.5C5.5,-11.5 11.25,-15.5 11.25,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(112.578125, 0)"><g/><g class="span"><rect x="11.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T6" data-fragment-id="0"/><text x="16.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 16.5,-11.5 16.5,-15.5C16.5,-11.5 33.75,-15.5 33.75,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(150.328125, 0)"><g/><g class="span"><rect x="6.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T7" data-fragment-id="0"/><text x="11.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 11.5,-11.5 11.5,-15.5C11.5,-11.5 22.5,-15.5 22.5,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(176.828125, 0)"><g/><g class="span"><rect x="6.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T8" data-fragment-id="0"/><text x="11.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 11.5,-11.5 11.5,-15.5C11.5,-11.5 22.5,-15.5 22.5,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(203.328125, 0)"><g/><g class="span"><rect x="11.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T9" data-fragment-id="0"/><text x="16.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 16.5,-11.5 16.5,-15.5C16.5,-11.5 33.75,-15.5 33.75,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(241.078125, 0)"><g/><g class="span"><rect x="11.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T10" data-fragment-id="0"/><text x="16.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 16.5,-11.5 16.5,-15.5C16.5,-11.5 33.75,-15.5 33.75,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(278.828125, 0)"><g/><g class="span"><rect x="6.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T11" data-fragment-id="0"/><text x="11.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 11.5,-11.5 11.5,-15.5C11.5,-11.5 22.5,-15.5 22.5,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(305.328125, 0)"><g/><g class="span"><rect x="0.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T12" data-fragment-id="0"/><text x="5.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 5.5,-11.5 5.5,-15.5C5.5,-11.5 11.25,-15.5 11.25,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(320.578125, 0)"><g/><g class="span"><rect x="28.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T13" data-fragment-id="0"/><text x="33.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 33.5,-11.5 33.5,-15.5C33.5,-11.5 67.484375,-15.5 67.484375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(392.0625, 0)"><g/><g class="span"><rect x="28.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T14" data-fragment-id="0"/><text x="33.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 33.5,-11.5 33.5,-15.5C33.5,-11.5 67.484375,-15.5 67.484375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(463.546875, 0)"><g/><g class="span"><rect x="6.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T15" data-fragment-id="0"/><text x="11.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 11.5,-11.5 11.5,-15.5C11.5,-11.5 22.5,-15.5 22.5,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(490.046875, 0)"><g/><g class="span"><rect x="11.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T16" data-fragment-id="0"/><text x="16.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 16.5,-11.5 16.5,-15.5C16.5,-11.5 33.75,-15.5 33.75,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(527.796875, 0)"><g/><g class="span"><rect x="17.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T17" data-fragment-id="0"/><text x="22.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 22.5,-11.5 22.5,-15.5C22.5,-11.5 44.984375,-15.5 44.984375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(576.78125, 0)"><g/><g class="span"><rect x="11.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T18" data-fragment-id="0"/><text x="16.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 16.5,-11.5 16.5,-15.5C16.5,-11.5 33.75,-15.5 33.75,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(614.53125, 0)"><g/><g class="span"><rect x="6.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T19" data-fragment-id="0"/><text x="11.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 11.5,-11.5 11.5,-15.5C11.5,-11.5 22.5,-15.5 22.5,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(641.03125, 0)"><g/><g class="span"><rect x="6.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T20" data-fragment-id="0"/><text x="11.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 11.5,-11.5 11.5,-15.5C11.5,-11.5 22.5,-15.5 22.5,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(667.53125, 0)"><g/><g class="span"><rect x="0.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T21" data-fragment-id="0"/><text x="5.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 5.5,-11.5 5.5,-15.5C5.5,-11.5 11.25,-15.5 11.25,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(684.28125, 0)"><g/><g class="span"><rect x="-1.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T22" data-fragment-id="0"/><text x="2.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 2.5,-11.5 2.5,-15.5C2.5,-11.5 4.34375,-15.5 4.34375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(696.609375, 0)"><g/><g class="span"><rect x="6.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T23" data-fragment-id="0"/><text x="11.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 11.5,-11.5 11.5,-15.5C11.5,-11.5 22.5,-15.5 22.5,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(723.109375, 0)"><g/><g class="span"><rect x="11.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T24" data-fragment-id="0"/><text x="16.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 16.5,-11.5 16.5,-15.5C16.5,-11.5 33.75,-15.5 33.75,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(760.859375, 0)"><g/><g class="span"><rect x="11.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T25" data-fragment-id="0"/><text x="16.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 16.5,-11.5 16.5,-15.5C16.5,-11.5 33.75,-15.5 33.75,-11.5" class="curly" stroke="#000000"/></g></g><g class="arcs"><g data-from="T1" data-to="T23" class="edge" data-dependent="35" data-head="13" data-relation="goeswith"><text x="361.71875" y="-36" fill="black" data-arc-role="goeswith" data-arc-origin="T1" data-arc-target="T23" data-arc-ed="R2">goeswith</text><path d="M340.203125,-38.5L35.328125,-38.5Q27.828125,-38.5 20.328125,-22" style="stroke: black"/><path d="M386.234375,-38.5L688.109375,-38.5Q695.609375,-38.5 703.109375,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/></g><g data-from="T25" data-to="T1" class="edge" data-dependent="13" data-head="37" data-relation="acl"><text x="396.34375" y="-45" fill="black" data-arc-role="acl" data-arc-origin="T25" data-arc-target="T1" data-arc-ed="R1">acl</text><path d="M385.828125,-47.5L35.328125,-47.5Q27.828125,-47.5 20.328125,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/><path d="M403.859375,-47.5L757.359375,-47.5Q764.859375,-47.5 772.359375,-22" style="stroke: black"/></g></g></g><path marker-end="url(#drag_arrow)" class="drag_stroke" fill="none" visibility="hidden"/><g class="sentnum"><a xmlns:ns1="http://www.w3.org/1999/xlink" ns1:href="#undefined?focus=sent~1"><text x="-2" y="65" data-sent="1">1</text></a><path d="M0,0L0,69"/></g></svg>

@@ -1,0 +1,11 @@
+/* Layout for the additional comparison and evidence content. */
+.penn-example .metadata{font-size:.84rem;color:var(--muted);margin:.18rem 0}
+.penn-example>h3{margin-bottom:.4rem}
+.criteria{padding-left:1.3rem}.criteria li{margin:.5rem 0}
+.prior-label,.unit-note{color:var(--muted);font-size:.86rem}
+.comparison-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin-top:1.2rem}
+.comparison-panel{min-width:0}.comparison-panel>h3{margin-bottom:.8rem}
+.comparison-panel .example-list{padding-left:0}
+.arc-table{table-layout:auto}.evidence ul{padding-left:1.3rem}
+@media(max-width:50rem){.comparison-grid{grid-template-columns:1fr}}
+@media print{.comparison-grid{display:block}}

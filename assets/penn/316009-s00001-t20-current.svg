@@ -1,1 +1,596 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1294" height="220" viewBox="0 0 1294 220" role="img" aria-labelledby="title desc" data-example="316009-s00001-t20-current"><title id="title">한국을 비롯해 금융 위기를 겪은 아시아 5 개국은 올해 확고한 경제 회복세를 보이며 내년에도 그 추세가 유지될 것이라고 휴버트 나이스 전 국제통화기금(IMF) 아시아, 태평양국장이 16 일 전망했다.</title><desc id="desc">flat: 나이스_20 → 휴버트_19; flat: 태평양국장이_28 → 나이스_20; det: 태평양국장이_28 → 전_21; nmod: 태평양국장이_28 → 국제통화기금_22; appos: 국제통화기금_22 → IMF_24; nsubj: 전망했다_31 → 태평양국장이_28</desc><metadata>{&quot;source_sent_id&quot;: &quot;316009.fid.utf8-s00001&quot;, &quot;displayed_token_range&quot;: [19, 31], &quot;edges&quot;: [{&quot;dependent&quot;: 19, &quot;head&quot;: 20, &quot;relation&quot;: &quot;flat&quot;}, {&quot;dependent&quot;: 20, &quot;head&quot;: 28, &quot;relation&quot;: &quot;flat&quot;}, {&quot;dependent&quot;: 21, &quot;head&quot;: 28, &quot;relation&quot;: &quot;det&quot;}, {&quot;dependent&quot;: 22, &quot;head&quot;: 28, &quot;relation&quot;: &quot;nmod&quot;}, {&quot;dependent&quot;: 24, &quot;head&quot;: 22, &quot;relation&quot;: &quot;appos&quot;}, {&quot;dependent&quot;: 28, &quot;head&quot;: 31, &quot;relation&quot;: &quot;nsubj&quot;}]}</metadata><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3f465d" stroke-width="1.3"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Arial,sans-serif}.edge path{fill:none;stroke:#3f465d;stroke-width:1.15}.word{font-size:17px;fill:#22273a}.number{font-size:11px;fill:#697183}.rel{font-family:ui-monospace,Menlo,monospace;font-size:12px;fill:#303574}</style><g class="edge" data-dependent="19" data-head="20" data-relation="flat"><path marker-end="url(#arrow)" d="M 155.0 160 C 155.0 130 59.0 130 59.0 160"/><rect x="85.8" y="129.0" width="42.4" height="19" rx="3" fill="white"/><text class="rel" x="107.0" y="142.0" text-anchor="middle">flat</text></g><g class="edge" data-dependent="20" data-head="28" data-relation="flat"><path marker-end="url(#arrow)" d="M 936.0 160 C 936.0 34 155.0 34 155.0 160"/><rect x="524.3" y="57.0" width="42.4" height="19" rx="3" fill="white"/><text class="rel" x="545.5" y="70.0" text-anchor="middle">flat</text></g><g class="edge" data-dependent="21" data-head="28" data-relation="det"><path marker-end="url(#arrow)" d="M 936.0 160 C 936.0 66 242.5 66 242.5 160"/><rect x="571.85" y="81.0" width="34.8" height="19" rx="3" fill="white"/><text class="rel" x="589.25" y="94.0" text-anchor="middle">det</text></g><g class="edge" data-dependent="22" data-head="28" data-relation="nmod"><path marker-end="url(#arrow)" d="M 936.0 160 C 936.0 98 357.0 98 357.0 160"/><rect x="625.3" y="105.0" width="42.4" height="19" rx="3" fill="white"/><text class="rel" x="646.5" y="118.0" text-anchor="middle">nmod</text></g><g class="edge" data-dependent="24" data-head="22" data-relation="appos"><path marker-end="url(#arrow)" d="M 357.0 160 C 357.0 130 559.0 130 559.0 160"/><rect x="433.0" y="129.0" width="50.0" height="19" rx="3" fill="white"/><text class="rel" x="458.0" y="142.0" text-anchor="middle">appos</text></g><g class="edge" data-dependent="28" data-head="31" data-relation="nsubj"><path marker-end="url(#arrow)" d="M 1226.0 160 C 1226.0 130 936.0 130 936.0 160"/><rect x="1056.0" y="129.0" width="50.0" height="19" rx="3" fill="white"/><text class="rel" x="1081.0" y="142.0" text-anchor="middle">nsubj</text></g><text class="word" x="59.0" y="182" text-anchor="middle">휴버트</text><text class="number" x="59.0" y="200" text-anchor="middle">19</text><text class="word" x="155.0" y="182" text-anchor="middle">나이스</text><text class="number" x="155.0" y="200" text-anchor="middle">20</text><text class="word" x="242.5" y="182" text-anchor="middle">전</text><text class="number" x="242.5" y="200" text-anchor="middle">21</text><text class="word" x="357.0" y="182" text-anchor="middle">국제통화기금</text><text class="number" x="357.0" y="200" text-anchor="middle">22</text><text class="word" x="471.5" y="182" text-anchor="middle">(</text><text class="number" x="471.5" y="200" text-anchor="middle">23</text><text class="word" x="559.0" y="182" text-anchor="middle">IMF</text><text class="number" x="559.0" y="200" text-anchor="middle">24</text><text class="word" x="646.5" y="182" text-anchor="middle">)</text><text class="number" x="646.5" y="200" text-anchor="middle">25</text><text class="word" x="734.0" y="182" text-anchor="middle">아시아</text><text class="number" x="734.0" y="200" text-anchor="middle">26</text><text class="word" x="821.5" y="182" text-anchor="middle">,</text><text class="number" x="821.5" y="200" text-anchor="middle">27</text><text class="word" x="936.0" y="182" text-anchor="middle">태평양국장이</text><text class="number" x="936.0" y="200" text-anchor="middle">28</text><text class="word" x="1050.5" y="182" text-anchor="middle">16</text><text class="number" x="1050.5" y="200" text-anchor="middle">29</text><text class="word" x="1129.5" y="182" text-anchor="middle">일</text><text class="number" x="1129.5" y="200" text-anchor="middle">30</text><text class="word" x="1226.0" y="182" text-anchor="middle">전망했다</text><text class="number" x="1226.0" y="200" text-anchor="middle">31</text></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-8 0 446 98" width="603" height="133" style="width:100%;height:100%;background:white" role="img" aria-labelledby="title description" data-example="316009-s00001-t20-current" data-edge-count="6" data-graph-sha256="2ee25d263d93eeb60431aa769071b2b39e024b356a3ca051f0e5de999f531051"><title id="title">한국을 비롯해 금융 위기를 겪은 아시아 5 개국은 올해 확고한 경제 회복세를 보이며 내년에도 그 추세가 유지될 것이라고 휴버트 나이스 전 국제통화기금(IMF) 아시아, 태평양국장이 16 일 전망했다.</title><desc id="description">flat: 나이스_20 → 휴버트_19; flat: 태평양국장이_28 → 나이스_20; det: 태평양국장이_28 → 전_21; nmod: 태평양국장이_28 → 국제통화기금_22; appos: 국제통화기금_22 → IMF_24; nsubj: 전망했다_31 → 태평양국장이_28</desc><style>/* -*- Mode: CSS; tab-width: 2; indent-tabs-mode: nil; -*- */
+/* vim:set ft=css ts=2 sw=2 sts=2 autoindent: */
+
+/* Styling for annotations */
+
+#svg {
+  margin: 34px auto 100px;
+  padding-top: 15px;
+}
+
+.center_wrapper {
+  display: table;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+}
+.center_wrapper &gt; div {
+  display: table-cell;
+  vertical-align: middle;
+}
+.center_wrapper &gt; div &gt; div {
+  /* match jQuery UI .ui-widget-content color */
+  color: #2e6e9e;
+  margin-left: auto;
+  margin-right: auto;
+  width: 30em;
+  font-size: 12px;
+  font-family: 'Liberation Sans', Verdana, Arial, Helvetica, sans-serif;
+}
+.center_wrapper &gt; div &gt; div h1 {
+  text-align: center;
+  font-size: 14px;
+}
+#no_svg_wrapper {
+  display: none;
+}
+
+svg {
+  width: 100%;
+  height: 1px;
+  border: 1px solid #7fa2ff;
+  font-size: 15px;
+  /* font-size: 14px; */
+}
+svg.reselect {
+  border: 1px solid #ff3333;
+}
+div.haserror &gt; svg {
+  border: 1px solid red;
+}
+
+/* "basic" font */
+text {
+  font-size: 13px;
+  font-family: 'Liberation Sans', Verdana, Arial, Helvetica, sans-serif;
+}
+
+@-webkit-keyframes pulse {
+  0% { color: #9999ff; margin-top: 0; }
+  50% { color: #ffffff; margin-top: 7px; }
+  100% { color: #9999ff; margin-top: 0; }
+}
+
+path {
+  pointer-events: none;
+}
+
+/* "basic" font */
+.span text {
+  /*  font-size: 10.5px; */
+  font-size: 10px;
+  text-anchor: middle;
+  font-family: 'PT Sans Caption', sans-serif;
+  pointer-events: none;
+}
+
+/* this should likely match span font */
+.span_type_label {
+  font-size: 11px;
+  font-family: 'PT Sans Caption', sans-serif;
+}
+/* this should likely match arc font */
+.arc_type_label {
+  font-size: 11px;
+  font-family: 'PT Sans Caption', sans-serif;
+}
+.attribute_type_label .ui-button-text {
+  font-size: 11px;
+  font-family: 'PT Sans Caption', sans-serif;
+}
+
+.span rect {
+  stroke-width: 0.75;
+}
+
+.glyph {
+  fill: #444444;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+.attribute_warning {
+  baseline-shift: super;
+  font-size: 70%;
+}
+
+.span rect.False_positive {
+  stroke: #ff4141;
+  stroke-width: 2;
+}
+
+.shadow_True_positive {
+  fill: #00ff00;
+}
+
+.shadow_False_positive {
+  fill: #ff4141;
+}
+
+#commentpopup.comment_False_positive {
+  background-color: #ff4141;
+}
+
+.span rect.False_negative {
+  stroke: #c20000;
+  fill: #ffffff;
+  stroke-width: 2;
+}
+
+.shadow_False_negative {
+  fill: #c20000;
+}
+
+#commentpopup.comment_False_negative {
+  background-color: #c20000;
+}
+
+.span rect.AnnotationError {
+  stroke-width: 1;
+}
+
+.shadow_AnnotationError {
+  fill: #ff0000;
+}
+
+#commentpopup.comment_AnnotationError {
+  background-color: #ff7777;
+}
+
+.span rect.AnnotationWarning {
+  stroke-width: 1;
+}
+
+.shadow_AnnotationWarning {
+  fill: #ff8800;
+}
+
+#commentpopup.comment_AnnotationWarning {
+  background-color: #ff9900;
+}
+
+.shadow_AnnotatorNotes {
+  /* fill: #00cc00; */
+  fill: #3ab7ee;
+}
+#commentpopup.comment_AnnotatorNotes {
+  /* background-color: #00cc00; */
+  /* background-color: #DAF7DC; */
+  background-color: #d7e7ee;
+}
+
+.shadow_Normalized {
+  /* fill: #00cc00; */
+  fill: #3aee37;
+}
+#commentpopup.comment_Normalized {
+  /* background-color: #00cc00; */
+  /* background-color: #DAF7DC; */
+  background-color: #d7eee7;
+}
+rect.Normalized {
+  stroke-width: 1.5;
+}
+
+.shadow_AnnotationIncomplete {
+  fill: #aaaaaa;
+}
+.span rect.AnnotationIncomplete {
+  stroke: #002200;
+  stroke-width: 0.5;
+  fill: #ffffff;
+}
+#commentpopup.comment_AnnotationIncomplete {
+  background-color: #ffff77;
+}
+
+.shadow_AnnotationUnconfirmed {
+  fill: #eeeeee;
+}
+.span rect.AnnotationUnconfirmed {
+  stroke: #002200;
+  stroke-width: 0.5;
+  opacity : 0.5;
+}
+#commentpopup.comment_AnnotationUnconfirmed {
+  background-color: #ddddff;
+}
+
+.span rect.True_positive {
+  /* stroke: #007700; */
+}
+
+rect.shadow_EditHighlight {
+  fill: #ffff99;
+}
+.shadow_EditHighlight_arc {
+  stroke: #ffff99;
+}
+
+.span path {
+  fill: none;
+}
+
+.span path.curly {
+  /* 'stroke' def here blocks 'stroke' set in JS..? */
+  /* stroke: grey; */
+  stroke-width: 0.5;
+}
+
+.span path.boxcross {
+  stroke: black;
+  opacity: 0.5;
+}
+
+.arcs path {
+  stroke: #989898;
+  fill: none;
+  stroke-width: 1;
+}
+
+.arcs .highlight path {
+  stroke: #000000;
+  stroke-width: 1.5;
+  opacity: 1;
+}
+.arcs .highlight text {
+  stroke: black;
+  fill: black;
+  stroke-width: 0.5;
+}
+.span.highlight rect {
+  stroke-width: 2px;
+}
+.span rect.reselect {
+  stroke-width: 2px;
+}
+.span rect.reselectTarget {
+  stroke-width: 2px;
+}
+.arcs .reselect path {
+  stroke-width: 2px;
+  stroke: #ff0000 !important;
+}
+.arcs .reselect text {
+  fill: #ff0000 !important;
+}
+
+.span rect.badTarget {
+  stroke: #f00;
+}
+
+.arcs text {
+  font-size: 9px;
+  text-anchor: middle;
+  font-family: 'PT Sans Caption', sans-serif;
+  /* dominant-baseline: central; */
+  cursor: default;
+}
+
+.background0 {
+  stroke: none;
+  fill: #ffffff;
+}
+
+.background1 {
+  stroke: none;
+  fill: #eeeeee;
+}
+
+.backgroundHighlight {
+  stroke: none;
+  fill: #ffff99;
+}
+
+.sentnum text {
+  display: none; /* sentence number disabled for the time being. */
+  fill: #999999;
+  text-anchor: end;
+}
+
+.sentnum path {
+  display: none; /* sentence number disabled for the time being. */
+  stroke: #999999;
+  stroke-width: 1px;
+}
+
+.span_cue {
+  fill: #eeeeee !important;
+}
+
+.drag_stroke {
+  stroke: black;
+}
+.drag_fill {
+  fill: black;
+}
+
+
+.dialog {
+  display: none;
+}
+#span_free_div, #arc_free_div {
+  float: left;
+}
+fieldset {
+  /* match relevant parts of jQuery UI .ui-widget-content */
+  border: 1px solid #a6c9e2;
+  /* round corners, same as jQuery UI .ui-corner-all */
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  border-radius: 5px;
+  /* to prevent border from running into legend */
+  margin-top: 5px;
+}
+fieldset legend {
+  font-weight: bold;
+  font-size: 90%;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  border-radius: 3px;
+  background-color: #70a8d2;
+  color: white;
+  padding-left: 0.5em;
+  padding-right: 0.5em;
+}
+.label-like {
+   /* for UI consistency, this should match the "fieldset legend" style;
+      sorry about the duplication. */
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 90%;
+  /* match jQuery UI .ui-widget-content color */
+  color: #2e6e9e;
+}
+
+.accesskey {
+  text-decoration: underline;
+}
+
+
+.shadow {
+  -moz-box-shadow: 5px 5px 5px #444444;
+  -webkit-box-shadow: 5px 5px 5px #444444;
+  box-shadow: 5px 5px 5px #444444;
+}
+
+#span_selected, #arc_origin, #arc_target {
+  font-weight: bold;
+}
+
+#commentpopup {
+  font-family: 'Liberation Sans', Verdana, Arial, Helvetica, sans-serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  opacity: 0.95;
+  padding: 10px;
+  display: none;
+  border: 1px outset #000000;
+  background-color: #f5f5f9;
+  /* background-color: #d7e7ee; */
+  /* background-color: #eeeeee; */
+  color: #000000;
+  z-index: 20;
+  -moz-box-shadow: 5px 5px 5px #aaaaaa;
+  -webkit-box-shadow: 5px 5px 5px #aaaaaa;
+  box-shadow: 5px 5px 5px #aaaaaa;
+  -moz-border-radius: 3px;
+  -webkit-border-radius: 3px;
+  border-radius: 3px;
+  max-width: 80%;
+}
+#more_info_readme {
+  height: 350px;
+}
+#readme_container {
+  position: relative;
+}
+#more_readme_button {
+  padding: 2px 5px;
+  position: absolute;
+  top: -2px;
+  right: -2px;
+}
+
+.comment_id {
+  vertical-align: top;
+  float:right;
+  font-size: 75%;
+  font-family: monospace;
+  color: #333333;
+}
+.comment_type {
+  /* font-weight: bold; */
+}
+.comment_text {
+  font-weight: bold;
+}
+.comment_type_id_wrapper {
+  /* padding for floating ID */
+  padding-right: 2em;
+}
+.norm_info_label {
+  font-weight: bold;
+  font-size: 80%;
+}
+.norm_info_value {
+  font-size: 80%;
+}
+.norm_info_img {
+  float: right;
+  margin-left: 1em;
+}
+
+#search_form select {
+  width: 100%; /* deal with overflowing selectboxes */
+}
+
+.scroll_fset {
+  height: 200px;
+}
+.scroll_fset fieldset {
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+/* HACK to display &lt;legend&gt; properly */
+  .scroll_fset {
+    margin-bottom: 2.5em;
+  }
+  .scroll_fset fieldset {
+    padding-bottom: 2em;
+  }
+/* end HACK */
+.scroll_fset div.scroller {
+  overflow: auto;
+  width: 100%;
+  height: 100%;
+}
+
+#span_highlight_link, #arc_highlight_link, #viewspan_highlight_link {
+  float: right;
+}
+
+.unselectable {
+   -moz-user-select: -moz-none;
+   -khtml-user-select: none;
+   -webkit-user-select: none;
+   -o-user-select: none;
+   user-select: none;
+   cursor: default;
+}
+
+
+
+/* Apple iPad, iPhone, iPod */
+
+* {
+   -webkit-tap-highlight-color: rgba(0,0,0,0);
+   -webkit-text-size-adjust: none;
+   select: none;
+}
+
+.span rect.AddedAnnotation {
+  stroke: #ff4141;
+  stroke-width: 2;
+}
+.shadow_AddedAnnotation {
+  fill: #ff4141;
+}
+#commentpopup.comment_AddedAnnotation {
+  background-color: #ffcccc;
+}
+.span rect.MissingAnnotation {
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+.shadow_MissingAnnotation {
+  fill: #ff4141;
+  opacity: 0.3;
+}
+#commentpopup.comment_MissingAnnotation {
+  background-color: #ffcccc;
+}
+.span rect.MissingAnnotation + text {
+  opacity: 0.5;
+}
+.span rect.ChangedAnnotation {
+  stroke: #ffff99;
+  stroke-width: 2;
+}
+.shadow_ChangedAnnotation {
+  fill: #ff4141;
+}
+#commentpopup.comment_ChangedAnnotation {
+  background-color: #ffcccc;
+}
+
+/* embedding */
+pre.embedding {
+  padding: 0;
+  border: none;
+  overflow: visible;
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  border-radius: 0;
+  background: none;
+  white-space: normal;
+}
+
+/* same margins for &lt;div&gt; and &lt;pre&gt;&lt;div&gt; variants */
+.embedding,
+.embedding.embedded-wrapper {
+  margin: 0.5em 0;
+}
+
+pre.embedded-wrapper,
+code.embedded-wrapper,
+.embedded-wrapper {
+  margin: 0;
+  padding: 0;
+  border: none;
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  border-radius: 0;
+  background: none;
+  white-space: normal;
+}
+
+.show-hide-div {
+  text-align: right;
+}
+.show-hide-toggle {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  margin-left: 10px;
+  margin-right: 10px;
+  -moz-border-bottom-left-radius: 0px;
+  -moz-border-bottom-right-radius: 0px;
+  -webkit-border-bottom-left-radius: 0px;
+  -webkit-border-bottom-right-radius: 0px;
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
+.show-hide-toggle .ui-button-text {
+  padding: 1px 4px;
+  font-size: 9px;
+}
+.embedded-brat-data {
+  display: block;
+  width: 100%;
+  height: 100px;
+  font-size: 11px;
+  border: 2px inset
+}
+a.doclink {
+/*   text-decoration: none; */
+}
+a.doclabel {
+  /* doc link with type label as text (#72), style based on .code */
+  line-height: 1.4;
+/*   font: 12px 'Bitstream Vera Sans Mono','Courier',monospace; */
+  font-family: 'Bitstream Vera Sans Mono','Courier',monospace;
+  margin: 0 2px;
+/*   padding: 0 5px; */
+}
+
+.ui-tabs .ui-tabs-nav li {
+    /* override tab font text */
+    font-size: 90%;
+}
+
+svg{border:0;background:white} text{font-family:"Liberation Sans",Arial,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+.span text,.arcs text{font-family:"PT Sans Caption",Arial,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}</style><metadata>{"source_sent_id":"316009.fid.utf8-s00001","displayed_token_range":[19,31],"tokens":[{"id":19,"form":"휴버트"},{"id":20,"form":"나이스"},{"id":21,"form":"전"},{"id":22,"form":"국제통화기금"},{"id":23,"form":"("},{"id":24,"form":"IMF"},{"id":25,"form":")"},{"id":26,"form":"아시아"},{"id":27,"form":","},{"id":28,"form":"태평양국장이"},{"id":29,"form":"16"},{"id":30,"form":"일"},{"id":31,"form":"전망했다"}],"edges":[{"dependent_id":19,"head_id":20,"relation":"flat","dependent":"휴버트_19","head":"나이스_20"},{"dependent_id":20,"head_id":28,"relation":"flat","dependent":"나이스_20","head":"태평양국장이_28"},{"dependent_id":21,"head_id":28,"relation":"det","dependent":"전_21","head":"태평양국장이_28"},{"dependent_id":22,"head_id":28,"relation":"nmod","dependent":"국제통화기금_22","head":"태평양국장이_28"},{"dependent_id":24,"head_id":22,"relation":"appos","dependent":"IMF_24","head":"국제통화기금_22"},{"dependent_id":28,"head_id":31,"relation":"nsubj","dependent":"태평양국장이_28","head":"전망했다_31"}]}</metadata><!-- document: undefined/undefined --><defs><filter id="Gaussian_Blur"><fegaussianblur in="SourceGraphic" stddeviation="2"/></filter><marker id="drag_arrow" refX="5" refY="2.5" markerWidth="5" markerHeight="5" orient="auto" markerUnits="strokeWidth" class="drag_fill"><polyline points="0,0 5,2.5 0,5 0.2,2.5"/></marker><marker id="arrow_triangle_5_black" refX="5" refY="2.5" markerWidth="5" markerHeight="5" orient="auto" markerUnits="strokeWidth" fill="black"><polyline points="0,0 5,2.5 0,5 0.4166666666666667,2.5"/></marker><marker id="arrow_triangle_3_5_black" refX="3" refY="2.5" markerWidth="3" markerHeight="5" orient="auto" markerUnits="strokeWidth" fill="black"><polyline points="0,0 3,2.5 0,5 0.25,2.5"/></marker></defs><g class="background"><rect x="0" y="4" width="2500" height="85" class="background0"/></g><g class="glow"/><g class="highlight"><rect x="4" y="72" width="33.75" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="44.78125" y="72" width="33.75" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="82.53125" y="72" width="11.25" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="97.78125" y="72" width="67.484375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="170.765625" y="72" width="4.34375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="183.09375" y="72" width="22.390625" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="210.984375" y="72" width="4.34375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="223.3125" y="72" width="33.75" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="263.5625" y="72" width="3.625" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="274.890625" y="72" width="67.484375" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="346.375" y="72" width="14.46875" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="364.84375" y="72" width="11.25" height="14" fill="#e5ecfe" rx="3" ry="3"/><rect x="380.09375" y="72" width="44.984375" height="14" fill="#e5ecfe" rx="3" ry="3"/></g><g class="text"><text x="0" y="0"><tspan x="4" y="83" data-chunk-id="0">휴버트 </tspan><tspan x="44.78125" y="83" data-chunk-id="1">나이스 </tspan><tspan x="82.53125" y="83" data-chunk-id="2">전 </tspan><tspan x="97.78125" y="83" data-chunk-id="3">국제통화기금 </tspan><tspan x="170.765625" y="83" data-chunk-id="4">( </tspan><tspan x="183.09375" y="83" data-chunk-id="5">IMF </tspan><tspan x="210.984375" y="83" data-chunk-id="6">) </tspan><tspan x="223.3125" y="83" data-chunk-id="7">아시아 </tspan><tspan x="263.5625" y="83" data-chunk-id="8">, </tspan><tspan x="274.890625" y="83" data-chunk-id="9">태평양국장이 </tspan><tspan x="346.375" y="83" data-chunk-id="10">16 </tspan><tspan x="364.84375" y="83" data-chunk-id="11">일 </tspan><tspan x="380.09375" y="83" data-chunk-id="12">전망했다</tspan></text></g><g transform="translate(0, 83)"><g/><g transform="translate(4, 0)"><g/><g class="span"><rect x="11.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T1" data-fragment-id="0"/><text x="16.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 16.5,-11.5 16.5,-15.5C16.5,-11.5 33.75,-15.5 33.75,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(44.78125, 0)"><g/><g class="span"><rect x="11.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T2" data-fragment-id="0"/><text x="16.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 16.5,-11.5 16.5,-15.5C16.5,-11.5 33.75,-15.5 33.75,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(82.53125, 0)"><g/><g class="span"><rect x="0.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T3" data-fragment-id="0"/><text x="5.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 5.5,-11.5 5.5,-15.5C5.5,-11.5 11.25,-15.5 11.25,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(97.78125, 0)"><g/><g class="span"><rect x="28.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T4" data-fragment-id="0"/><text x="33.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 33.5,-11.5 33.5,-15.5C33.5,-11.5 67.484375,-15.5 67.484375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(170.765625, 0)"><g/><g class="span"><rect x="-1.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T5" data-fragment-id="0"/><text x="2.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 2.5,-11.5 2.5,-15.5C2.5,-11.5 4.34375,-15.5 4.34375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(183.09375, 0)"><g/><g class="span"><rect x="6.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T6" data-fragment-id="0"/><text x="11.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 11.5,-11.5 11.5,-15.5C11.5,-11.5 22.390625,-15.5 22.390625,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(210.984375, 0)"><g/><g class="span"><rect x="-1.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T7" data-fragment-id="0"/><text x="2.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 2.5,-11.5 2.5,-15.5C2.5,-11.5 4.34375,-15.5 4.34375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(223.3125, 0)"><g/><g class="span"><rect x="11.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T8" data-fragment-id="0"/><text x="16.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 16.5,-11.5 16.5,-15.5C16.5,-11.5 33.75,-15.5 33.75,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(263.5625, 0)"><g/><g class="span"><rect x="-2.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T9" data-fragment-id="0"/><text x="1.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 1.5,-11.5 1.5,-15.5C1.5,-11.5 3.625,-15.5 3.625,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(274.890625, 0)"><g/><g class="span"><rect x="28.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T10" data-fragment-id="0"/><text x="33.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 33.5,-11.5 33.5,-15.5C33.5,-11.5 67.484375,-15.5 67.484375,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(346.375, 0)"><g/><g class="span"><rect x="2.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T11" data-fragment-id="0"/><text x="7.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 7.5,-11.5 7.5,-15.5C7.5,-11.5 14.46875,-15.5 14.46875,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(364.84375, 0)"><g/><g class="span"><rect x="0.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T12" data-fragment-id="0"/><text x="5.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 5.5,-11.5 5.5,-15.5C5.5,-11.5 11.25,-15.5 11.25,-11.5" class="curly" stroke="#000000"/></g></g><g transform="translate(380.09375, 0)"><g/><g class="span"><rect x="17.5" y="-27.5" width="9.828125" height="11" class="span_token span_default" fill="#7fa2ff" stroke="#002998" rx="2" ry="1" data-span-id="T13" data-fragment-id="0"/><text x="22.5" y="-19" fill="#000000">  </text><path d="M0,-11.5C0,-15.5 22.5,-11.5 22.5,-15.5C22.5,-11.5 44.984375,-15.5 44.984375,-11.5" class="curly" stroke="#000000"/></g></g><g class="arcs"><g data-from="T2" data-to="T1" class="edge" data-dependent="19" data-head="20" data-relation="flat"><text x="40.8046875" y="-26" fill="black" data-arc-role="flat" data-arc-origin="T2" data-arc-target="T1" data-arc-ed="R1">flat</text><path d="M29.328125,-28.5L28.328125,-28.5Q26.828125,-28.5 25.328125,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/><path d="M49.28125,-28.5L50.28125,-28.5Q53.28125,-28.5 56.28125,-22" style="stroke: black"/></g><g data-from="T4" data-to="T6" class="edge" data-dependent="24" data-head="22" data-relation="appos"><text x="162.8515625" y="-36" fill="black" data-arc-role="appos" data-arc-origin="T4" data-arc-target="T6" data-arc-ed="R5">appos</text><path d="M148.4765625,-38.5L147.4765625,-38.5Q141.79296875,-38.5 136.109375,-22" style="stroke: black"/><path d="M180.2265625,-38.5L181.2265625,-38.5Q185.41015625,-38.5 189.59375,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/></g><g data-from="T13" data-to="T10" class="edge" data-dependent="28" data-head="31" data-relation="nsubj"><text x="355.40625" y="-36" fill="black" data-arc-role="nsubj" data-arc-origin="T13" data-arc-target="T10" data-arc-ed="R6">nsubj</text><path d="M339.140625,-38.5L328.21875,-38.5Q320.71875,-38.5 313.21875,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/><path d="M368.671875,-38.5L382.59375,-38.5Q390.09375,-38.5 397.59375,-22" style="stroke: black"/></g><g data-from="T10" data-to="T4" class="edge" data-dependent="22" data-head="28" data-relation="nmod"><text x="219.75" y="-45" fill="black" data-arc-role="nmod" data-arc-origin="T10" data-arc-target="T4" data-arc-ed="R4">nmod</text><path d="M202.921875,-47.5L151.109375,-47.5Q143.609375,-47.5 136.109375,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/><path d="M233.578125,-47.5L288.390625,-47.5Q295.890625,-47.5 303.390625,-22" style="stroke: black"/></g><g data-from="T10" data-to="T3" class="edge" data-dependent="21" data-head="28" data-relation="det"><text x="198.125" y="-54" fill="black" data-arc-role="det" data-arc-origin="T10" data-arc-target="T3" data-arc-ed="R3">det</text><path d="M186.7734375,-56.5L107.859375,-56.5Q100.359375,-56.5 92.859375,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/><path d="M206.4765625,-56.5L288.390625,-56.5Q295.890625,-56.5 303.390625,-22" style="stroke: black"/></g><g data-from="T10" data-to="T2" class="edge" data-dependent="20" data-head="28" data-relation="flat"><text x="184.75" y="-63" fill="black" data-arc-role="flat" data-arc-origin="T10" data-arc-target="T2" data-arc-ed="R2">flat</text><path d="M173.2734375,-65.5L81.109375,-65.5Q73.609375,-65.5 66.109375,-26.5" marker-end="url(#arrow_triangle_5_black)" marker-start="url(#arrow_triangle_3_5_black)" style="stroke: black"/><path d="M193.2265625,-65.5L288.390625,-65.5Q295.890625,-65.5 303.390625,-22" style="stroke: black"/></g></g></g><path marker-end="url(#drag_arrow)" class="drag_stroke" fill="none" visibility="hidden"/><g class="sentnum"><a xmlns:ns1="http://www.w3.org/1999/xlink" ns1:href="#undefined?focus=sent~1"><text x="-2" y="83" data-sent="1">1</text></a><path d="M0,0L0,87"/></g></svg>

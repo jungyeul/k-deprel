@@ -14,7 +14,7 @@ CAT={r['label']:r for r in PREV['relations']};EX={e['id']:e for e in PENN['examp
 ALIASES={'aux':['303002-s00031-t5',PENN['extra_constructions'].get('aux-spaced')],'aux:pass':[],
  'mark':['302002-s00014-t10','307000-s00013-t27','303006-s00030-t17']}
 def page(name,title,content,wide=False):
- h='''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'''+esc(title+' | '+TITLE if title!=TITLE else TITLE)+'''</title><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#main">본문으로 건너뛰기</a><header class="mast"><nav class="shell" aria-label="주 메뉴"><a class="brand" href="index.html">'''+TITLE+'''</a><div class="nav-links"><a href="index.html#relations">관계 색인</a><a href="principles.html">주석 원칙</a><a href="comparison.html">이전 지침과의 비교</a><a href="data-audit.html">자료 대응</a><a href="sources.html">자료와 출처</a></div></nav></header><main id="main" class="'''+('shell' if wide else 'reading')+'">'+content+'''</main><footer><div class="shell">화살표는 핵 → 의존소입니다. 연구 예문은 원래 분석을 보존하고 Penn 예문은 현재 HEAD·DEPREL을 표시합니다. <a href="https://jungyeul.github.io/k-ud-deprel/">이전 지침</a> · <a href="'''+REPO+'''">GitHub 저장소</a> · <a href="https://universaldependencies.org/u/dep/index.html">Universal Dependencies</a></div></footer></body></html>'''
+ h='''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'''+esc(title+' | '+TITLE if title!=TITLE else TITLE)+'''</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="site-extra.css"></head><body><a class="skip" href="#main">본문으로 건너뛰기</a><header class="mast"><nav class="shell" aria-label="주 메뉴"><a class="brand" href="index.html">'''+TITLE+'''</a><div class="nav-links"><a href="index.html#relations">관계 색인</a><a href="research-examples.txt">예문 텍스트</a><a href="index.html#sources">논문 출처</a></div></nav></header><main id="main" class="'''+('shell' if wide else 'reading')+'">'+content+'''</main><footer><div class="shell">화살표는 핵 → 의존소입니다. 연구 예문은 원래 분석을 보존하고 Penn 예문은 현재 HEAD·DEPREL을 표시합니다. <a href="https://jungyeul.github.io/k-ud-deprel/">이전 지침</a> · <a href="'''+REPO+'''">GitHub 저장소</a> · <a href="https://universaldependencies.org/u/dep/index.html">Universal Dependencies</a></div></footer></body></html>'''
  (ROOT/name).write_text(h+'\n')
 def paragraphs(xs):return ''.join('<p>'+esc(x)+'</p>' for x in xs)
 def section(title,body,ident=None):return '<section class="section"'+(' id="'+ident+'"' if ident else '')+'><h2>'+esc(title)+'</h2>'+body+'</section>'
@@ -24,29 +24,14 @@ def statement(label):
 def penn_ids(label):return [i for i in ALIASES.get(label,PENN['by_relation'].get(label,[])) if i and i in EX]
 
 def graph(example,original=False):
- """Draw only selected, source-verified edges; cropped tokens keep original IDs."""
- focus=example['focus'];ts={t['id']:t for t in example['tokens']};edges=[];endpoints=set(focus)
- for i in focus:
-  t=ts[i];h=t['original_head'] if original else t['head'];rel=t['original_relation'] if original else t['relation'];edges.append({'dependent':i,'head':h,'relation':rel});endpoints.add(h)
- positive=[j for j in endpoints if j];lo=min(positive);hi=max(positive);visible=list(range(lo,hi+1));nodes=([0] if 0 in endpoints else [])+visible
- forms={0:'ROOT',**{i:t['form'] for i,t in ts.items()}}
- widths={i:max(57,18*len(forms[i])+20) for i in nodes};cx={};cursor=22
- for i in nodes:cx[i]=cursor+widths[i]/2;cursor+=widths[i]+22
- intervals=[]
- for edge in sorted(edges,key=lambda e:(abs(e['dependent']-e['head']),e['dependent'])):
-  a,b=sorted([cx[edge['head']],cx[edge['dependent']]]);level=0
-  while any(l==level and not(b+12<aa or a-12>bb) for aa,bb,l in intervals):level+=1
-  intervals.append((a,b,level));edge['level']=level
- height=124+32*max((e['level'] for e in edges),default=0);base=height-50;width=max(240,math.ceil(cursor));ident=example['id']+('-original' if original else '-current')
- desc='; '.join(e['relation']+': '+forms[e['head']]+'_'+str(e['head'])+' → '+forms[e['dependent']]+'_'+str(e['dependent']) for e in edges)
- out=['<svg xmlns="http://www.w3.org/2000/svg" width="'+str(width)+'" height="'+str(height)+'" viewBox="0 0 '+str(width)+' '+str(height)+'" role="img" aria-labelledby="title desc" data-example="'+ident+'">', '<title id="title">'+esc(example['text'])+'</title><desc id="desc">'+esc(desc)+'</desc>', '<metadata>'+esc(json.dumps({'source_sent_id':example['source_sent_id'],'displayed_token_range':[lo,hi],'edges':[{k:e[k] for k in ['dependent','head','relation']} for e in edges]},ensure_ascii=False))+'</metadata>', '<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3f465d" stroke-width="1.3"/></marker></defs>', '<rect width="100%" height="100%" fill="#fff"/><style>text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Arial,sans-serif}.edge path{fill:none;stroke:#3f465d;stroke-width:1.15}.word{font-size:17px;fill:#22273a}.number{font-size:11px;fill:#697183}.rel{font-family:ui-monospace,Menlo,monospace;font-size:12px;fill:#303574}</style>']
- for e in edges:
-  x1=cx[e['head']];x2=cx[e['dependent']];rise=40+32*e['level'];top=base-rise;mid=(x1+x2)/2;label=e['relation'];box=7.6*len(label)+12
-  out.append('<g class="edge" data-dependent="'+str(e['dependent'])+'" data-head="'+str(e['head'])+'" data-relation="'+esc(label)+'"><path marker-end="url(#arrow)" d="M '+str(x1)+' '+str(base-10)+' C '+str(x1)+' '+str(top)+' '+str(x2)+' '+str(top)+' '+str(x2)+' '+str(base-10)+'"/><rect x="'+str(mid-box/2)+'" y="'+str(base-rise*.75-11)+'" width="'+str(box)+'" height="19" rx="3" fill="white"/><text class="rel" x="'+str(mid)+'" y="'+str(base-rise*.75+2)+'" text-anchor="middle">'+esc(label)+'</text></g>')
- for i in nodes:
-  out.append('<text class="word" x="'+str(cx[i])+'" y="'+str(base+12)+'" text-anchor="middle">'+esc(forms[i])+'</text><text class="number" x="'+str(cx[i])+'" y="'+str(base+30)+'" text-anchor="middle">'+str(i)+'</text>')
- out.append('</svg>');path=ROOT/'assets/penn'/(ident+'.svg');path.write_text(''.join(out)+'\n')
- return 'assets/penn/'+path.name,edges,[lo,hi]
+ """Use a static brat rendering, with the exact current or source edges."""
+ from build_diagrams import make_graph,fingerprint
+ import xml.etree.ElementTree as ET
+ g=make_graph(example,original);path=ROOT/'assets/penn'/(g['id']+'.svg')
+ if not path.exists():raise RuntimeError('Run python3 scripts/build_diagrams.py first: '+path.name)
+ svg=ET.parse(path).getroot()
+ if svg.attrib.get('data-graph-sha256')!=fingerprint(g):raise RuntimeError('Stale diagram; run python3 scripts/build_diagrams.py: '+path.name)
+ return 'assets/penn/'+path.name,g['edges'],g['displayed_token_range']
 
 def edge_text(e,original=False):
  ts={t['id']:t for t in e['tokens']};out='<ul class="edges" aria-label="핵에서 의존소로">'
@@ -54,10 +39,12 @@ def edge_text(e,original=False):
   t=ts[i];h=t['original_head'] if original else t['head'];rel=t['original_relation'] if original else t['relation'];out+='<li class="edge"><code>'+esc(rel)+'</code><span>'+esc((ts[h]['form'] if h else 'ROOT')+'_'+str(h))+'</span><span class="arrow">→</span><span>'+esc(t['form']+'_'+str(i))+'</span></li>'
  return out+'</ul>'
 def illustration(e,original=False):
+ import xml.etree.ElementTree as ET
  path,edges,span=graph(e,original);caption=('원래 Penn UD 주석 · 7·8열' if original else '현재 Penn 분석 · 11·12열')
  crop=' · 발췌 토큰 '+str(span[0])+'–'+str(span[1]) if span!=[1,len(e['tokens'])] else ''
- natural_width=int(re.search(r'<svg[^>]+width="(\d+)"',(ROOT/path).read_text())[1]);compact=' compact-diagram' if natural_width<=760 else ''
- return '<figure class="dependency-figure current-figure" tabindex="0"><div class="diagram-scroll"><img class="dependency-diagram penn-diagram'+compact+'" src="'+path+'" alt="'+esc(caption)+'" loading="lazy"></div><figcaption>'+caption+crop+' · <a href="'+path+'" download>SVG 저장</a></figcaption></figure>'
+ svg=ET.parse(ROOT/path).getroot()
+ return '<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림"><img class="dependency-diagram" src="'+path+'" width="'+svg.attrib['width']+'" height="'+svg.attrib['height']+'" alt="'+esc(caption)+'" loading="lazy"><figcaption>'+caption+crop+' · <a href="'+path+'" download>SVG 저장</a></figcaption></figure>'
+
 def current_table(e):
  ts={t['id']:t for t in e['tokens']};body='<div class="table-frame"><table class="arc-table"><thead><tr><th>토큰</th><th>원래 HEAD·관계</th><th>현재 HEAD·관계</th></tr></thead><tbody>'
  for i in e['focus']:
@@ -102,7 +89,7 @@ def evidence(e):
 
 def article(identifier,original_details=True,compact=False):
  e=EX[identifier];primary=e['tokens'][e['primary']-1];h=primary['head'];hform=e['tokens'][h-1]['form'] if h else 'ROOT'
- out='<article class="penn-example"><h3>'+esc(hform+'_'+str(h)+' → '+primary['form']+'_'+str(primary['id']))+' <code>'+esc(primary['relation'])+'</code></h3><p class="sentence">'+esc(e['text'])+'</p><p class="metadata"><code>'+esc(e['source_sent_id'])+'</code> · '+esc(e['sent_id'])+' · '+esc(e['split'])+'</p>'
+ out='<article class="example penn-example"><p class="sentence">'+esc(e['text'])+'</p><p class="metadata"><code>'+esc(e['source_sent_id'])+'</code> · '+esc(e['sent_id'])+' · '+esc(e['split'])+' · <code>'+esc(primary['relation'])+'</code></p>'
  # The stored surface offsets show touching rows, rather than a guessed space.
  spans=e.get('token_spans');touch=[]
  if spans:
@@ -110,7 +97,7 @@ def article(identifier,original_details=True,compact=False):
    u=e['tokens'][i+1]
    if (t['id'] in e['focus'] or u['id'] in e['focus']) and t['upos']!='PUNCT' and u['upos']!='PUNCT' and spans[i][1]==spans[i+1][0]:touch.append(t['form']+'_'+str(t['id'])+' + '+u['form']+'_'+str(u['id']))
  if touch:out+='<p class="unit-note">원문에서 공백 없이 이어지는 행: '+esc(', '.join(touch))+'. 그림의 토큰 번호는 현재 자료의 행을 보존합니다.</p>'
- out+=illustration(e)+edge_text(e)
+ out+=illustration(e)+'<details class="dependency-text"><summary>관계 텍스트</summary>'+edge_text(e)+'</details>'
  if original_details and any(t['head']!=t['original_head'] or t['relation']!=t['original_relation'] for t in e['tokens'] if t['id'] in e['focus']):
   out+='<details class="original"><summary>같은 문장의 원래 Penn UD 주석과 비교</summary><p>이전 지침을 자동 적용한 가상 분석이 아니라, 원래 Penn 자료의 실제 HEAD·DEPREL입니다.</p>'+illustration(e,True)+current_table(e)+'</details>'
  if not compact:out+=evidence(e)
@@ -129,22 +116,26 @@ def research_first(label):
 def relation_page(label):
  r=CAT[label];rule=RULES['relations'].get(label,{});n=PENN['relation_counts'].get(label,0);ids=penn_ids(label)
  body='<a class="breadcrumb" href="index.html#relations">← 의존 관계 색인</a><h1 class="relation-title"><code>'+esc(label)+'</code><span>'+esc(r['name'])+'</span></h1><p class="english" lang="en">'+esc(r['english'])+'</p><p class="definition">'+esc(statement(label))+'</p>'
- if label in {'aux','ccomp','xcomp'}:body+='<div class="note"><h2>지침과 전체 자료의 대응</h2><p>확인된 보조용언 4,058쌍 중 ccomp 2,968쌍과 기존 xcomp 1,090쌍을 구별합니다. 미부착은 없지만 기존 xcomp가 새 기준의 필수 통제에 대응하는지는 별도 대조가 필요합니다. <a href="data-audit.html">집계·대표 예문과 해석 범위</a>를 함께 확인하세요.</p></div>'
- if rule.get('criteria'):body+=section('적용과 구별','<ul class="criteria">'+''.join('<li>'+esc(x)+'</li>' for x in rule['criteria'])+'</ul>')
- else:body+=section('적용 범위','<p>이 관계의 기본 구분은 이전 지침을 유지합니다. 먼저 현재 지침의 <a href="principles.html">공통 주석 원칙</a>과 상위 관계를 확인합니다. 아래 기존 연구의 분석과 현재 Penn에서의 출현 여부를 구별합니다.</p>')
- body+=section('이전 지침과의 관계','<p class="previous-definition"><strong>이전 정의</strong> '+esc(r['previous_definition'])+'</p>'+('<p>'+esc(rule['change'])+'</p><p><a href="comparison.html#'+slug(label)+'">구성과 예문의 비교 보기</a></p>' if rule.get('change') else '<p>핵심 관계 구분을 유지하며 새로운 공통 핵·토큰·범위 기준에 따라 적용합니다.</p>')+'<p class="metadata"><a href="'+r['previous_url']+'">이전 지침의 원문</a> · 연구별 출처와 차이는 아래에 보존합니다.</p>')
- info='<p>현재 Penn 전체 자료에서 실제 <code>'+esc(label)+'</code>가 기록된 토큰은 '+f'{n:,}'+'개입니다. 한 건은 이 관계를 갖는 의존소 한 행입니다.</p>'
+ criteria=rule.get('criteria',[])
+ if criteria:
+  body+='<div class="note"><h2>한국어 적용</h2><p>'+esc(criteria[0])+'</p>'
+  if len(criteria)>1:body+='<details class="dependency-text"><summary>세부 적용 기준</summary><ul>'+''.join('<li>'+esc(x)+'</li>' for x in criteria[1:])+'</ul></details>'
+  body+='</div>'
+ else:body+='<div class="note"><h2>한국어 적용</h2><p>이 관계의 기본 구분은 이전 지침을 유지합니다. 먼저 현재 지침의 <a href="principles.html">공통 주석 원칙</a>과 상위 관계를 확인합니다. 기존 연구의 분석과 현재 Penn에서의 출현 여부를 구별합니다.</p></div>'
+ related=rule.get('related',[])
+ if not related and ':' in label:related=[label.split(':')[0]]
+ if related:body+='<p class="related">함께 볼 관계 '+' '.join(tag(x) for x in related)+'</p>'
+ info='<p class="diagram-key">화살표는 핵에서 의존소를 향합니다. 그림에는 이 페이지에서 다루는 관계를 표시합니다.</p><div class="example-group"><h3>현재 Penn Korean<small>확정한 HEAD·관계표지</small></h3><p class="metadata">전체 자료의 해당 관계 '+f'{n:,}'+'건 중 선별한 용례입니다. 한 건은 이 관계를 갖는 의존소 한 행입니다.</p>'
  if ids:
   if not n:info+='<p>아래는 이 표지를 새 방향으로 붙인 가상 예문이 아니라, 해당 구성에 현재 채택한 다른 관계표지를 사용하는 실제 예문입니다.</p>'
   info+=''.join(article(i) for i in ids)
  else:info+='<p>현재 Penn 자료에는 이 표지의 예문이 없습니다. 한국어에서 이 관계가 불가능하다는 뜻은 아니며, 가상의 Penn 예문을 만들지 않았습니다.</p>'
- body+=section('현재 Penn 용례',info)
- if r['research_examples']:body+='<section class="section" aria-labelledby="research-examples"><p class="prior-label">이전 연구의 원래 분석을 보존한 인용 예문입니다. 현재 지침으로 다시 주석한 그림이 아닙니다.</p>'+r['research_html']+'</section>'
+ info+='</div>';body+=section('한국어 예문',info,'examples')
+ body+='<details><summary>이전 지침과의 관계</summary><p class="previous-definition"><strong>이전 정의</strong> '+esc(r['previous_definition'])+'</p>'+('<p>'+esc(rule['change'])+'</p><p><a href="comparison.html#'+slug(label)+'">구성과 예문의 비교 보기</a></p>' if rule.get('change') else '<p>핵심 관계 구분을 유지하며 새로운 공통 핵·토큰·범위 기준에 따라 적용합니다.</p>')+'<p class="metadata"><a href="'+r['previous_url']+'">이전 지침의 원문</a> · 연구별 출처와 차이는 아래에 보존합니다.</p></details>'
+ if r['research_examples']:body+='<section class="section" aria-labelledby="research-examples"><p class="diagram-key">이전 연구의 원래 분석을 보존한 인용 예문입니다. 현재 지침으로 다시 주석한 그림이 아닙니다.</p>'+r['research_html']+'</section>'
  else:body+=section('이전 연구의 한국어 예문','<p>이전 지침에 이 표지로 확정한 한국어 연구 예문은 없습니다.</p>')
- if r['previous_note_html']:body+=section('이전 연구의 적용 논의','<div class="previous-note">'+r['previous_note_html']+'</div>')
- related=rule.get('related',[])
- if not related and ':' in label:related=[label.split(':')[0]]
- if related:body+=section('함께 볼 관계','<p class="related">'+' · '.join(tag(x) for x in related)+'</p>')
+ if r['previous_note_html']:body+='<details><summary>이전 연구의 적용 논의</summary><div class="previous-note">'+r['previous_note_html']+'</div></details>'
+ if label in {'aux','ccomp','xcomp'}:body+='<div class="note"><h2>지침과 전체 자료의 대응</h2><p>확인된 보조용언 4,058쌍 중 ccomp 2,968쌍과 기존 xcomp 1,090쌍을 구별합니다. 미부착은 없지만 기존 xcomp가 새 기준의 필수 통제에 대응하는지는 별도 대조가 필요합니다. <a href="data-audit.html">집계·대표 예문과 해석 범위</a>를 함께 확인하세요.</p></div>'
  page(r['file'],label+' · '+r['name'],body)
 
 DIFFERENCES=[
@@ -196,18 +187,15 @@ def principles():
  page('principles.html','한국어 의존 주석의 원칙',body)
 
 def index():
- old=sum(r['research_examples']>0 for r in CAT.values());body='<div class="hero"><h1>'+TITLE+'</h1><p>'+esc(RULES['intro'])+'</p></div><div class="intro-links"><a href="principles.html">공통 주석 원칙</a><a href="comparison.html">이전 지침과의 차이</a><a href="sources.html">자료·출처와 읽는 법</a></div>'
- body+='<div class="note"><h2>지침과 적용 자료를 구별합니다</h2><p>현재 Penn은 모든 행에 관계표지가 있지만, 전체 보조용언 연결 중 기존 xcomp 1,090쌍은 채택한 기능핵 ccomp 기준과의 대응을 확인해야 합니다. <a href="data-audit.html">자료 대응 점검</a>에 실제 건수와 예문을 기록했습니다.</p></div>'
- body+=section('관계를 고르기 전에','<p>표면 토큰, 술어의 선택 영역, 구성 전체의 대표 핵, 논항·수식·접속의 범위를 함께 확인합니다. 사전 문형과 원본 구구조, 기존 의미역을 대조하며 같은 조사·어미만으로 관계를 확정하지 않습니다.</p><p>기본 관계 37개와 하위 표지 29개를 유지합니다. 이전 연구 예문은 '+str(PREV['research_examples'])+'개이며 관계 페이지별 제시 횟수입니다. 현재 Penn의 '+str(len(PENN['relation_counts']))+'개 관계에서 실제 용례를 선정했습니다. 자료에서의 미출현을 한국어의 불가능으로 해석하지 않습니다.</p>')
- groups=[('핵심 논항',['nsubj','csubj','obj','iobj','ccomp','xcomp']),('비핵심 성분·수식',['obl','advcl','advmod','vocative','expl','dislocated','discourse']),('명사류의 내부',['nmod','appos','nummod','acl','amod','det','clf','case']),('기능어·보조 구성',['aux','cop','mark','fixed']),('접속·명칭·특수 관계',['conj','cc','flat','compound','orphan','parataxis','list','goeswith','reparandum','punct','root','dep'])]
- body+='<section class="section" id="relations"><h2>의존 관계 색인</h2><div class="taxonomy">'
- for heading,labs in groups:body+='<div><h3>'+heading+'</h3><p>'+' '.join(tag(l) for l in labs)+'</p></div>'
- body+='</div><p class="legend"><span class="dot"></span>이전 연구 예문 있음 ('+str(old)+'/66) · <span class="dot penn-dot"></span>현재 Penn에서 해당 표지 사용 (30/66)</p><ul class="relation-list">'
+ old=sum(r['research_examples']>0 for r in CAT.values())
+ body='<div class="hero"><h1>'+TITLE+'</h1><p>'+esc(RULES['intro'])+'</p></div>'
+ body+=load('interface-template.json')['classification_html']
+ body+='<section class="section" id="alphabetical"><h2>알파벳순 목록</h2><p class="legend"><span class="dot" aria-hidden="true"></span>이전 연구의 한국어 예문 있음 ('+str(old)+'/66). 현재 Penn 예문과 차이는 각 관계 페이지에 함께 제시합니다.</p><ul class="relation-list">'
  for label,r in CAT.items():
-  n=PENN['relation_counts'].get(label,0);body+='<li><a href="'+r['file']+'"><code class="tag">'+esc(label)+'</code><span class="label">'+('<span class="dot" title="이전 연구 예문"></span>' if r['research_examples'] else '')+('<span class="dot penn-dot" title="현재 Penn 사용"></span>' if n else '')+esc(r['name'])+'</span></a></li>'
+  body+='<li><a href="'+r['file']+'"><code class="tag">'+esc(label)+'</code><span class="label">'+('<span class="dot" aria-label="한국어 예문 있음"></span>' if r['research_examples'] else '')+esc(r['name'])+'</span></a></li>'
  body+='</ul></section>'
- body+=section('중점 비교','<div class="topic-links">'+''.join('<a href="comparison.html#'+ident+'">'+esc(title)+'</a>' for ident,title,label,ids in DIFFERENCES)+'</div>')
- body+=section('예문의 두 층','<p>이전 연구의 문장·관계·출처는 인용 자료로 보존합니다. 새 Penn 예문은 확정한 현재 HEAD·DEPREL과 원본 문장 ID를 보여 줍니다. 동일 문장의 원래 Penn UD 주석을 함께 볼 때에도 이를 이전 지침 자체의 정답 자료와 구별합니다.</p><p>전체 코퍼스를 배포하는 사이트가 아니라 주석 기준과 선별 용례를 제공하는 지침입니다. <a href="sources.html">자료와 출처</a>에서 원자료와 재현 방법을 확인할 수 있습니다.</p>')
+ body+=section('주석 원칙과 자료','<ul class="source-list"><li><a href="principles.html">공통 주석 원칙</a></li><li><a href="comparison.html">이전 지침과의 차이 및 실제 예문</a></li><li><a href="data-audit.html">지침과 현재 자료의 대응</a></li><li><a href="sources.html">자료와 출처</a></li></ul><p>기본 관계 37개와 하위 표지 29개를 유지합니다. 이전 연구 예문 '+str(PREV['research_examples'])+'개와 현재 Penn의 선별 예문 '+str(len(EX))+'개를 구별해 제시합니다. 현재 자료의 보조용언 1,090쌍은 채택한 기준과의 대응 점검 집합이며 미부착과 구별합니다.</p>')
+ body+='<section class="section" id="sources">'+PREV['source_list_html'].replace('examples.txt','research-examples.txt')+'</section>'
  page('index.html',TITLE,body,True)
 
 def sources():
@@ -231,7 +219,8 @@ def data_audit():
 
 FRAME_CONTEXT=load('dictionary-context.json') if (ROOT/'resources/dictionary-context.json').exists() else {}
 if __name__=='__main__':
- (ROOT/'style.css').write_text((ROOT/'resources/previous-style.css').read_text()+(ROOT/'resources/style-additions.css').read_text())
+ (ROOT/'style.css').write_bytes((ROOT/'resources/previous-style.css').read_bytes())
+ (ROOT/'site-extra.css').write_bytes((ROOT/'resources/style-additions.css').read_bytes())
  for r in CAT:relation_page(r)
  principles();comparison();index();sources();data_audit()
  print(json.dumps({'HTML_pages':71,'previous_relations':66,'preserved_research_examples':PREV['research_examples'],'Penn_examples':len(EX),'Penn_relation_types':len(PENN['relation_counts'])},ensure_ascii=False))

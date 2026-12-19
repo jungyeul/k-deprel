@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/XDDz123/chinese-dependency-parsing-benchmark",
+  "commit": "fb0791777acd3b750d55cc1ce76cffa12842a4db",
+  "sha256": {
+    "static/css/style-vis.css": "c8e7a1bcf0bb83c7b1b0ecc52cbf97b22ec3a3d7894a7dee2b0cebaa70bea138",
+    "static/lib/ext/jquery.min.js": "88171413fc76dda23ab32baa17b11e4fff89141c633ece737852445f1ba6c1bd",
+    "static/lib/ext/jquery.svg.min.js": "334103abd83c84e4bae69d0b05da3da76b9c422ea1d6fccecf372c422a720d4b",
+    "static/lib/ext/jquery.svgdom.min.js": "1a6da5fee39e258be0f2b0eea24789d53f44ca732e7a81233a0349c7c06a6c91",
+    "static/lib/brat/configuration.js": "b6065612aab860a8d9ee92073d880fce01eee3c7439a62b7612b97c463d5939e",
+    "static/lib/brat/dispatcher.js": "13e3da1a159964c2b146345c85130bf129deef7a60b268bbb54483cbe499acbd",
+    "static/lib/brat/util.js": "50e68e655425c983c5885246fa8359b885e475b464cca7edf946ff6b4dbb01ea",
+    "static/lib/brat/annotation_log.js": "30acd6952467bd1264ecfc1050c6e168cad75422f2bc63365e803312e6e7df1a",
+    "static/lib/ext/webfont.js": "971fbe7208172caf9b565b609dfbccbeb398c9bed97b3ff58a5cebd47c4c26e7",
+    "static/lib/brat/url_monitor.js": "9aaca7a74bccad9e3238ac672b26014309d71353a9ee99e67247a6f2069178f1",
+    "static/lib/brat/visualizer.js": "bbc4a13d1cfecbfb8f70aadc7c64b8379d9e5ef5a4dd26aa828115d0a9d80cdd",
+    "static/lib/local/config.js": "87da547cd4e783d04ea3e2f84528d1b3cd2a1a534d41bbca28cb5b0690f36c49",
+    "static/static/fonts/PT_Sans-Caption-Web-Regular.ttf": "91d763dd9e8284938be814b76919b0bd97510ec342434e7ec7a56f9fc58b36c4",
+    "static/static/fonts/Liberation_Sans-Regular.ttf": "6804359b911d6af150b881d29b41d9af79bffa6648a89e41669220f64e4a566f"
+  }
+}
