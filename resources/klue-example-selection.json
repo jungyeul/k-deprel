@@ -1,0 +1,155 @@
+{
+  "examples": [
+    {
+      "sent_id": "klue-dp-v1_train_03911_wikitree",
+      "token_id": 8,
+      "relation": "cop",
+      "focus": [
+        8,
+        10
+      ],
+      "title": "분리 계사와 명사 서술",
+      "reason": "문법적 이다 변이형 이기도가 기능핵이며 명사 서술 성분 2주기에 cop를 부착한다. 하다와 이기도의 보조 관계는 ccomp로 구별한다."
+    },
+    {
+      "sent_id": "klue-dp-v1_train_03911_wikitree",
+      "token_id": 10,
+      "relation": "ccomp",
+      "focus": [
+        8,
+        10,
+        11,
+        12
+      ],
+      "title": "보조용언의 서술 보충부",
+      "reason": "후행 하다가 복합체의 대표이고 선행 계사 서술 이기도는 ccomp이다. 종결부호는 유한 보조용언 하다에 연결한다."
+    },
+    {
+      "sent_id": "klue-dp-v1_train_03901_wikitree",
+      "token_id": 9,
+      "relation": "appos",
+      "focus": [
+        4,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "title": "앞 제목과 뒤 부제",
+      "reason": "전쟁이 전체 제목의 핵이고 목소리는 뒤 부제의 핵으로 appos를 가진다. 전체 제목의 짝 부호와 분리 격조사는 전쟁을 따른다."
+    },
+    {
+      "sent_id": "klue-dp-v1_train_03162_wikitree",
+      "token_id": 12,
+      "relation": "appos",
+      "focus": [
+        5,
+        7,
+        8,
+        12,
+        13
+      ],
+      "title": "수식절을 가진 부제",
+      "reason": "앞 주제목 믿음이 전체를 대표한다. 부제의 부모는 appos로 연결하되 거부한의 목적어와 부제 내부 수식은 유지한다."
+    },
+    {
+      "sent_id": "klue-dp-v1_train_04097_wikitree",
+      "token_id": 2,
+      "relation": "nsubj",
+      "focus": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "title": "공유 술어의 주어",
+      "reason": "태연은과 티파니는은 같은 표면 술어 불렀고의 주어이며 각각 직접 연결한다. 앞 주어를 명사 핵으로 승격하지 않는다."
+    },
+    {
+      "sent_id": "klue-dp-v1_train_04097_wikitree",
+      "token_id": 3,
+      "relation": "obj",
+      "focus": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "title": "공유 술어의 목적어",
+      "reason": "애국가와 국가를을 실제 공유 술어 불렀고에 obj로 직접 연결한다. 복원 술어나 새 의미역을 추가하지 않는다."
+    },
+    {
+      "sent_id": "klue-dp-v1_train_02474_wikitree",
+      "token_id": 7,
+      "relation": "amod",
+      "focus": [
+        6,
+        7,
+        8
+      ],
+      "title": "첫의 의미적 수식 범위",
+      "reason": "첫은 순서가 매겨지는 정상에를 수식하고 생애는 첫의 범위에 둔다. 세계선수권도 정상에에 연결하며 가장 가까운 명사로 일괄 이동하지 않는다."
+    },
+    {
+      "sent_id": "klue-dp-v1_train_01277_wikitree",
+      "token_id": 2,
+      "relation": "conj",
+      "focus": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "명사와 용언의 마지막 접속항",
+      "reason": "명사 접속은 초원이, 용언 접속은 황량한을 대표로 삼는다. 초원이의 주어 관계와 숲이나의 접속 관계를 구별한다."
+    },
+    {
+      "sent_id": "klue-dp-v1_train_03901_wikitree",
+      "token_id": 11,
+      "relation": "case",
+      "focus": [
+        6,
+        11
+      ],
+      "title": "제목 전체의 분리 격조사",
+      "reason": "분리된 일반 격조사 에서는 전체 제목의 핵 전쟁에 case로 붙는다. 인용·이차 서술을 매개하는 표지와 구별한다."
+    },
+    {
+      "sent_id": "klue-dp-v1_train_04097_wikitree",
+      "token_id": 9,
+      "relation": "punct",
+      "focus": [
+        4,
+        8,
+        9
+      ],
+      "title": "병렬 절 경계의 쉼표",
+      "reason": "쉼표는 뒤 접속항의 현재 핵에 연결한다. 앞 대응 논항 사이의 쉼표는 공유 술어 불렀고, 뒤 절 경계 쉼표는 했습니다에 붙는다."
+    },
+    {
+      "sent_id": "klue-dp-v1_train_09307_airbnb",
+      "token_id": 9,
+      "relation": "det",
+      "focus": [
+        9,
+        10
+      ],
+      "title": "명사구의 한정사",
+      "reason": "모든은 명사구 핵 게에 det로 직접 연결한다. 별도 기능어 층이나 새 토큰을 추가하지 않는다."
+    },
+    {
+      "sent_id": "klue-dp-v1_train_02474_wikitree",
+      "token_id": 9,
+      "relation": "obl:arg",
+      "focus": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "title": "술어가 선택하는 사격",
+      "reason": "정상에는 오르다의 선택된 도달점인 사격 논항이다. 순서 수식 첫과 명사 결합 세계선수권은 정상에의 내부 관계로 보존한다."
+    }
+  ]
+}

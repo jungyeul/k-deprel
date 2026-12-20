@@ -1,0 +1,3264 @@
+{
+  "corpus": "KLUE dependency parsing",
+  "source_url": "https://github.com/KLUE-benchmark/KLUE",
+  "source_sentences": 11974,
+  "source_tokens": 163945,
+  "relation_counts": {
+    "punct": 21490,
+    "nmod": 18422,
+    "nsubj": 15866,
+    "obl": 16299,
+    "obj": 10122,
+    "root": 11974,
+    "amod": 3201,
+    "obl:arg": 4836,
+    "acl": 14033,
+    "ccomp": 3289,
+    "advcl": 8866,
+    "flat": 1821,
+    "conj": 6242,
+    "advmod": 7218,
+    "compound": 13043,
+    "csubj": 317,
+    "cc": 927,
+    "det": 1368,
+    "appos": 865,
+    "dislocated": 605,
+    "case": 1268,
+    "iobj": 287,
+    "cop": 117,
+    "acl:relcl": 168,
+    "nummod": 773,
+    "discourse": 22,
+    "xcomp": 305,
+    "parataxis": 74,
+    "compound:lvc": 109,
+    "nsubj:outer": 9,
+    "vocative": 3,
+    "orphan": 6
+  },
+  "examples": [
+    {
+      "id": "klue-dp-v1_train_03911_wikitree-t8",
+      "corpus": "klue",
+      "source_sent_id": "klue-dp-v1_train_03911_wikitree",
+      "sent_id": "klue-dp-v1_train_03911_wikitree",
+      "split": "train",
+      "text": "무한도전 젝키편이 방송되는 날 16일은 '세월호 2주기'이기도 하다.",
+      "focus": [
+        8,
+        10
+      ],
+      "primary": 8,
+      "relation": "cop",
+      "title": "분리 계사와 명사 서술",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "무한도전",
+          "lemma": "무한도전",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 2,
+          "original_relation": "nmod",
+          "head": 2,
+          "relation": "nmod"
+        },
+        {
+          "id": 2,
+          "form": "젝키편이",
+          "lemma": "젝키+편+이",
+          "upos": "NOUN",
+          "xpos": "NNP+NNG+JKS",
+          "original_head": 3,
+          "original_relation": "nsubj",
+          "head": 3,
+          "relation": "nsubj"
+        },
+        {
+          "id": 3,
+          "form": "방송되는",
+          "lemma": "방송+되+는",
+          "upos": "VERB",
+          "xpos": "NNG+XSV+ETM",
+          "original_head": 4,
+          "original_relation": "acl",
+          "head": 4,
+          "relation": "acl"
+        },
+        {
+          "id": 4,
+          "form": "날",
+          "lemma": "날",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 5,
+          "original_relation": "compound",
+          "head": 5,
+          "relation": "compound"
+        },
+        {
+          "id": 5,
+          "form": "16일은",
+          "lemma": "16+일+은",
+          "upos": "NOUN",
+          "xpos": "SN+NNB+JX",
+          "original_head": 8,
+          "original_relation": "nsubj",
+          "head": 8,
+          "relation": "nsubj"
+        },
+        {
+          "id": 6,
+          "form": "'",
+          "lemma": "'",
+          "upos": "PUNCT",
+          "xpos": "SS",
+          "original_head": 8,
+          "original_relation": "punct",
+          "head": 8,
+          "relation": "punct"
+        },
+        {
+          "id": 7,
+          "form": "세월호",
+          "lemma": "세월호",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 8,
+          "original_relation": "nmod",
+          "head": 8,
+          "relation": "nmod"
+        },
+        {
+          "id": 8,
+          "form": "2주기",
+          "lemma": "2+주기",
+          "upos": "NOUN",
+          "xpos": "SN+NNG",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 10,
+          "relation": "cop"
+        },
+        {
+          "id": 9,
+          "form": "'",
+          "lemma": "'",
+          "upos": "PUNCT",
+          "xpos": "SS",
+          "original_head": 8,
+          "original_relation": "punct",
+          "head": 8,
+          "relation": "punct"
+        },
+        {
+          "id": 10,
+          "form": "이기도",
+          "lemma": "이+기+도",
+          "upos": "AUX",
+          "xpos": "VCP+ETN+JX",
+          "original_head": 8,
+          "original_relation": "cop",
+          "head": 11,
+          "relation": "ccomp"
+        },
+        {
+          "id": 11,
+          "form": "하다",
+          "lemma": "하+다",
+          "upos": "AUX",
+          "xpos": "VX+EF",
+          "original_head": 8,
+          "original_relation": "aux",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 12,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SF",
+          "original_head": 8,
+          "original_relation": "punct",
+          "head": 11,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "reason": "문법적 이다 변이형 이기도가 기능핵이며 명사 서술 성분 2주기에 cop를 부착한다. 하다와 이기도의 보조 관계는 ccomp로 구별한다.",
+        "rule": "user_ida_complement_cop_v4",
+        "dictionary": [
+          {
+            "lemma": "이다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [],
+            "example_frames": [
+              {
+                "frame_id": "va:이다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1 A"
+              },
+              {
+                "frame_id": "va:이다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1 A"
+              },
+              {
+                "frame_id": "va:이다:1.3.1.1",
+                "pattern": "X=N0-이 Y=N1 A"
+              },
+              {
+                "frame_id": "va:이다:1.4.1.1",
+                "pattern": "X=N0-이 Y=N1 A"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          },
+          {
+            "lemma": "하다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "ha.01",
+              "ha.02",
+              "ha.03",
+              "ha.04",
+              "ha.05",
+              "ha.06"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "va:하다:1.1.1.1",
+                "pattern": "A-기는|기야 Aaux"
+              },
+              {
+                "frame_id": "va:하다:1.1.2.1",
+                "pattern": "A-기도 Aaux"
+              },
+              {
+                "frame_id": "va:하다:1.1.3.1",
+                "pattern": "A-기만 Aaux"
+              },
+              {
+                "frame_id": "va:하다:1.2.1.1",
+                "pattern": "A-고 Aaux"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "stdict_statuses": [
+          {
+            "lemma": "하다",
+            "status": "verified_entries",
+            "entry_ids": [
+              363685,
+              498072
+            ],
+            "urls": [
+              "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+              "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=498072&searchKeywordTo=3"
+            ]
+          }
+        ],
+        "verified_supplementary_sources": [
+          {
+            "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=324942",
+            "source": "NIKL auxiliary 하다 grammar",
+            "summary": "이다 어간 뒤의 -기도 하다 구성에서 보조 형용사 하다를 확인했다."
+          },
+          {
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469673&searchKeywordTo=3",
+            "source": "verified local Standard Dictionary snapshot",
+            "summary": "이다의 체언 뒤 서술격 조사 쓰임을 확인한 캐시를 사용한다. 동음이의 어휘 동사 이다와 구별한다. 현행 직접 웹 열람은 실패했다."
+          }
+        ],
+        "source_dependency_is_original": true,
+        "constituency_witnesses": "dependency-derived silver, not independent gold",
+        "PropBank_status": "roleset candidates, not KLUE gold semantic roles"
+      }
+    },
+    {
+      "id": "klue-dp-v1_train_03911_wikitree-t10",
+      "corpus": "klue",
+      "source_sent_id": "klue-dp-v1_train_03911_wikitree",
+      "sent_id": "klue-dp-v1_train_03911_wikitree",
+      "split": "train",
+      "text": "무한도전 젝키편이 방송되는 날 16일은 '세월호 2주기'이기도 하다.",
+      "focus": [
+        8,
+        10,
+        11,
+        12
+      ],
+      "primary": 10,
+      "relation": "ccomp",
+      "title": "보조용언의 서술 보충부",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "무한도전",
+          "lemma": "무한도전",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 2,
+          "original_relation": "nmod",
+          "head": 2,
+          "relation": "nmod"
+        },
+        {
+          "id": 2,
+          "form": "젝키편이",
+          "lemma": "젝키+편+이",
+          "upos": "NOUN",
+          "xpos": "NNP+NNG+JKS",
+          "original_head": 3,
+          "original_relation": "nsubj",
+          "head": 3,
+          "relation": "nsubj"
+        },
+        {
+          "id": 3,
+          "form": "방송되는",
+          "lemma": "방송+되+는",
+          "upos": "VERB",
+          "xpos": "NNG+XSV+ETM",
+          "original_head": 4,
+          "original_relation": "acl",
+          "head": 4,
+          "relation": "acl"
+        },
+        {
+          "id": 4,
+          "form": "날",
+          "lemma": "날",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 5,
+          "original_relation": "compound",
+          "head": 5,
+          "relation": "compound"
+        },
+        {
+          "id": 5,
+          "form": "16일은",
+          "lemma": "16+일+은",
+          "upos": "NOUN",
+          "xpos": "SN+NNB+JX",
+          "original_head": 8,
+          "original_relation": "nsubj",
+          "head": 8,
+          "relation": "nsubj"
+        },
+        {
+          "id": 6,
+          "form": "'",
+          "lemma": "'",
+          "upos": "PUNCT",
+          "xpos": "SS",
+          "original_head": 8,
+          "original_relation": "punct",
+          "head": 8,
+          "relation": "punct"
+        },
+        {
+          "id": 7,
+          "form": "세월호",
+          "lemma": "세월호",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 8,
+          "original_relation": "nmod",
+          "head": 8,
+          "relation": "nmod"
+        },
+        {
+          "id": 8,
+          "form": "2주기",
+          "lemma": "2+주기",
+          "upos": "NOUN",
+          "xpos": "SN+NNG",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 10,
+          "relation": "cop"
+        },
+        {
+          "id": 9,
+          "form": "'",
+          "lemma": "'",
+          "upos": "PUNCT",
+          "xpos": "SS",
+          "original_head": 8,
+          "original_relation": "punct",
+          "head": 8,
+          "relation": "punct"
+        },
+        {
+          "id": 10,
+          "form": "이기도",
+          "lemma": "이+기+도",
+          "upos": "AUX",
+          "xpos": "VCP+ETN+JX",
+          "original_head": 8,
+          "original_relation": "cop",
+          "head": 11,
+          "relation": "ccomp"
+        },
+        {
+          "id": 11,
+          "form": "하다",
+          "lemma": "하+다",
+          "upos": "AUX",
+          "xpos": "VX+EF",
+          "original_head": 8,
+          "original_relation": "aux",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 12,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SF",
+          "original_head": 8,
+          "original_relation": "punct",
+          "head": 11,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "reason": "후행 하다가 복합체의 대표이고 선행 계사 서술 이기도는 ccomp이다. 종결부호는 유한 보조용언 하다에 연결한다.",
+        "rule": "user_split_copula_functional_head",
+        "dictionary": [
+          {
+            "lemma": "이다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [],
+            "example_frames": [
+              {
+                "frame_id": "va:이다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1 A"
+              },
+              {
+                "frame_id": "va:이다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1 A"
+              },
+              {
+                "frame_id": "va:이다:1.3.1.1",
+                "pattern": "X=N0-이 Y=N1 A"
+              },
+              {
+                "frame_id": "va:이다:1.4.1.1",
+                "pattern": "X=N0-이 Y=N1 A"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          },
+          {
+            "lemma": "하다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "ha.01",
+              "ha.02",
+              "ha.03",
+              "ha.04",
+              "ha.05",
+              "ha.06"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "va:하다:1.1.1.1",
+                "pattern": "A-기는|기야 Aaux"
+              },
+              {
+                "frame_id": "va:하다:1.1.2.1",
+                "pattern": "A-기도 Aaux"
+              },
+              {
+                "frame_id": "va:하다:1.1.3.1",
+                "pattern": "A-기만 Aaux"
+              },
+              {
+                "frame_id": "va:하다:1.2.1.1",
+                "pattern": "A-고 Aaux"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "stdict_statuses": [
+          {
+            "lemma": "하다",
+            "status": "verified_entries",
+            "entry_ids": [
+              363685,
+              498072
+            ],
+            "urls": [
+              "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+              "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=498072&searchKeywordTo=3"
+            ]
+          }
+        ],
+        "verified_supplementary_sources": [
+          {
+            "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=324942",
+            "source": "NIKL auxiliary 하다 grammar",
+            "summary": "이다 어간 뒤의 -기도 하다 구성에서 보조 형용사 하다를 확인했다."
+          },
+          {
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469673&searchKeywordTo=3",
+            "source": "verified local Standard Dictionary snapshot",
+            "summary": "이다의 체언 뒤 서술격 조사 쓰임을 확인한 캐시를 사용한다. 동음이의 어휘 동사 이다와 구별한다. 현행 직접 웹 열람은 실패했다."
+          }
+        ],
+        "source_dependency_is_original": true,
+        "constituency_witnesses": "dependency-derived silver, not independent gold",
+        "PropBank_status": "roleset candidates, not KLUE gold semantic roles"
+      }
+    },
+    {
+      "id": "klue-dp-v1_train_03901_wikitree-t9",
+      "corpus": "klue",
+      "source_sent_id": "klue-dp-v1_train_03901_wikitree",
+      "sent_id": "klue-dp-v1_train_03901_wikitree",
+      "split": "train",
+      "text": "30일 방송된 SBS '보컬 전쟁 : 신의 목소리'에서 윤 씨가 아마추어 도전자 김훈희 씨와 대결을 벌였다.",
+      "focus": [
+        4,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "primary": 9,
+      "relation": "appos",
+      "title": "앞 제목과 뒤 부제",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "30일",
+          "lemma": "30+일",
+          "upos": "NOUN",
+          "xpos": "SN+NNB",
+          "original_head": 2,
+          "original_relation": "obl",
+          "head": 2,
+          "relation": "obl"
+        },
+        {
+          "id": 2,
+          "form": "방송된",
+          "lemma": "방송+되+ㄴ",
+          "upos": "VERB",
+          "xpos": "NNG+XSV+ETM",
+          "original_head": 9,
+          "original_relation": "acl",
+          "head": 6,
+          "relation": "acl"
+        },
+        {
+          "id": 3,
+          "form": "SBS",
+          "lemma": "SBS",
+          "upos": "NOUN",
+          "xpos": "SL",
+          "original_head": 9,
+          "original_relation": "nmod",
+          "head": 6,
+          "relation": "nmod"
+        },
+        {
+          "id": 4,
+          "form": "'",
+          "lemma": "'",
+          "upos": "PUNCT",
+          "xpos": "SS",
+          "original_head": 6,
+          "original_relation": "punct",
+          "head": 6,
+          "relation": "punct"
+        },
+        {
+          "id": 5,
+          "form": "보컬",
+          "lemma": "보컬",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 6,
+          "original_relation": "compound",
+          "head": 6,
+          "relation": "compound"
+        },
+        {
+          "id": 6,
+          "form": "전쟁",
+          "lemma": "전쟁",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 8,
+          "original_relation": "dep",
+          "head": 19,
+          "relation": "obl"
+        },
+        {
+          "id": 7,
+          "form": ":",
+          "lemma": ":",
+          "upos": "PUNCT",
+          "xpos": "SP",
+          "original_head": 8,
+          "original_relation": "punct",
+          "head": 6,
+          "relation": "punct"
+        },
+        {
+          "id": 8,
+          "form": "신의",
+          "lemma": "신+의",
+          "upos": "NOUN",
+          "xpos": "NNG+JKG",
+          "original_head": 9,
+          "original_relation": "nmod",
+          "head": 9,
+          "relation": "nmod"
+        },
+        {
+          "id": 9,
+          "form": "목소리",
+          "lemma": "목+소리",
+          "upos": "NOUN",
+          "xpos": "NNG+NNG",
+          "original_head": 19,
+          "original_relation": "obl",
+          "head": 6,
+          "relation": "appos"
+        },
+        {
+          "id": 10,
+          "form": "'",
+          "lemma": "'",
+          "upos": "PUNCT",
+          "xpos": "SS",
+          "original_head": 19,
+          "original_relation": "punct",
+          "head": 6,
+          "relation": "punct"
+        },
+        {
+          "id": 11,
+          "form": "에서",
+          "lemma": "에서",
+          "upos": "ADP",
+          "xpos": "JKB",
+          "original_head": 19,
+          "original_relation": "case",
+          "head": 6,
+          "relation": "case"
+        },
+        {
+          "id": 12,
+          "form": "윤",
+          "lemma": "윤",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 19,
+          "original_relation": "nsubj",
+          "head": 19,
+          "relation": "nsubj"
+        },
+        {
+          "id": 13,
+          "form": "씨가",
+          "lemma": "씨+가",
+          "upos": "NOUN",
+          "xpos": "NNB+JKS",
+          "original_head": 12,
+          "original_relation": "flat",
+          "head": 12,
+          "relation": "flat"
+        },
+        {
+          "id": 14,
+          "form": "아마추어",
+          "lemma": "아마추어",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 15,
+          "original_relation": "compound",
+          "head": 15,
+          "relation": "compound"
+        },
+        {
+          "id": 15,
+          "form": "도전자",
+          "lemma": "도전자",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 16,
+          "original_relation": "nmod",
+          "head": 16,
+          "relation": "nmod"
+        },
+        {
+          "id": 16,
+          "form": "김훈희",
+          "lemma": "김훈희",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 19,
+          "original_relation": "obl",
+          "head": 19,
+          "relation": "obl"
+        },
+        {
+          "id": 17,
+          "form": "씨와",
+          "lemma": "씨+와",
+          "upos": "NOUN",
+          "xpos": "NNB+JKB",
+          "original_head": 16,
+          "original_relation": "flat",
+          "head": 16,
+          "relation": "flat"
+        },
+        {
+          "id": 18,
+          "form": "대결을",
+          "lemma": "대결+을",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 19,
+          "original_relation": "obj",
+          "head": 19,
+          "relation": "obj"
+        },
+        {
+          "id": 19,
+          "form": "벌였다",
+          "lemma": "벌이+었+다",
+          "upos": "VERB",
+          "xpos": "VV+EP+EF",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 20,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SF",
+          "original_head": 19,
+          "original_relation": "punct",
+          "head": 19,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "reason": "전쟁이 전체 제목의 핵이고 목소리는 뒤 부제의 핵으로 appos를 가진다. 전체 제목의 짝 부호와 분리 격조사는 전쟁을 따른다.",
+        "rule": "user_primary_title_head_v4",
+        "dictionary": [
+          {
+            "lemma": "벌이다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "peol-i.01"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:벌이다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:벌이다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:벌이다:1.3.1.1",
+                "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:벌이다:2.1.1.1",
+                "pattern": "X=N0-이 Y=N2-와 (서로) Npr1-을 V"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "stdict_statuses": [
+          {
+            "lemma": "벌이다",
+            "status": "verified_entries",
+            "entry_ids": [
+              430931
+            ],
+            "urls": [
+              "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=430931&searchKeywordTo=3"
+            ]
+          }
+        ],
+        "verified_supplementary_sources": [],
+        "source_dependency_is_original": true,
+        "constituency_witnesses": "dependency-derived silver, not independent gold",
+        "PropBank_status": "roleset candidates, not KLUE gold semantic roles"
+      }
+    },
+    {
+      "id": "klue-dp-v1_train_03162_wikitree-t12",
+      "corpus": "klue",
+      "source_sent_id": "klue-dp-v1_train_03162_wikitree",
+      "sent_id": "klue-dp-v1_train_03162_wikitree",
+      "split": "train",
+      "text": "1999년 8월 21일 방송된 '빗나간 믿음 - 자식의 치료를 거부한 부모'편은 방송을 본 시청자들의 공분에 검찰이 아이 부모의 친권 소멸을 검토할 정도로 반응이 컸던 에피소드다.",
+      "focus": [
+        5,
+        7,
+        8,
+        12,
+        13
+      ],
+      "primary": 12,
+      "relation": "appos",
+      "title": "수식절을 가진 부제",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "1999년",
+          "lemma": "1999+년",
+          "upos": "NOUN",
+          "xpos": "SN+NNB",
+          "original_head": 2,
+          "original_relation": "compound",
+          "head": 2,
+          "relation": "compound"
+        },
+        {
+          "id": 2,
+          "form": "8월",
+          "lemma": "8+월",
+          "upos": "NOUN",
+          "xpos": "SN+NNB",
+          "original_head": 3,
+          "original_relation": "compound",
+          "head": 3,
+          "relation": "compound"
+        },
+        {
+          "id": 3,
+          "form": "21일",
+          "lemma": "21+일",
+          "upos": "NOUN",
+          "xpos": "SN+NNB",
+          "original_head": 4,
+          "original_relation": "obl",
+          "head": 4,
+          "relation": "obl"
+        },
+        {
+          "id": 4,
+          "form": "방송된",
+          "lemma": "방송+되+ㄴ",
+          "upos": "VERB",
+          "xpos": "NNG+XSV+ETM",
+          "original_head": 12,
+          "original_relation": "acl",
+          "head": 7,
+          "relation": "acl"
+        },
+        {
+          "id": 5,
+          "form": "'",
+          "lemma": "'",
+          "upos": "PUNCT",
+          "xpos": "SS",
+          "original_head": 12,
+          "original_relation": "punct",
+          "head": 7,
+          "relation": "punct"
+        },
+        {
+          "id": 6,
+          "form": "빗나간",
+          "lemma": "빗나가+ㄴ",
+          "upos": "VERB",
+          "xpos": "VV+ETM",
+          "original_head": 7,
+          "original_relation": "acl",
+          "head": 7,
+          "relation": "acl"
+        },
+        {
+          "id": 7,
+          "form": "믿음",
+          "lemma": "믿음",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 9,
+          "original_relation": "dep",
+          "head": 14,
+          "relation": "compound"
+        },
+        {
+          "id": 8,
+          "form": "-",
+          "lemma": "-",
+          "upos": "PUNCT",
+          "xpos": "SS",
+          "original_head": 9,
+          "original_relation": "punct",
+          "head": 7,
+          "relation": "punct"
+        },
+        {
+          "id": 9,
+          "form": "자식의",
+          "lemma": "자식+의",
+          "upos": "NOUN",
+          "xpos": "NNG+JKG",
+          "original_head": 10,
+          "original_relation": "nmod",
+          "head": 10,
+          "relation": "nmod"
+        },
+        {
+          "id": 10,
+          "form": "치료를",
+          "lemma": "치료+를",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 11,
+          "original_relation": "obj",
+          "head": 11,
+          "relation": "obj"
+        },
+        {
+          "id": 11,
+          "form": "거부한",
+          "lemma": "거부+하+ㄴ",
+          "upos": "VERB",
+          "xpos": "NNG+XSV+ETM",
+          "original_head": 12,
+          "original_relation": "acl",
+          "head": 12,
+          "relation": "acl"
+        },
+        {
+          "id": 12,
+          "form": "부모",
+          "lemma": "부모",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 14,
+          "original_relation": "compound",
+          "head": 7,
+          "relation": "appos"
+        },
+        {
+          "id": 13,
+          "form": "'",
+          "lemma": "'",
+          "upos": "PUNCT",
+          "xpos": "SS",
+          "original_head": 12,
+          "original_relation": "punct",
+          "head": 7,
+          "relation": "punct"
+        },
+        {
+          "id": 14,
+          "form": "편은",
+          "lemma": "편+은",
+          "upos": "NOUN",
+          "xpos": "NNB+JX",
+          "original_head": 28,
+          "original_relation": "nsubj",
+          "head": 28,
+          "relation": "nsubj"
+        },
+        {
+          "id": 15,
+          "form": "방송을",
+          "lemma": "방송+을",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 16,
+          "original_relation": "obj",
+          "head": 16,
+          "relation": "obj"
+        },
+        {
+          "id": 16,
+          "form": "본",
+          "lemma": "보+ㄴ",
+          "upos": "VERB",
+          "xpos": "VV+ETM",
+          "original_head": 17,
+          "original_relation": "acl",
+          "head": 17,
+          "relation": "acl"
+        },
+        {
+          "id": 17,
+          "form": "시청자들의",
+          "lemma": "시청자+들+의",
+          "upos": "NOUN",
+          "xpos": "NNG+XSN+JKG",
+          "original_head": 18,
+          "original_relation": "nmod",
+          "head": 18,
+          "relation": "nmod"
+        },
+        {
+          "id": 18,
+          "form": "공분에",
+          "lemma": "공분+에",
+          "upos": "NOUN",
+          "xpos": "NNG+JKB",
+          "original_head": 27,
+          "original_relation": "obl",
+          "head": 27,
+          "relation": "obl"
+        },
+        {
+          "id": 19,
+          "form": "검찰이",
+          "lemma": "검찰+이",
+          "upos": "NOUN",
+          "xpos": "NNG+JKS",
+          "original_head": 24,
+          "original_relation": "nsubj",
+          "head": 24,
+          "relation": "nsubj"
+        },
+        {
+          "id": 20,
+          "form": "아이",
+          "lemma": "아이",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 21,
+          "original_relation": "nmod",
+          "head": 21,
+          "relation": "nmod"
+        },
+        {
+          "id": 21,
+          "form": "부모의",
+          "lemma": "부모+의",
+          "upos": "NOUN",
+          "xpos": "NNG+JKG",
+          "original_head": 23,
+          "original_relation": "nmod",
+          "head": 23,
+          "relation": "nmod"
+        },
+        {
+          "id": 22,
+          "form": "친권",
+          "lemma": "친권",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 23,
+          "original_relation": "compound",
+          "head": 23,
+          "relation": "compound"
+        },
+        {
+          "id": 23,
+          "form": "소멸을",
+          "lemma": "소멸+을",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 24,
+          "original_relation": "obj",
+          "head": 24,
+          "relation": "obj"
+        },
+        {
+          "id": 24,
+          "form": "검토할",
+          "lemma": "검토+하+ㄹ",
+          "upos": "VERB",
+          "xpos": "NNG+XSV+ETM",
+          "original_head": 25,
+          "original_relation": "acl",
+          "head": 25,
+          "relation": "acl"
+        },
+        {
+          "id": 25,
+          "form": "정도로",
+          "lemma": "정도+로",
+          "upos": "NOUN",
+          "xpos": "NNG+JKB",
+          "original_head": 27,
+          "original_relation": "obl",
+          "head": 27,
+          "relation": "obl"
+        },
+        {
+          "id": 26,
+          "form": "반응이",
+          "lemma": "반응+이",
+          "upos": "NOUN",
+          "xpos": "NNG+JKS",
+          "original_head": 27,
+          "original_relation": "nsubj",
+          "head": 27,
+          "relation": "nsubj"
+        },
+        {
+          "id": 27,
+          "form": "컸던",
+          "lemma": "크+었+던",
+          "upos": "ADJ",
+          "xpos": "VA+EP+ETM",
+          "original_head": 28,
+          "original_relation": "acl",
+          "head": 28,
+          "relation": "acl"
+        },
+        {
+          "id": 28,
+          "form": "에피소드다",
+          "lemma": "에피소드+이+다",
+          "upos": "NOUN",
+          "xpos": "NNG+VCP+EF",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 29,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SF",
+          "original_head": 28,
+          "original_relation": "punct",
+          "head": 28,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "reason": "앞 주제목 믿음이 전체를 대표한다. 부제의 부모는 appos로 연결하되 거부한의 목적어와 부제 내부 수식은 유지한다.",
+        "rule": "user_primary_title_head_v4",
+        "dictionary": [],
+        "stdict_statuses": [],
+        "verified_supplementary_sources": [],
+        "source_dependency_is_original": true,
+        "constituency_witnesses": "dependency-derived silver, not independent gold",
+        "PropBank_status": "roleset candidates, not KLUE gold semantic roles"
+      }
+    },
+    {
+      "id": "klue-dp-v1_train_04097_wikitree-t2",
+      "corpus": "klue",
+      "source_sent_id": "klue-dp-v1_train_04097_wikitree",
+      "sent_id": "klue-dp-v1_train_04097_wikitree",
+      "split": "train",
+      "text": "이날 태연은 애국가, 티파니는 미국 국가를 불렀고, 써니는 류현진 앞에서 시구를 했습니다.",
+      "focus": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "primary": 2,
+      "relation": "nsubj",
+      "title": "공유 술어의 주어",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "이날",
+          "lemma": "이+날",
+          "upos": "NOUN",
+          "xpos": "MMD+NNG",
+          "original_head": 8,
+          "original_relation": "obl",
+          "head": 8,
+          "relation": "obl"
+        },
+        {
+          "id": 2,
+          "form": "태연은",
+          "lemma": "태연+은",
+          "upos": "PROPN",
+          "xpos": "NNP+JX",
+          "original_head": 8,
+          "original_relation": "nsubj",
+          "head": 8,
+          "relation": "nsubj"
+        },
+        {
+          "id": 3,
+          "form": "애국가",
+          "lemma": "애국가",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 8,
+          "original_relation": "dep",
+          "head": 8,
+          "relation": "obj"
+        },
+        {
+          "id": 4,
+          "form": ",",
+          "lemma": ",",
+          "upos": "PUNCT",
+          "xpos": "SP",
+          "original_head": 7,
+          "original_relation": "punct",
+          "head": 8,
+          "relation": "punct"
+        },
+        {
+          "id": 5,
+          "form": "티파니는",
+          "lemma": "티파니+는",
+          "upos": "PROPN",
+          "xpos": "NNP+JX",
+          "original_head": 7,
+          "original_relation": "orphan",
+          "head": 8,
+          "relation": "nsubj"
+        },
+        {
+          "id": 6,
+          "form": "미국",
+          "lemma": "미국",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 7,
+          "original_relation": "nmod",
+          "head": 7,
+          "relation": "nmod"
+        },
+        {
+          "id": 7,
+          "form": "국가를",
+          "lemma": "국가+를",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 3,
+          "original_relation": "conj",
+          "head": 8,
+          "relation": "obj"
+        },
+        {
+          "id": 8,
+          "form": "불렀고",
+          "lemma": "부르+었+고",
+          "upos": "VERB",
+          "xpos": "VV+EP+EC",
+          "original_head": 14,
+          "original_relation": "conj",
+          "head": 14,
+          "relation": "conj"
+        },
+        {
+          "id": 9,
+          "form": ",",
+          "lemma": ",",
+          "upos": "PUNCT",
+          "xpos": "SP",
+          "original_head": 14,
+          "original_relation": "punct",
+          "head": 14,
+          "relation": "punct"
+        },
+        {
+          "id": 10,
+          "form": "써니는",
+          "lemma": "써니+는",
+          "upos": "PROPN",
+          "xpos": "NNP+ETM",
+          "original_head": 14,
+          "original_relation": "nsubj",
+          "head": 14,
+          "relation": "nsubj"
+        },
+        {
+          "id": 11,
+          "form": "류현진",
+          "lemma": "류현진",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 12,
+          "original_relation": "nmod",
+          "head": 12,
+          "relation": "nmod"
+        },
+        {
+          "id": 12,
+          "form": "앞에서",
+          "lemma": "앞+에서",
+          "upos": "NOUN",
+          "xpos": "NNG+JKB",
+          "original_head": 14,
+          "original_relation": "obl",
+          "head": 14,
+          "relation": "obl:arg"
+        },
+        {
+          "id": 13,
+          "form": "시구를",
+          "lemma": "시구+를",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 14,
+          "original_relation": "obj",
+          "head": 14,
+          "relation": "obj"
+        },
+        {
+          "id": 14,
+          "form": "했습니다",
+          "lemma": "하+였+습니다",
+          "upos": "VERB",
+          "xpos": "VV+EP+EF",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 15,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SF",
+          "original_head": 14,
+          "original_relation": "punct",
+          "head": 14,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "reason": "태연은과 티파니는은 같은 표면 술어 불렀고의 주어이며 각각 직접 연결한다. 앞 주어를 명사 핵으로 승격하지 않는다.",
+        "rule": "user_shared_overt_predicate",
+        "dictionary": [
+          {
+            "lemma": "부르다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "pu-reu.01",
+              "pu-reu.02"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:부르다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:부르다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:부르다:1.3.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:부르다:1.4.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "stdict_statuses": [
+          {
+            "lemma": "부르다",
+            "status": "retrieval_failed",
+            "entry_ids": [],
+            "urls": []
+          }
+        ],
+        "verified_supplementary_sources": [
+          {
+            "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=313258",
+            "source": "NIKL quotation of Standard Dictionary",
+            "summary": "부르다의 노래 소리내기 의미를 확인했다. 세종의 소리내기 문형과 대조하며 원래 검색 실패 상태를 전체 항목 확인으로 바꾸지 않는다."
+          }
+        ],
+        "source_dependency_is_original": true,
+        "constituency_witnesses": "dependency-derived silver, not independent gold",
+        "PropBank_status": "roleset candidates, not KLUE gold semantic roles"
+      }
+    },
+    {
+      "id": "klue-dp-v1_train_04097_wikitree-t3",
+      "corpus": "klue",
+      "source_sent_id": "klue-dp-v1_train_04097_wikitree",
+      "sent_id": "klue-dp-v1_train_04097_wikitree",
+      "split": "train",
+      "text": "이날 태연은 애국가, 티파니는 미국 국가를 불렀고, 써니는 류현진 앞에서 시구를 했습니다.",
+      "focus": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "primary": 3,
+      "relation": "obj",
+      "title": "공유 술어의 목적어",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "이날",
+          "lemma": "이+날",
+          "upos": "NOUN",
+          "xpos": "MMD+NNG",
+          "original_head": 8,
+          "original_relation": "obl",
+          "head": 8,
+          "relation": "obl"
+        },
+        {
+          "id": 2,
+          "form": "태연은",
+          "lemma": "태연+은",
+          "upos": "PROPN",
+          "xpos": "NNP+JX",
+          "original_head": 8,
+          "original_relation": "nsubj",
+          "head": 8,
+          "relation": "nsubj"
+        },
+        {
+          "id": 3,
+          "form": "애국가",
+          "lemma": "애국가",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 8,
+          "original_relation": "dep",
+          "head": 8,
+          "relation": "obj"
+        },
+        {
+          "id": 4,
+          "form": ",",
+          "lemma": ",",
+          "upos": "PUNCT",
+          "xpos": "SP",
+          "original_head": 7,
+          "original_relation": "punct",
+          "head": 8,
+          "relation": "punct"
+        },
+        {
+          "id": 5,
+          "form": "티파니는",
+          "lemma": "티파니+는",
+          "upos": "PROPN",
+          "xpos": "NNP+JX",
+          "original_head": 7,
+          "original_relation": "orphan",
+          "head": 8,
+          "relation": "nsubj"
+        },
+        {
+          "id": 6,
+          "form": "미국",
+          "lemma": "미국",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 7,
+          "original_relation": "nmod",
+          "head": 7,
+          "relation": "nmod"
+        },
+        {
+          "id": 7,
+          "form": "국가를",
+          "lemma": "국가+를",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 3,
+          "original_relation": "conj",
+          "head": 8,
+          "relation": "obj"
+        },
+        {
+          "id": 8,
+          "form": "불렀고",
+          "lemma": "부르+었+고",
+          "upos": "VERB",
+          "xpos": "VV+EP+EC",
+          "original_head": 14,
+          "original_relation": "conj",
+          "head": 14,
+          "relation": "conj"
+        },
+        {
+          "id": 9,
+          "form": ",",
+          "lemma": ",",
+          "upos": "PUNCT",
+          "xpos": "SP",
+          "original_head": 14,
+          "original_relation": "punct",
+          "head": 14,
+          "relation": "punct"
+        },
+        {
+          "id": 10,
+          "form": "써니는",
+          "lemma": "써니+는",
+          "upos": "PROPN",
+          "xpos": "NNP+ETM",
+          "original_head": 14,
+          "original_relation": "nsubj",
+          "head": 14,
+          "relation": "nsubj"
+        },
+        {
+          "id": 11,
+          "form": "류현진",
+          "lemma": "류현진",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 12,
+          "original_relation": "nmod",
+          "head": 12,
+          "relation": "nmod"
+        },
+        {
+          "id": 12,
+          "form": "앞에서",
+          "lemma": "앞+에서",
+          "upos": "NOUN",
+          "xpos": "NNG+JKB",
+          "original_head": 14,
+          "original_relation": "obl",
+          "head": 14,
+          "relation": "obl:arg"
+        },
+        {
+          "id": 13,
+          "form": "시구를",
+          "lemma": "시구+를",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 14,
+          "original_relation": "obj",
+          "head": 14,
+          "relation": "obj"
+        },
+        {
+          "id": 14,
+          "form": "했습니다",
+          "lemma": "하+였+습니다",
+          "upos": "VERB",
+          "xpos": "VV+EP+EF",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 15,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SF",
+          "original_head": 14,
+          "original_relation": "punct",
+          "head": 14,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "reason": "애국가와 국가를을 실제 공유 술어 불렀고에 obj로 직접 연결한다. 복원 술어나 새 의미역을 추가하지 않는다.",
+        "rule": "user_shared_overt_predicate",
+        "dictionary": [
+          {
+            "lemma": "부르다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "pu-reu.01",
+              "pu-reu.02"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:부르다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:부르다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:부르다:1.3.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:부르다:1.4.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "stdict_statuses": [
+          {
+            "lemma": "부르다",
+            "status": "retrieval_failed",
+            "entry_ids": [],
+            "urls": []
+          }
+        ],
+        "verified_supplementary_sources": [
+          {
+            "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=313258",
+            "source": "NIKL quotation of Standard Dictionary",
+            "summary": "부르다의 노래 소리내기 의미를 확인했다. 세종의 소리내기 문형과 대조하며 원래 검색 실패 상태를 전체 항목 확인으로 바꾸지 않는다."
+          }
+        ],
+        "source_dependency_is_original": true,
+        "constituency_witnesses": "dependency-derived silver, not independent gold",
+        "PropBank_status": "roleset candidates, not KLUE gold semantic roles"
+      }
+    },
+    {
+      "id": "klue-dp-v1_train_02474_wikitree-t7",
+      "corpus": "klue",
+      "source_sent_id": "klue-dp-v1_train_02474_wikitree",
+      "sent_id": "klue-dp-v1_train_02474_wikitree",
+      "split": "train",
+      "text": "이로써 김연아는 2009년 LA 대회에서 생애 첫 세계선수권 정상에 오른 데 이어 생애 두번째이자 4년 만에 대회 우승 타이틀을 거머쥐었습니다.",
+      "focus": [
+        6,
+        7,
+        8
+      ],
+      "primary": 7,
+      "relation": "amod",
+      "title": "첫의 의미적 수식 범위",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "이로써",
+          "lemma": "이+로써",
+          "upos": "PRON",
+          "xpos": "NP+JKB",
+          "original_head": 20,
+          "original_relation": "obl",
+          "head": 20,
+          "relation": "obl"
+        },
+        {
+          "id": 2,
+          "form": "김연아는",
+          "lemma": "김연아+는",
+          "upos": "PROPN",
+          "xpos": "NNP+JX",
+          "original_head": 20,
+          "original_relation": "nsubj",
+          "head": 20,
+          "relation": "nsubj"
+        },
+        {
+          "id": 3,
+          "form": "2009년",
+          "lemma": "2009+년",
+          "upos": "NOUN",
+          "xpos": "SN+NNB",
+          "original_head": 5,
+          "original_relation": "compound",
+          "head": 5,
+          "relation": "compound"
+        },
+        {
+          "id": 4,
+          "form": "LA",
+          "lemma": "LA",
+          "upos": "NOUN",
+          "xpos": "SL",
+          "original_head": 5,
+          "original_relation": "nmod",
+          "head": 5,
+          "relation": "nmod"
+        },
+        {
+          "id": 5,
+          "form": "대회에서",
+          "lemma": "대회+에서",
+          "upos": "NOUN",
+          "xpos": "NNG+JKB",
+          "original_head": 10,
+          "original_relation": "obl",
+          "head": 10,
+          "relation": "obl"
+        },
+        {
+          "id": 6,
+          "form": "생애",
+          "lemma": "생애",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 7,
+          "original_relation": "dep",
+          "head": 7,
+          "relation": "nmod"
+        },
+        {
+          "id": 7,
+          "form": "첫",
+          "lemma": "첫",
+          "upos": "ADJ",
+          "xpos": "MMN",
+          "original_head": 9,
+          "original_relation": "amod",
+          "head": 9,
+          "relation": "amod"
+        },
+        {
+          "id": 8,
+          "form": "세계선수권",
+          "lemma": "세계+선수권",
+          "upos": "NOUN",
+          "xpos": "NNG+NNG",
+          "original_head": 9,
+          "original_relation": "compound",
+          "head": 9,
+          "relation": "compound"
+        },
+        {
+          "id": 9,
+          "form": "정상에",
+          "lemma": "정상+에",
+          "upos": "NOUN",
+          "xpos": "NNG+JKB",
+          "original_head": 10,
+          "original_relation": "obl",
+          "head": 10,
+          "relation": "obl:arg"
+        },
+        {
+          "id": 10,
+          "form": "오른",
+          "lemma": "오르+ㄴ",
+          "upos": "VERB",
+          "xpos": "VV+ETM",
+          "original_head": 11,
+          "original_relation": "acl",
+          "head": 11,
+          "relation": "acl"
+        },
+        {
+          "id": 11,
+          "form": "데",
+          "lemma": "데",
+          "upos": "NOUN",
+          "xpos": "NNB",
+          "original_head": 12,
+          "original_relation": "obl",
+          "head": 12,
+          "relation": "obl"
+        },
+        {
+          "id": 12,
+          "form": "이어",
+          "lemma": "잇+어",
+          "upos": "VERB",
+          "xpos": "VV+EC",
+          "original_head": 20,
+          "original_relation": "advcl",
+          "head": 20,
+          "relation": "advcl"
+        },
+        {
+          "id": 13,
+          "form": "생애",
+          "lemma": "생애",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 14,
+          "original_relation": "nmod",
+          "head": 14,
+          "relation": "nmod"
+        },
+        {
+          "id": 14,
+          "form": "두번째이자",
+          "lemma": "두+번+째+이+자",
+          "upos": "NOUN",
+          "xpos": "MMN+NNB+XSN+VCP+EC",
+          "original_head": 16,
+          "original_relation": "advcl",
+          "head": 16,
+          "relation": "advcl"
+        },
+        {
+          "id": 15,
+          "form": "4년",
+          "lemma": "4+년",
+          "upos": "NOUN",
+          "xpos": "SN+NNB",
+          "original_head": 16,
+          "original_relation": "nmod",
+          "head": 16,
+          "relation": "nmod"
+        },
+        {
+          "id": 16,
+          "form": "만에",
+          "lemma": "만+에",
+          "upos": "NOUN",
+          "xpos": "NNB+JKB",
+          "original_head": 20,
+          "original_relation": "obl",
+          "head": 20,
+          "relation": "obl:arg"
+        },
+        {
+          "id": 17,
+          "form": "대회",
+          "lemma": "대회",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 18,
+          "original_relation": "compound",
+          "head": 18,
+          "relation": "compound"
+        },
+        {
+          "id": 18,
+          "form": "우승",
+          "lemma": "우승",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 19,
+          "original_relation": "compound",
+          "head": 19,
+          "relation": "compound"
+        },
+        {
+          "id": 19,
+          "form": "타이틀을",
+          "lemma": "타이틀+을",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 20,
+          "original_relation": "obj",
+          "head": 20,
+          "relation": "obj"
+        },
+        {
+          "id": 20,
+          "form": "거머쥐었습니다",
+          "lemma": "거머쥐+었+습니다",
+          "upos": "VERB",
+          "xpos": "VV+EP+EF",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 21,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SF",
+          "original_head": 20,
+          "original_relation": "punct",
+          "head": 20,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "reason": "첫은 순서가 매겨지는 정상에를 수식하고 생애는 첫의 범위에 둔다. 세계선수권도 정상에에 연결하며 가장 가까운 명사로 일괄 이동하지 않는다.",
+        "rule": "user_first_semantic_scope_v3",
+        "dictionary": [
+          {
+            "lemma": "오르다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "o-reu.01",
+              "o-reu.02"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:오르다:1.1.1.1",
+                "pattern": "X=N0-이 V"
+              },
+              {
+                "frame_id": "vv:오르다:1.2.1.1",
+                "pattern": "X=N0-이 V"
+              },
+              {
+                "frame_id": "vv:오르다:1.3.1.1",
+                "pattern": "X=N0-이 Y=N1-에|을 V"
+              },
+              {
+                "frame_id": "vv:오르다:1.4.1.1",
+                "pattern": "X=N0-이 Y=N1-에 V"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "stdict_statuses": [
+          {
+            "lemma": "오르다",
+            "status": "verified_entries",
+            "entry_ids": [
+              461262
+            ],
+            "urls": [
+              "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=461262&searchKeywordTo=3"
+            ]
+          }
+        ],
+        "verified_supplementary_sources": [
+          {
+            "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=27&pageIndex=1&qna_seq=326260",
+            "source": "NIKL quotation of Standard Dictionary",
+            "summary": "첫의 관형사 품사를 확인했다. 이 품사 설명 자체를 구체적인 HEAD 부착 근거로 간주하지 않는다."
+          }
+        ],
+        "source_dependency_is_original": true,
+        "constituency_witnesses": "dependency-derived silver, not independent gold",
+        "PropBank_status": "roleset candidates, not KLUE gold semantic roles"
+      }
+    },
+    {
+      "id": "klue-dp-v1_train_01277_wikitree-t2",
+      "corpus": "klue",
+      "source_sent_id": "klue-dp-v1_train_01277_wikitree",
+      "sent_id": "klue-dp-v1_train_01277_wikitree",
+      "split": "train",
+      "text": "그래서 숲이나 초원이 드물고 황량한 이유만으로 우리가 그런 느낌을 받는 걸까요?",
+      "focus": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "primary": 2,
+      "relation": "conj",
+      "title": "명사와 용언의 마지막 접속항",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "그래서",
+          "lemma": "그래서",
+          "upos": "CCONJ",
+          "xpos": "MAJ",
+          "original_head": 10,
+          "original_relation": "cc",
+          "head": 10,
+          "relation": "cc"
+        },
+        {
+          "id": 2,
+          "form": "숲이나",
+          "lemma": "숲+이나",
+          "upos": "NOUN",
+          "xpos": "NNG+JC",
+          "original_head": 4,
+          "original_relation": "nsubj",
+          "head": 3,
+          "relation": "conj"
+        },
+        {
+          "id": 3,
+          "form": "초원이",
+          "lemma": "초원+이",
+          "upos": "NOUN",
+          "xpos": "NNG+JKS",
+          "original_head": 2,
+          "original_relation": "conj",
+          "head": 4,
+          "relation": "nsubj"
+        },
+        {
+          "id": 4,
+          "form": "드물고",
+          "lemma": "드물+고",
+          "upos": "ADJ",
+          "xpos": "VA+EC",
+          "original_head": 6,
+          "original_relation": "acl",
+          "head": 5,
+          "relation": "conj"
+        },
+        {
+          "id": 5,
+          "form": "황량한",
+          "lemma": "황량하+ㄴ",
+          "upos": "ADJ",
+          "xpos": "VA+ETM",
+          "original_head": 4,
+          "original_relation": "conj",
+          "head": 6,
+          "relation": "acl"
+        },
+        {
+          "id": 6,
+          "form": "이유만으로",
+          "lemma": "이유+만+으로",
+          "upos": "NOUN",
+          "xpos": "NNG+JX+JKB",
+          "original_head": 10,
+          "original_relation": "obl",
+          "head": 10,
+          "relation": "obl"
+        },
+        {
+          "id": 7,
+          "form": "우리가",
+          "lemma": "우리+가",
+          "upos": "PRON",
+          "xpos": "NP+JKS",
+          "original_head": 10,
+          "original_relation": "nsubj",
+          "head": 10,
+          "relation": "nsubj"
+        },
+        {
+          "id": 8,
+          "form": "그런",
+          "lemma": "그런",
+          "upos": "DET",
+          "xpos": "MMD",
+          "original_head": 9,
+          "original_relation": "det",
+          "head": 9,
+          "relation": "det"
+        },
+        {
+          "id": 9,
+          "form": "느낌을",
+          "lemma": "느낌+을",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 10,
+          "original_relation": "obj",
+          "head": 10,
+          "relation": "obj"
+        },
+        {
+          "id": 10,
+          "form": "받는",
+          "lemma": "받+는",
+          "upos": "VERB",
+          "xpos": "VV+ETM",
+          "original_head": 11,
+          "original_relation": "acl",
+          "head": 11,
+          "relation": "acl"
+        },
+        {
+          "id": 11,
+          "form": "걸까요",
+          "lemma": "것+이+ㄹ까요",
+          "upos": "NOUN",
+          "xpos": "NNB+VCP+EF",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 12,
+          "form": "?",
+          "lemma": "?",
+          "upos": "PUNCT",
+          "xpos": "SF",
+          "original_head": 11,
+          "original_relation": "punct",
+          "head": 11,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "reason": "명사 접속은 초원이, 용언 접속은 황량한을 대표로 삼는다. 초원이의 주어 관계와 숲이나의 접속 관계를 구별한다.",
+        "rule": "native_particle_coordination_role_transfer",
+        "dictionary": [
+          {
+            "lemma": "드물다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "teu-mul.01"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "va:드물다:1.1.1.1",
+                "pattern": "X=N0-이 A"
+              },
+              {
+                "frame_id": "va:드물다:1.1.2.1",
+                "pattern": "Y=N1-에 X=N0-이 A"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          },
+          {
+            "lemma": "황량하다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [],
+            "example_frames": [
+              {
+                "frame_id": "va:황량하다:1.1.1.1",
+                "pattern": "X=N0-이 A"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          },
+          {
+            "lemma": "받다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "pat.01"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:받다:1.1.1.1",
+                "pattern": "X=N0-이 Z=N2-에게|에게서|에서 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:받다:1.2.1.1",
+                "pattern": "X=N0-이 Z=N2-에게|에게서|에서 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:받다:1.3.1.1",
+                "pattern": "X=N0-이 Z=N2-에게|에게서|에서 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:받다:1.4.1.1",
+                "pattern": "X=N0-이 Z=N2-에게|에게서|에서 Y=N1-을 V"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "stdict_statuses": [
+          {
+            "lemma": "드물다",
+            "status": "retrieval_failed",
+            "entry_ids": [],
+            "urls": []
+          }
+        ],
+        "verified_supplementary_sources": [],
+        "source_dependency_is_original": true,
+        "constituency_witnesses": "dependency-derived silver, not independent gold",
+        "PropBank_status": "roleset candidates, not KLUE gold semantic roles"
+      }
+    },
+    {
+      "id": "klue-dp-v1_train_03901_wikitree-t11",
+      "corpus": "klue",
+      "source_sent_id": "klue-dp-v1_train_03901_wikitree",
+      "sent_id": "klue-dp-v1_train_03901_wikitree",
+      "split": "train",
+      "text": "30일 방송된 SBS '보컬 전쟁 : 신의 목소리'에서 윤 씨가 아마추어 도전자 김훈희 씨와 대결을 벌였다.",
+      "focus": [
+        6,
+        11
+      ],
+      "primary": 11,
+      "relation": "case",
+      "title": "제목 전체의 분리 격조사",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "30일",
+          "lemma": "30+일",
+          "upos": "NOUN",
+          "xpos": "SN+NNB",
+          "original_head": 2,
+          "original_relation": "obl",
+          "head": 2,
+          "relation": "obl"
+        },
+        {
+          "id": 2,
+          "form": "방송된",
+          "lemma": "방송+되+ㄴ",
+          "upos": "VERB",
+          "xpos": "NNG+XSV+ETM",
+          "original_head": 9,
+          "original_relation": "acl",
+          "head": 6,
+          "relation": "acl"
+        },
+        {
+          "id": 3,
+          "form": "SBS",
+          "lemma": "SBS",
+          "upos": "NOUN",
+          "xpos": "SL",
+          "original_head": 9,
+          "original_relation": "nmod",
+          "head": 6,
+          "relation": "nmod"
+        },
+        {
+          "id": 4,
+          "form": "'",
+          "lemma": "'",
+          "upos": "PUNCT",
+          "xpos": "SS",
+          "original_head": 6,
+          "original_relation": "punct",
+          "head": 6,
+          "relation": "punct"
+        },
+        {
+          "id": 5,
+          "form": "보컬",
+          "lemma": "보컬",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 6,
+          "original_relation": "compound",
+          "head": 6,
+          "relation": "compound"
+        },
+        {
+          "id": 6,
+          "form": "전쟁",
+          "lemma": "전쟁",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 8,
+          "original_relation": "dep",
+          "head": 19,
+          "relation": "obl"
+        },
+        {
+          "id": 7,
+          "form": ":",
+          "lemma": ":",
+          "upos": "PUNCT",
+          "xpos": "SP",
+          "original_head": 8,
+          "original_relation": "punct",
+          "head": 6,
+          "relation": "punct"
+        },
+        {
+          "id": 8,
+          "form": "신의",
+          "lemma": "신+의",
+          "upos": "NOUN",
+          "xpos": "NNG+JKG",
+          "original_head": 9,
+          "original_relation": "nmod",
+          "head": 9,
+          "relation": "nmod"
+        },
+        {
+          "id": 9,
+          "form": "목소리",
+          "lemma": "목+소리",
+          "upos": "NOUN",
+          "xpos": "NNG+NNG",
+          "original_head": 19,
+          "original_relation": "obl",
+          "head": 6,
+          "relation": "appos"
+        },
+        {
+          "id": 10,
+          "form": "'",
+          "lemma": "'",
+          "upos": "PUNCT",
+          "xpos": "SS",
+          "original_head": 19,
+          "original_relation": "punct",
+          "head": 6,
+          "relation": "punct"
+        },
+        {
+          "id": 11,
+          "form": "에서",
+          "lemma": "에서",
+          "upos": "ADP",
+          "xpos": "JKB",
+          "original_head": 19,
+          "original_relation": "case",
+          "head": 6,
+          "relation": "case"
+        },
+        {
+          "id": 12,
+          "form": "윤",
+          "lemma": "윤",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 19,
+          "original_relation": "nsubj",
+          "head": 19,
+          "relation": "nsubj"
+        },
+        {
+          "id": 13,
+          "form": "씨가",
+          "lemma": "씨+가",
+          "upos": "NOUN",
+          "xpos": "NNB+JKS",
+          "original_head": 12,
+          "original_relation": "flat",
+          "head": 12,
+          "relation": "flat"
+        },
+        {
+          "id": 14,
+          "form": "아마추어",
+          "lemma": "아마추어",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 15,
+          "original_relation": "compound",
+          "head": 15,
+          "relation": "compound"
+        },
+        {
+          "id": 15,
+          "form": "도전자",
+          "lemma": "도전자",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 16,
+          "original_relation": "nmod",
+          "head": 16,
+          "relation": "nmod"
+        },
+        {
+          "id": 16,
+          "form": "김훈희",
+          "lemma": "김훈희",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 19,
+          "original_relation": "obl",
+          "head": 19,
+          "relation": "obl"
+        },
+        {
+          "id": 17,
+          "form": "씨와",
+          "lemma": "씨+와",
+          "upos": "NOUN",
+          "xpos": "NNB+JKB",
+          "original_head": 16,
+          "original_relation": "flat",
+          "head": 16,
+          "relation": "flat"
+        },
+        {
+          "id": 18,
+          "form": "대결을",
+          "lemma": "대결+을",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 19,
+          "original_relation": "obj",
+          "head": 19,
+          "relation": "obj"
+        },
+        {
+          "id": 19,
+          "form": "벌였다",
+          "lemma": "벌이+었+다",
+          "upos": "VERB",
+          "xpos": "VV+EP+EF",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 20,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SF",
+          "original_head": 19,
+          "original_relation": "punct",
+          "head": 19,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "reason": "분리된 일반 격조사 에서는 전체 제목의 핵 전쟁에 case로 붙는다. 인용·이차 서술을 매개하는 표지와 구별한다.",
+        "rule": "user_primary_title_head_v4",
+        "dictionary": [
+          {
+            "lemma": "벌이다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "peol-i.01"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:벌이다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:벌이다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:벌이다:1.3.1.1",
+                "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:벌이다:2.1.1.1",
+                "pattern": "X=N0-이 Y=N2-와 (서로) Npr1-을 V"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "stdict_statuses": [
+          {
+            "lemma": "벌이다",
+            "status": "verified_entries",
+            "entry_ids": [
+              430931
+            ],
+            "urls": [
+              "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=430931&searchKeywordTo=3"
+            ]
+          }
+        ],
+        "verified_supplementary_sources": [],
+        "source_dependency_is_original": true,
+        "constituency_witnesses": "dependency-derived silver, not independent gold",
+        "PropBank_status": "roleset candidates, not KLUE gold semantic roles"
+      }
+    },
+    {
+      "id": "klue-dp-v1_train_04097_wikitree-t9",
+      "corpus": "klue",
+      "source_sent_id": "klue-dp-v1_train_04097_wikitree",
+      "sent_id": "klue-dp-v1_train_04097_wikitree",
+      "split": "train",
+      "text": "이날 태연은 애국가, 티파니는 미국 국가를 불렀고, 써니는 류현진 앞에서 시구를 했습니다.",
+      "focus": [
+        4,
+        8,
+        9
+      ],
+      "primary": 9,
+      "relation": "punct",
+      "title": "병렬 절 경계의 쉼표",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "이날",
+          "lemma": "이+날",
+          "upos": "NOUN",
+          "xpos": "MMD+NNG",
+          "original_head": 8,
+          "original_relation": "obl",
+          "head": 8,
+          "relation": "obl"
+        },
+        {
+          "id": 2,
+          "form": "태연은",
+          "lemma": "태연+은",
+          "upos": "PROPN",
+          "xpos": "NNP+JX",
+          "original_head": 8,
+          "original_relation": "nsubj",
+          "head": 8,
+          "relation": "nsubj"
+        },
+        {
+          "id": 3,
+          "form": "애국가",
+          "lemma": "애국가",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 8,
+          "original_relation": "dep",
+          "head": 8,
+          "relation": "obj"
+        },
+        {
+          "id": 4,
+          "form": ",",
+          "lemma": ",",
+          "upos": "PUNCT",
+          "xpos": "SP",
+          "original_head": 7,
+          "original_relation": "punct",
+          "head": 8,
+          "relation": "punct"
+        },
+        {
+          "id": 5,
+          "form": "티파니는",
+          "lemma": "티파니+는",
+          "upos": "PROPN",
+          "xpos": "NNP+JX",
+          "original_head": 7,
+          "original_relation": "orphan",
+          "head": 8,
+          "relation": "nsubj"
+        },
+        {
+          "id": 6,
+          "form": "미국",
+          "lemma": "미국",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 7,
+          "original_relation": "nmod",
+          "head": 7,
+          "relation": "nmod"
+        },
+        {
+          "id": 7,
+          "form": "국가를",
+          "lemma": "국가+를",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 3,
+          "original_relation": "conj",
+          "head": 8,
+          "relation": "obj"
+        },
+        {
+          "id": 8,
+          "form": "불렀고",
+          "lemma": "부르+었+고",
+          "upos": "VERB",
+          "xpos": "VV+EP+EC",
+          "original_head": 14,
+          "original_relation": "conj",
+          "head": 14,
+          "relation": "conj"
+        },
+        {
+          "id": 9,
+          "form": ",",
+          "lemma": ",",
+          "upos": "PUNCT",
+          "xpos": "SP",
+          "original_head": 14,
+          "original_relation": "punct",
+          "head": 14,
+          "relation": "punct"
+        },
+        {
+          "id": 10,
+          "form": "써니는",
+          "lemma": "써니+는",
+          "upos": "PROPN",
+          "xpos": "NNP+ETM",
+          "original_head": 14,
+          "original_relation": "nsubj",
+          "head": 14,
+          "relation": "nsubj"
+        },
+        {
+          "id": 11,
+          "form": "류현진",
+          "lemma": "류현진",
+          "upos": "PROPN",
+          "xpos": "NNP",
+          "original_head": 12,
+          "original_relation": "nmod",
+          "head": 12,
+          "relation": "nmod"
+        },
+        {
+          "id": 12,
+          "form": "앞에서",
+          "lemma": "앞+에서",
+          "upos": "NOUN",
+          "xpos": "NNG+JKB",
+          "original_head": 14,
+          "original_relation": "obl",
+          "head": 14,
+          "relation": "obl:arg"
+        },
+        {
+          "id": 13,
+          "form": "시구를",
+          "lemma": "시구+를",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 14,
+          "original_relation": "obj",
+          "head": 14,
+          "relation": "obj"
+        },
+        {
+          "id": 14,
+          "form": "했습니다",
+          "lemma": "하+였+습니다",
+          "upos": "VERB",
+          "xpos": "VV+EP+EF",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 15,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SF",
+          "original_head": 14,
+          "original_relation": "punct",
+          "head": 14,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "reason": "쉼표는 뒤 접속항의 현재 핵에 연결한다. 앞 대응 논항 사이의 쉼표는 공유 술어 불렀고, 뒤 절 경계 쉼표는 했습니다에 붙는다.",
+        "rule": "current_punctuation_scope",
+        "dictionary": [
+          {
+            "lemma": "부르다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "pu-reu.01",
+              "pu-reu.02"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:부르다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:부르다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:부르다:1.3.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:부르다:1.4.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          },
+          {
+            "lemma": "하다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "ha.01",
+              "ha.02",
+              "ha.03",
+              "ha.04",
+              "ha.05",
+              "ha.06"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "va:하다:1.1.1.1",
+                "pattern": "A-기는|기야 Aaux"
+              },
+              {
+                "frame_id": "va:하다:1.1.2.1",
+                "pattern": "A-기도 Aaux"
+              },
+              {
+                "frame_id": "va:하다:1.1.3.1",
+                "pattern": "A-기만 Aaux"
+              },
+              {
+                "frame_id": "va:하다:1.2.1.1",
+                "pattern": "A-고 Aaux"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "stdict_statuses": [
+          {
+            "lemma": "하다",
+            "status": "verified_entries",
+            "entry_ids": [
+              363685,
+              498072
+            ],
+            "urls": [
+              "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+              "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=498072&searchKeywordTo=3"
+            ]
+          }
+        ],
+        "verified_supplementary_sources": [
+          {
+            "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=313258",
+            "source": "NIKL quotation of Standard Dictionary",
+            "summary": "부르다의 노래 소리내기 의미를 확인했다. 세종의 소리내기 문형과 대조하며 원래 검색 실패 상태를 전체 항목 확인으로 바꾸지 않는다."
+          }
+        ],
+        "source_dependency_is_original": true,
+        "constituency_witnesses": "dependency-derived silver, not independent gold",
+        "PropBank_status": "roleset candidates, not KLUE gold semantic roles"
+      }
+    },
+    {
+      "id": "klue-dp-v1_train_09307_airbnb-t9",
+      "corpus": "klue",
+      "source_sent_id": "klue-dp-v1_train_09307_airbnb",
+      "sent_id": "klue-dp-v1_train_09307_airbnb",
+      "split": "train",
+      "text": "주방 이용 거실 이용 방이나 화장실 청결도 등 모든 게 만족스러웠다.",
+      "focus": [
+        9,
+        10
+      ],
+      "primary": 9,
+      "relation": "det",
+      "title": "명사구의 한정사",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "주방",
+          "lemma": "주방",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 2,
+          "original_relation": "compound",
+          "head": 2,
+          "relation": "compound"
+        },
+        {
+          "id": 2,
+          "form": "이용",
+          "lemma": "이용",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 11,
+          "original_relation": "dep",
+          "head": 7,
+          "relation": "conj"
+        },
+        {
+          "id": 3,
+          "form": "거실",
+          "lemma": "거실",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 4,
+          "original_relation": "compound",
+          "head": 4,
+          "relation": "compound"
+        },
+        {
+          "id": 4,
+          "form": "이용",
+          "lemma": "이용",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 2,
+          "original_relation": "conj",
+          "head": 2,
+          "relation": "conj"
+        },
+        {
+          "id": 5,
+          "form": "방이나",
+          "lemma": "방+이나",
+          "upos": "NOUN",
+          "xpos": "NNG+JC",
+          "original_head": 7,
+          "original_relation": "compound",
+          "head": 6,
+          "relation": "conj"
+        },
+        {
+          "id": 6,
+          "form": "화장실",
+          "lemma": "화장실",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 5,
+          "original_relation": "conj",
+          "head": 7,
+          "relation": "compound"
+        },
+        {
+          "id": 7,
+          "form": "청결도",
+          "lemma": "청결도",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 2,
+          "original_relation": "conj",
+          "head": 8,
+          "relation": "nmod"
+        },
+        {
+          "id": 8,
+          "form": "등",
+          "lemma": "등",
+          "upos": "NOUN",
+          "xpos": "NNB",
+          "original_head": 2,
+          "original_relation": "conj",
+          "head": 11,
+          "relation": "dislocated"
+        },
+        {
+          "id": 9,
+          "form": "모든",
+          "lemma": "모든",
+          "upos": "DET",
+          "xpos": "MMN",
+          "original_head": 10,
+          "original_relation": "det",
+          "head": 10,
+          "relation": "det"
+        },
+        {
+          "id": 10,
+          "form": "게",
+          "lemma": "것+이",
+          "upos": "NOUN",
+          "xpos": "NNB+JKS",
+          "original_head": 11,
+          "original_relation": "nsubj",
+          "head": 11,
+          "relation": "nsubj"
+        },
+        {
+          "id": 11,
+          "form": "만족스러웠다",
+          "lemma": "만족+스럽+었+다",
+          "upos": "ADJ",
+          "xpos": "NNG+XSA+EP+EF",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 12,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SF",
+          "original_head": 11,
+          "original_relation": "punct",
+          "head": 11,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "reason": "모든은 명사구 핵 게에 det로 직접 연결한다. 별도 기능어 층이나 새 토큰을 추가하지 않는다.",
+        "rule": "original_annotation_with_current_scope",
+        "dictionary": [
+          {
+            "lemma": "만족스럽다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [],
+            "example_frames": [
+              {
+                "frame_id": "va:만족스럽다:1.1.1.1",
+                "pattern": "Y=N1-에게 X=N0-이 A"
+              },
+              {
+                "frame_id": "va:만족스럽다:1.2.1.1",
+                "pattern": "X=N0-이 A"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "stdict_statuses": [
+          {
+            "lemma": "만족스럽다",
+            "status": "retrieval_failed",
+            "entry_ids": [],
+            "urls": []
+          }
+        ],
+        "verified_supplementary_sources": [],
+        "source_dependency_is_original": true,
+        "constituency_witnesses": "dependency-derived silver, not independent gold",
+        "PropBank_status": "roleset candidates, not KLUE gold semantic roles"
+      }
+    },
+    {
+      "id": "klue-dp-v1_train_02474_wikitree-t9",
+      "corpus": "klue",
+      "source_sent_id": "klue-dp-v1_train_02474_wikitree",
+      "sent_id": "klue-dp-v1_train_02474_wikitree",
+      "split": "train",
+      "text": "이로써 김연아는 2009년 LA 대회에서 생애 첫 세계선수권 정상에 오른 데 이어 생애 두번째이자 4년 만에 대회 우승 타이틀을 거머쥐었습니다.",
+      "focus": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "primary": 9,
+      "relation": "obl:arg",
+      "title": "술어가 선택하는 사격",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "이로써",
+          "lemma": "이+로써",
+          "upos": "PRON",
+          "xpos": "NP+JKB",
+          "original_head": 20,
+          "original_relation": "obl",
+          "head": 20,
+          "relation": "obl"
+        },
+        {
+          "id": 2,
+          "form": "김연아는",
+          "lemma": "김연아+는",
+          "upos": "PROPN",
+          "xpos": "NNP+JX",
+          "original_head": 20,
+          "original_relation": "nsubj",
+          "head": 20,
+          "relation": "nsubj"
+        },
+        {
+          "id": 3,
+          "form": "2009년",
+          "lemma": "2009+년",
+          "upos": "NOUN",
+          "xpos": "SN+NNB",
+          "original_head": 5,
+          "original_relation": "compound",
+          "head": 5,
+          "relation": "compound"
+        },
+        {
+          "id": 4,
+          "form": "LA",
+          "lemma": "LA",
+          "upos": "NOUN",
+          "xpos": "SL",
+          "original_head": 5,
+          "original_relation": "nmod",
+          "head": 5,
+          "relation": "nmod"
+        },
+        {
+          "id": 5,
+          "form": "대회에서",
+          "lemma": "대회+에서",
+          "upos": "NOUN",
+          "xpos": "NNG+JKB",
+          "original_head": 10,
+          "original_relation": "obl",
+          "head": 10,
+          "relation": "obl"
+        },
+        {
+          "id": 6,
+          "form": "생애",
+          "lemma": "생애",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 7,
+          "original_relation": "dep",
+          "head": 7,
+          "relation": "nmod"
+        },
+        {
+          "id": 7,
+          "form": "첫",
+          "lemma": "첫",
+          "upos": "ADJ",
+          "xpos": "MMN",
+          "original_head": 9,
+          "original_relation": "amod",
+          "head": 9,
+          "relation": "amod"
+        },
+        {
+          "id": 8,
+          "form": "세계선수권",
+          "lemma": "세계+선수권",
+          "upos": "NOUN",
+          "xpos": "NNG+NNG",
+          "original_head": 9,
+          "original_relation": "compound",
+          "head": 9,
+          "relation": "compound"
+        },
+        {
+          "id": 9,
+          "form": "정상에",
+          "lemma": "정상+에",
+          "upos": "NOUN",
+          "xpos": "NNG+JKB",
+          "original_head": 10,
+          "original_relation": "obl",
+          "head": 10,
+          "relation": "obl:arg"
+        },
+        {
+          "id": 10,
+          "form": "오른",
+          "lemma": "오르+ㄴ",
+          "upos": "VERB",
+          "xpos": "VV+ETM",
+          "original_head": 11,
+          "original_relation": "acl",
+          "head": 11,
+          "relation": "acl"
+        },
+        {
+          "id": 11,
+          "form": "데",
+          "lemma": "데",
+          "upos": "NOUN",
+          "xpos": "NNB",
+          "original_head": 12,
+          "original_relation": "obl",
+          "head": 12,
+          "relation": "obl"
+        },
+        {
+          "id": 12,
+          "form": "이어",
+          "lemma": "잇+어",
+          "upos": "VERB",
+          "xpos": "VV+EC",
+          "original_head": 20,
+          "original_relation": "advcl",
+          "head": 20,
+          "relation": "advcl"
+        },
+        {
+          "id": 13,
+          "form": "생애",
+          "lemma": "생애",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 14,
+          "original_relation": "nmod",
+          "head": 14,
+          "relation": "nmod"
+        },
+        {
+          "id": 14,
+          "form": "두번째이자",
+          "lemma": "두+번+째+이+자",
+          "upos": "NOUN",
+          "xpos": "MMN+NNB+XSN+VCP+EC",
+          "original_head": 16,
+          "original_relation": "advcl",
+          "head": 16,
+          "relation": "advcl"
+        },
+        {
+          "id": 15,
+          "form": "4년",
+          "lemma": "4+년",
+          "upos": "NOUN",
+          "xpos": "SN+NNB",
+          "original_head": 16,
+          "original_relation": "nmod",
+          "head": 16,
+          "relation": "nmod"
+        },
+        {
+          "id": 16,
+          "form": "만에",
+          "lemma": "만+에",
+          "upos": "NOUN",
+          "xpos": "NNB+JKB",
+          "original_head": 20,
+          "original_relation": "obl",
+          "head": 20,
+          "relation": "obl:arg"
+        },
+        {
+          "id": 17,
+          "form": "대회",
+          "lemma": "대회",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 18,
+          "original_relation": "compound",
+          "head": 18,
+          "relation": "compound"
+        },
+        {
+          "id": 18,
+          "form": "우승",
+          "lemma": "우승",
+          "upos": "NOUN",
+          "xpos": "NNG",
+          "original_head": 19,
+          "original_relation": "compound",
+          "head": 19,
+          "relation": "compound"
+        },
+        {
+          "id": 19,
+          "form": "타이틀을",
+          "lemma": "타이틀+을",
+          "upos": "NOUN",
+          "xpos": "NNG+JKO",
+          "original_head": 20,
+          "original_relation": "obj",
+          "head": 20,
+          "relation": "obj"
+        },
+        {
+          "id": 20,
+          "form": "거머쥐었습니다",
+          "lemma": "거머쥐+었+습니다",
+          "upos": "VERB",
+          "xpos": "VV+EP+EF",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 21,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SF",
+          "original_head": 20,
+          "original_relation": "punct",
+          "head": 20,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "reason": "정상에는 오르다의 선택된 도달점인 사격 논항이다. 순서 수식 첫과 명사 결합 세계선수권은 정상에의 내부 관계로 보존한다.",
+        "rule": "source_selected_oblique",
+        "dictionary": [
+          {
+            "lemma": "오르다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "o-reu.01",
+              "o-reu.02"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:오르다:1.1.1.1",
+                "pattern": "X=N0-이 V"
+              },
+              {
+                "frame_id": "vv:오르다:1.2.1.1",
+                "pattern": "X=N0-이 V"
+              },
+              {
+                "frame_id": "vv:오르다:1.3.1.1",
+                "pattern": "X=N0-이 Y=N1-에|을 V"
+              },
+              {
+                "frame_id": "vv:오르다:1.4.1.1",
+                "pattern": "X=N0-이 Y=N1-에 V"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          },
+          {
+            "lemma": "잇다",
+            "status": "entry_with_frames",
+            "candidate_rolesets": [
+              "is.01",
+              "is.02"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:잇다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:잇다:1.1.2.1",
+                "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:잇다:1.1.3.1",
+                "pattern": "X=N0-이 Y=N1-을 Z=N2-와 (서로) V"
+              },
+              {
+                "frame_id": "vv:잇다:1.1.4.1",
+                "pattern": "X=N0-이 Y+Z=N1-을 (서로) V"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "stdict_statuses": [
+          {
+            "lemma": "오르다",
+            "status": "verified_entries",
+            "entry_ids": [
+              461262
+            ],
+            "urls": [
+              "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=461262&searchKeywordTo=3"
+            ]
+          }
+        ],
+        "verified_supplementary_sources": [],
+        "source_dependency_is_original": true,
+        "constituency_witnesses": "dependency-derived silver, not independent gold",
+        "PropBank_status": "roleset candidates, not KLUE gold semantic roles"
+      }
+    }
+  ],
+  "by_relation": {
+    "cop": [
+      "klue-dp-v1_train_03911_wikitree-t8"
+    ],
+    "ccomp": [
+      "klue-dp-v1_train_03911_wikitree-t10"
+    ],
+    "appos": [
+      "klue-dp-v1_train_03901_wikitree-t9",
+      "klue-dp-v1_train_03162_wikitree-t12"
+    ],
+    "nsubj": [
+      "klue-dp-v1_train_04097_wikitree-t2"
+    ],
+    "obj": [
+      "klue-dp-v1_train_04097_wikitree-t3"
+    ],
+    "amod": [
+      "klue-dp-v1_train_02474_wikitree-t7"
+    ],
+    "conj": [
+      "klue-dp-v1_train_01277_wikitree-t2"
+    ],
+    "case": [
+      "klue-dp-v1_train_03901_wikitree-t11"
+    ],
+    "punct": [
+      "klue-dp-v1_train_04097_wikitree-t9"
+    ],
+    "det": [
+      "klue-dp-v1_train_09307_airbnb-t9"
+    ],
+    "obl:arg": [
+      "klue-dp-v1_train_02474_wikitree-t9"
+    ]
+  },
+  "full_corpus_included": false,
+  "original_columns": "7 HEAD and 8 DEPREL in the token-aligned original KLUE layer",
+  "current_columns": "11 current HEAD and 12 current DEPREL",
+  "policy": "Read-only selected cases; no token, HEAD, DEPREL or dictionary changes."
+}

@@ -25,8 +25,8 @@ def make_graph(example,original=False):
  graph={'id':example['id']+('-original' if original else '-current'),'sentence':example['text'],'source_sent_id':example['source_sent_id'],'displayed_token_range':[lo,hi],'tokens':tokens,'edges':edges,'entity_ids':entity_ids,'data':{'text':' '.join(t['form'] for t in tokens),'entities':entities,'relations':relations}}
  graph['fingerprint']=fingerprint(graph);return graph
 
-def collect():
- data=json.loads((ROOT/'resources/penn-examples.json').read_text());out=[]
+def collect(corpus='penn'):
+ data=json.loads((ROOT/('resources/'+corpus+'-examples.json')).read_text());out=[]
  for e in data['examples']:
   out.append(make_graph(e))
   if any(t['head']!=t['original_head'] or t['relation']!=t['original_relation'] for t in e['tokens'] if t['id'] in e['focus']):out.append(make_graph(e,True))
@@ -44,25 +44,29 @@ def ensure_assets():
  with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:list(pool.map(one,manifest['sha256'].items()))
  return root
 
-def check(graphs=None):
- graphs=graphs or collect();seen=0
+def check(graphs=None,corpus='penn'):
+ graphs=graphs or collect(corpus);seen=0
  for g in graphs:
-  p=ROOT/'assets/penn'/(g['id']+'.svg');r=ET.parse(p).getroot()
+  p=ROOT/('assets/'+corpus)/(g['id']+'.svg');r=ET.parse(p).getroot()
   assert r.attrib['data-example']==g['id'] and r.attrib['data-graph-sha256']==g['fingerprint']
   assert int(r.attrib['data-edge-count'])==len(g['edges']) and 'NaN' not in p.read_text()
   actual={int(n.attrib['data-dependent']):(int(n.attrib['data-head']),n.attrib['data-relation']) for n in r.iter() if n.attrib.get('class')=='edge'}
   assert actual=={e['dependent_id']:(e['head_id'],e['relation']) for e in g['edges']}
   assert r.findall('.//{http://www.w3.org/2000/svg}g[@class="arcs"]')
   seen+=len(actual)
- report={'renderer':'brat; identical pinned engine and SVG stylesheet to k-ud-deprel','renderer_commit':json.loads((ROOT/'scripts/renderer-assets.json').read_text())['commit'],'Penn_diagrams':len(graphs),'arcs':seen,'exact_HEAD_and_DEPREL_preserved':True,'original_token_IDs_preserved_in_metadata':True}
+ report={'renderer':'brat; identical pinned engine and SVG stylesheet to k-ud-deprel','renderer_commit':json.loads((ROOT/'scripts/renderer-assets.json').read_text())['commit'],corpus.upper()+'_diagrams':len(graphs),'arcs':seen,'exact_HEAD_and_DEPREL_preserved':True,'original_token_IDs_preserved_in_metadata':True}
  (ROOT/'resources/diagram-style-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n');print(json.dumps(report,ensure_ascii=False,indent=2));return report
 
 def build(check_only=False):
- graphs=collect()
- if check_only:return check(graphs)
- CACHE.mkdir(parents=True,exist_ok=True);payload=CACHE/'graphs.json';payload.write_text(json.dumps(graphs,ensure_ascii=False)+'\n')
- renderer=ensure_assets()
- subprocess.run(['node',str(ROOT/'scripts/render_diagrams.cjs'),str(payload),str(renderer),str(ROOT/'assets/penn')],check=True)
- return check(graphs)
+ reports={}
+ for corpus in ['penn','klue']:
+  graphs=collect(corpus)
+  if not check_only:
+   CACHE.mkdir(parents=True,exist_ok=True);payload=CACHE/(corpus+'-graphs.json');payload.write_text(json.dumps(graphs,ensure_ascii=False)+'\n')
+   renderer=ensure_assets();subprocess.run(['node',str(ROOT/'scripts/render_diagrams.cjs'),str(payload),str(renderer),str(ROOT/('assets/'+corpus))],check=True)
+  reports[corpus]=check(graphs,corpus)
+ report={**reports['penn'],'Penn_diagrams':reports['penn']['PENN_diagrams'],'KLUE_diagrams':reports['klue']['KLUE_diagrams'],'KLUE_arcs':reports['klue']['arcs'],'both_corpora_use_same_renderer':True}
+ report.pop('PENN_diagrams',None)
+ (ROOT/'resources/diagram-style-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n');return report
 if __name__=='__main__':
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--check',action='store_true');a=p.parse_args();build(a.check)

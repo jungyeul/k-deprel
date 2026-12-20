@@ -10,11 +10,12 @@ def esc(x):return html.escape(str(x),quote=True)
 def slug(x):return x.replace(':','-')
 def load(name):return json.loads((ROOT/'resources'/name).read_text())
 PREV=load('previous-guidelines.json');RULES=load('annotation-rules.json');PENN=load('penn-examples.json');AUDIT=load('corpus-correspondence.json')
-CAT={r['label']:r for r in PREV['relations']};EX={e['id']:e for e in PENN['examples']}
+KLUE=load('klue-examples.json')
+CAT={r['label']:r for r in PREV['relations']};EX={e['id']:e for e in PENN['examples']};KEX={e['id']:e for e in KLUE['examples']};ALL_EX={**EX,**KEX}
 ALIASES={'aux':['303002-s00031-t5',PENN['extra_constructions'].get('aux-spaced')],'aux:pass':[],
  'mark':['302002-s00014-t10','307000-s00013-t27','303006-s00030-t17']}
 def page(name,title,content,wide=False):
- h='''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'''+esc(title+' | '+TITLE if title!=TITLE else TITLE)+'''</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="site-extra.css"></head><body><a class="skip" href="#main">본문으로 건너뛰기</a><header class="mast"><nav class="shell" aria-label="주 메뉴"><a class="brand" href="index.html">'''+TITLE+'''</a><div class="nav-links"><a href="index.html#relations">관계 색인</a><a href="research-examples.txt">예문 텍스트</a><a href="index.html#sources">논문 출처</a></div></nav></header><main id="main" class="'''+('shell' if wide else 'reading')+'">'+content+'''</main><footer><div class="shell">화살표는 핵 → 의존소입니다. 연구 예문은 원래 분석을 보존하고 Penn 예문은 현재 HEAD·DEPREL을 표시합니다. <a href="https://jungyeul.github.io/k-ud-deprel/">이전 지침</a> · <a href="'''+REPO+'''">GitHub 저장소</a> · <a href="https://universaldependencies.org/u/dep/index.html">Universal Dependencies</a></div></footer></body></html>'''
+ h='''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'''+esc(title+' | '+TITLE if title!=TITLE else TITLE)+'''</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="site-extra.css"></head><body><a class="skip" href="#main">본문으로 건너뛰기</a><header class="mast"><nav class="shell" aria-label="주 메뉴"><a class="brand" href="index.html">'''+TITLE+'''</a><div class="nav-links"><a href="index.html#relations">관계 색인</a><a href="research-examples.txt">예문 텍스트</a><a href="index.html#sources">논문 출처</a></div></nav></header><main id="main" class="'''+('shell' if wide else 'reading')+'">'+content+'''</main><footer><div class="shell">화살표는 핵 → 의존소입니다. 연구 예문은 원래 분석을 보존하고 Penn·KLUE 예문은 각 자료의 현재 HEAD·DEPREL을 표시합니다. <a href="https://jungyeul.github.io/k-ud-deprel/">이전 지침</a> · <a href="'''+REPO+'''">GitHub 저장소</a> · <a href="https://universaldependencies.org/u/dep/index.html">Universal Dependencies</a></div></footer></body></html>'''
  (ROOT/name).write_text(h+'\n')
 def paragraphs(xs):return ''.join('<p>'+esc(x)+'</p>' for x in xs)
 def section(title,body,ident=None):return '<section class="section"'+(' id="'+ident+'"' if ident else '')+'><h2>'+esc(title)+'</h2>'+body+'</section>'
@@ -27,11 +28,11 @@ def graph(example,original=False):
  """Use a static brat rendering, with the exact current or source edges."""
  from build_diagrams import make_graph,fingerprint
  import xml.etree.ElementTree as ET
- g=make_graph(example,original);path=ROOT/'assets/penn'/(g['id']+'.svg')
+ g=make_graph(example,original);directory='assets/'+example.get('corpus','penn');path=ROOT/directory/(g['id']+'.svg')
  if not path.exists():raise RuntimeError('Run python3 scripts/build_diagrams.py first: '+path.name)
  svg=ET.parse(path).getroot()
  if svg.attrib.get('data-graph-sha256')!=fingerprint(g):raise RuntimeError('Stale diagram; run python3 scripts/build_diagrams.py: '+path.name)
- return 'assets/penn/'+path.name,g['edges'],g['displayed_token_range']
+ return directory+'/'+path.name,g['edges'],g['displayed_token_range']
 
 def edge_text(e,original=False):
  ts={t['id']:t for t in e['tokens']};out='<ul class="edges" aria-label="핵에서 의존소로">'
@@ -40,7 +41,7 @@ def edge_text(e,original=False):
  return out+'</ul>'
 def illustration(e,original=False):
  import xml.etree.ElementTree as ET
- path,edges,span=graph(e,original);caption=('원래 Penn UD 주석 · 7·8열' if original else '현재 Penn 분석 · 11·12열')
+ path,edges,span=graph(e,original);name='KLUE' if e.get('corpus')=='klue' else 'Penn';caption=(('토큰 정렬 후 원래 KLUE 주석 · 7·8열' if name=='KLUE' else '원래 Penn UD 주석 · 7·8열') if original else '현재 '+name+' 분석 · 11·12열')
  crop=' · 발췌 토큰 '+str(span[0])+'–'+str(span[1]) if span!=[1,len(e['tokens'])] else ''
  svg=ET.parse(ROOT/path).getroot()
  return '<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림"><img class="dependency-diagram" src="'+path+'" width="'+svg.attrib['width']+'" height="'+svg.attrib['height']+'" alt="'+esc(caption)+'" loading="lazy"><figcaption>'+caption+crop+' · <a href="'+path+'" download>SVG 저장</a></figcaption></figure>'
@@ -54,7 +55,7 @@ def current_table(e):
   body+='<tr><th>'+esc(t['form']+'_'+str(i))+'</th><td>'+vals[0]+'</td><td>'+vals[1]+'</td></tr>'
  return body+'</tbody></table></div>'
 def evidence(e):
- ev=e['evidence'];out='<details class="evidence"><summary>사전 문형·원본 구구조·기존 의미역 근거</summary>'
+ ev=e['evidence'];out='<details class="evidence"><summary>'+('사전 문형·원본 의존구조 근거' if e.get('corpus')=='klue' else '사전 문형·원본 구구조·기존 의미역 근거')+'</summary>'
  ds=[]
  for d in ev.get('dictionary',[]):
   if d not in ds:ds.append(d)
@@ -85,12 +86,15 @@ def evidence(e):
      if r['word_no'] not in {x['word_no'] for x in refs}:refs.append(r)
  refs.sort(key=lambda r:r['word_no'] not in {421619,473314,421558,100481})
  if refs:out+='<p>실제 확인한 표준국어대사전 항목: '+', '.join('<a href="'+esc(r['url'])+'">'+esc(r['headword'])+'</a>' for r in refs[:5])+'. 동음이의 항목 조회와 해당 어의 확정은 구별합니다.</p>'
+ if e.get('corpus')=='klue':
+  out+='<p>원본 KLUE 의존관계를 출발점으로 삼습니다. 구구조 대응 자료는 의존구조에서 유도한 silver이며 독립적인 원본 정답이 아닙니다. PropBank 대응은 가능한 술어 문형 후보이며 KLUE 금 의미역 주석이 아닙니다.</p>'
+  for ref in ev.get('verified_supplementary_sources',[]):out+='<p><a href="'+esc(ref['url'])+'">'+esc(ref['source'])+'</a> · '+esc(ref['summary'])+'</p>'
  if ev.get('reason'):out+='<p class="metadata">문장별 근거: '+esc(ev['reason'])+'</p>'
  return out+'</details>'
 
 def article(identifier,original_details=True,compact=False):
- e=EX[identifier];primary=e['tokens'][e['primary']-1];h=primary['head'];hform=e['tokens'][h-1]['form'] if h else 'ROOT'
- out='<article class="example penn-example"><p class="sentence">'+esc(e['text'])+'</p><p class="metadata"><code>'+esc(e['source_sent_id'])+'</code> · '+esc(e['sent_id'])+' · '+esc(e['split'])+' · <code>'+esc(primary['relation'])+'</code></p>'
+ e=ALL_EX[identifier];primary=e['tokens'][e['primary']-1];h=primary['head'];hform=e['tokens'][h-1]['form'] if h else 'ROOT'
+ out='<article class="example penn-example"><p class="sentence">'+esc(e['text'])+'</p><p class="metadata"><code>'+esc(e['source_sent_id'])+'</code>'+(' · '+esc(e['sent_id']) if e['sent_id']!=e['source_sent_id'] else '')+' · '+esc(e['split'])+' · <code>'+esc(primary['relation'])+'</code></p>'
  # The stored surface offsets show touching rows, rather than a guessed space.
  spans=e.get('token_spans');touch=[]
  if spans:
@@ -100,7 +104,8 @@ def article(identifier,original_details=True,compact=False):
  if touch:out+='<p class="unit-note">원문에서 공백 없이 이어지는 행: '+esc(', '.join(touch))+'. 그림의 토큰 번호는 현재 자료의 행을 보존합니다.</p>'
  out+=illustration(e)+'<details class="dependency-text"><summary>관계 텍스트</summary>'+edge_text(e)+'</details>'
  if original_details and any(t['head']!=t['original_head'] or t['relation']!=t['original_relation'] for t in e['tokens'] if t['id'] in e['focus']):
-  out+='<details class="original"><summary>같은 문장의 원래 Penn UD 주석과 비교</summary><p>이전 지침을 자동 적용한 가상 분석이 아니라, 원래 Penn 자료의 실제 HEAD·DEPREL입니다.</p>'+illustration(e,True)+current_table(e)+'</details>'
+  name='KLUE' if e.get('corpus')=='klue' else 'Penn UD'
+  out+='<details class="original"><summary>같은 문장의 원래 '+name+' 주석과 비교</summary><p>이전 지침을 자동 적용한 가상 분석이 아니라, 토큰 정렬된 원래 '+name+' 자료의 실제 HEAD·DEPREL입니다.</p>'+illustration(e,True)+current_table(e)+'</details>'
  if not compact:out+=evidence(e)
  return out+'</article>'
 
@@ -131,7 +136,15 @@ def relation_page(label):
   if not n:info+='<p>아래는 이 표지를 새 방향으로 붙인 가상 예문이 아니라, 해당 구성에 현재 채택한 다른 관계표지를 사용하는 실제 예문입니다.</p>'
   info+=''.join(article(i) for i in ids)
  else:info+='<p>현재 Penn 자료에는 이 표지의 예문이 없습니다. 한국어에서 이 관계가 불가능하다는 뜻은 아니며, 가상의 Penn 예문을 만들지 않았습니다.</p>'
- info+='</div>';body+=section('한국어 예문',info,'examples')
+ info+='</div>'
+ kids=KLUE['by_relation'].get(label,[])
+ if label=='aux':kids=KLUE['by_relation'].get('ccomp',[])
+ if label=='orphan':kids=KLUE['by_relation'].get('obj',[])
+ if kids:
+  info+='<div class="example-group"><h3>현재 KLUE<small>확정한 HEAD·관계표지</small></h3><p class="metadata">최종 KLUE의 실제 11·12열에서 선별한 용례입니다. 원래 값은 7·8열에 보존합니다.</p>'
+  if label in {'aux','orphan'}:info+='<p>아래는 이 표지를 강제한 예문이 아니라, 본 지침에서 각각 ccomp 또는 직접 논항 관계로 분석하는 실제 구성입니다.</p>'
+  info+=''.join(article(i) for i in kids)+'</div><p><a href="klue-examples.html">KLUE 예문 전체 보기</a></p>'
+ body+=section('한국어 예문',info,'examples')
  body+='<details><summary>이전 지침과의 관계</summary><p class="previous-definition"><strong>이전 정의</strong> '+esc(r['previous_definition'])+'</p>'+('<p>'+esc(rule['change'])+'</p><p><a href="comparison.html#'+slug(label)+'">구성과 예문의 비교 보기</a></p>' if rule.get('change') else '<p>핵심 관계 구분을 유지하며 새로운 공통 핵·토큰·범위 기준에 따라 적용합니다.</p>')+'<p class="metadata"><a href="'+r['previous_url']+'">이전 지침의 원문</a> · 연구별 출처와 차이는 아래에 보존합니다.</p></details>'
  if r['research_examples']:body+='<section class="section" aria-labelledby="research-examples"><p class="diagram-key">이전 연구의 원래 분석을 보존한 인용 예문입니다. 현재 지침으로 다시 주석한 그림이 아닙니다.</p>'+r['research_html']+'</section>'
  else:body+=section('이전 연구의 한국어 예문','<p>이전 지침에 이 표지로 확정한 한국어 연구 예문은 없습니다.</p>')
@@ -178,6 +191,9 @@ def comparison():
   rule=RULES['relations'][label];body+='<section class="section contrast-section" id="'+ident+'"><h2>'+esc(title)+'</h2><p>'+esc(rule.get('change') or statement(label))+'</p>'+paragraphs(rule['criteria'][:3])
   body+='<div class="comparison-grid"><div class="comparison-panel"><h3>이전 연구의 예문</h3><p class="metadata">원래 관계·출처를 보존합니다.</p>'+research_first(label)+'</div><div class="comparison-panel"><h3>현재 Penn의 예문</h3>'+''.join(article(i,compact=True) for i in ids[:1] if i and i in EX)+'</div></div>'
   if len(ids)>1:body+='<details class="more-examples"><summary>현재 기준의 추가 용례</summary>'+''.join(article(i) for i in ids[1:] if i and i in EX)+'</details>'
+  klabel={'aux':'ccomp','orphan':'nsubj'}.get(label,label)
+  kids=KLUE['by_relation'].get(klabel,[])
+  if kids:body+='<details class="more-examples"><summary>같은 기준의 KLUE 용례</summary>'+article(kids[0])+'</details>'
   body+='<p>관계별 전체 기준과 근거: '+tag(label)+(' · '+tag('ccomp') if label=='aux' else '')+'</p></section>'
  # Relation pages with localized changes link here as well.
  for label in ['ccomp','aux:pass','obl:arg','root','cc']:
@@ -195,11 +211,11 @@ def index():
  old=sum(r['research_examples']>0 for r in CAT.values())
  body='<div class="hero"><h1>'+TITLE+'</h1><p>'+esc(RULES['intro'])+'</p></div>'
  body+=load('interface-template.json')['classification_html']
- body+='<section class="section" id="alphabetical"><h2>알파벳순 목록</h2><p class="legend"><span class="dot" aria-hidden="true"></span>이전 연구의 한국어 예문 있음 ('+str(old)+'/66). 현재 Penn 예문과 차이는 각 관계 페이지에 함께 제시합니다.</p><ul class="relation-list">'
+ body+='<section class="section" id="alphabetical"><h2>알파벳순 목록</h2><p class="legend"><span class="dot" aria-hidden="true"></span>이전 연구의 한국어 예문 있음 ('+str(old)+'/66). 현재 Penn·KLUE 예문과 차이는 각 관계 페이지에 함께 제시합니다.</p><ul class="relation-list">'
  for label,r in CAT.items():
   body+='<li><a href="'+r['file']+'"><code class="tag">'+esc(label)+'</code><span class="label">'+('<span class="dot" aria-label="한국어 예문 있음"></span>' if r['research_examples'] else '')+esc(r['name'])+'</span></a></li>'
  body+='</ul></section>'
- body+=section('주석 원칙과 자료','<ul class="source-list"><li><a href="principles.html">공통 주석 원칙</a></li><li><a href="comparison.html">이전 지침과의 차이 및 실제 예문</a></li><li><a href="data-audit.html">지침과 현재 자료의 대응</a></li><li><a href="sources.html">자료와 출처</a></li></ul><p>기본 관계 37개와 하위 표지 29개를 유지합니다. 이전 연구 예문 '+str(PREV['research_examples'])+'개와 현재 Penn의 선별 예문 '+str(len(EX))+'개를 구별해 제시합니다. 현재 자료의 보조용언 1,090쌍은 채택한 기준과의 대응 점검 집합이며 미부착과 구별합니다.</p>')
+ body+=section('주석 원칙과 자료','<ul class="source-list"><li><a href="principles.html">공통 주석 원칙</a></li><li><a href="comparison.html">이전 지침과의 차이 및 실제 예문</a></li><li><a href="klue-examples.html">KLUE 실제 예문과 적용 기준</a></li><li><a href="data-audit.html">지침과 현재 자료의 대응</a></li><li><a href="sources.html">자료와 출처</a></li></ul><p>기본 관계 37개와 하위 표지 29개를 유지합니다. 이전 연구 예문 '+str(PREV['research_examples'])+'개와 현재 Penn의 선별 예문 '+str(len(EX))+'개와 KLUE '+str(len(KEX))+'개를 구별해 제시합니다. 현재 자료의 보조용언 1,090쌍은 채택한 기준과의 대응 점검 집합이며 미부착과 구별합니다.</p>')
  body+='<section class="section" id="sources">'+PREV['source_list_html'].replace('examples.txt','research-examples.txt')+'</section>'
  page('index.html',TITLE,body,True)
 
@@ -207,6 +223,7 @@ def sources():
  body='<div class="hero"><h1>자료와 출처</h1><p>연구에서 제시된 관계, 현재 자료에 적용한 관계, 문형 후보를 구별해 기록합니다.</p></div>'
  body+=section('이전 연구의 한국어 예문','<p>이전 지침에 있는 '+str(PREV['research_examples'])+'개 연구 예문과 SVG를 보존했습니다. 관계 페이지별로 같은 문장이 다시 제시될 수 있으며 각 예문에는 원래 논문·면수·해당 관계를 남겼습니다. 출처에서 핵이 미표기된 예문에는 임의의 간선을 추가하지 않습니다.</p>'+PREV['source_list_html'].replace('examples.txt','research-examples.txt'))
  body+=section('현재 Penn 예문','<p><a href="https://catalog.ldc.upenn.edu/LDC2023T05">Penn Korean Universal Dependency Treebank (LDC2023T05)</a>에 연결된 확정 자료를 사용합니다. 원래 파일·문장 ID와 split을 보존하고 실제 11열 HEAD와 12열 DEPREL에서 선별 용례를 읽었습니다. 원래 Penn UD의 HEAD·DEPREL은 7·8열에 보존돼 있습니다.</p><p>용례의 근거 자료 전체는 112파일·5,010문장·132,041행이며 현재 30개 관계가 기록돼 있습니다. 지침에는 '+str(len(EX))+'개 설명 사례('+str(len({e['source_sent_id'] for e in EX.values()}))+'개 원본 문장)를 선별했습니다. 관계별 사용 수는 실제 의존소 행의 수이며 정확도 점수가 아닙니다.</p><p>선별 자료에는 문장·토큰·현재 관계·기존 관계·범위·가능 사전 문형·기존 의미역 근거를 기록했습니다. 전체 LDC 자료나 전체 사전은 이 저장소에 포함하지 않습니다. 원자료의 이용 조건은 해당 배포처를 따릅니다.</p>')
+ body+=section('현재 KLUE 예문','<p><a href="https://github.com/KLUE-benchmark/KLUE">KLUE dependency parsing</a>의 현재 확정층에서 '+str(len(KEX))+'개 사례('+str(len({e["sent_id"] for e in KEX.values()}))+'문장)를 선별했습니다. 문장 ID·split·native Sejong 형태소 분석과 실제 11열 HEAD·12열 DEPREL을 보존합니다. 원래 7·8열은 토큰 정렬 후 KLUE 주석입니다. 원본 의존구조를 근거로 하며 유도된 구구조는 silver입니다. 전체 KLUE·사전은 재배포하지 않습니다.</p><p><a href="klue-examples.html">KLUE 실제 예문</a> · <a href="resources/klue-examples.json">선별 자료</a></p>')
  body+=section('세종사전과 표준국어대사전','<p>입력 세종사전의 용언 항목·어의·문형·논항 정보와 실제로 확인한 <a href="https://stdict.korean.go.kr/">표준국어대사전</a>의 해당 항목을 참조합니다. 두 사전의 품사·문법 분류가 다르면 출처별 기술을 보존합니다. 예를 들어 입력 세종사전의 있다 보조 문형 Aaux와 표준국어대사전의 진행·결과 상태 보조동사 기술을 native 태그 변경의 근거로 자동 사용하지 않습니다.</p><p>사전 문형의 가능한 후보를 제시한 경우 어의가 하나로 확정됐다는 뜻은 아닙니다. 실제로 조회한 표준국어대사전의 항목 식별자와 URL이 있는 용례는 각 예문의 근거 펼침 항목에 연결했습니다. 확인되지 않은 항목을 확인한 것으로 표시하지 않습니다.</p>')
  body+=section('그림과 원자료의 대응','<p>이전 연구 SVG는 원래 페이지의 관계만 표시합니다. 현재 Penn SVG는 실제 토큰 번호와 필요한 간선을 보존하고, 긴 문장은 관련 토큰 범위를 발췌해 표시합니다. 주변에서 표시하지 않은 관계를 새로 추정하지 않습니다. 같은 문장의 이전 Penn UD 그림도 원래 7·8열만 사용합니다.</p><p>단일 루트·순환 부재와 관계 목록, 그림·표·예문 자료의 대응을 검사합니다. 이러한 대응 검사를 독립적인 주석 정확도 100%와 동일시하지 않습니다.</p>')
  body+=section('재현과 파일','<p>정적 HTML·CSS·SVG와 선별 JSON으로 구성됩니다. Python 표준 라이브러리로 페이지와 현재 Penn 그림을 재생성할 수 있습니다.</p><ul><li><a href="'+REPO+'/blob/main/README.md">README와 재현 명령</a></li><li><a href="resources/annotation-rules.json">현행 주석 원칙과 관계별 기준</a></li><li><a href="resources/previous-guidelines.json">이전 정의·연구 예문·출처</a></li><li><a href="resources/penn-examples.json">선별 Penn 용례와 실제 관계</a></li><li><a href="resources/dictionary-context.json">설명에 직접 관련되는 세종사전 문형</a></li><li><a href="research-examples.txt">이전 연구 예문 텍스트</a></li><li><a href="validation.json">페이지·예문·그림 대응 검사</a></li></ul>')
@@ -222,10 +239,16 @@ def data_audit():
  body+=section('자료와 지침의 갱신 범위','<p>이 보조용언 대응 점검은 현재 자료의 HEAD·DEPREL·토큰·기존 의미역을 변경하지 않습니다. 보조용언의 정의와 ccomp 채택 기준은 본문에 기술하고 기존 xcomp 집합의 차이는 이 페이지에 공개합니다. 이후 자료를 고칠 때에는 사전과 원본에 따른 개별 판정과 변경 근거를 기록해야 합니다.</p><p><a href="resources/corpus-correspondence.json">집계·사전 항목과 예문 식별자</a> · '+tag('aux')+' · '+tag('ccomp')+' · '+tag('xcomp')+'</p>')
  page('data-audit.html','지침과 적용 자료의 대응',body)
 
+def klue_examples():
+ body='<a class="breadcrumb" href="index.html">← 지침 첫 화면</a><h1>KLUE 예문과 적용 기준</h1><p>현재 확정한 KLUE 의존구조의 실제 예문입니다. Penn과 같은 기준을 보여 주되 두 자료의 문장·형태소·토큰·원본 관계를 서로 바꾸지 않습니다.</p><p>계사·보조용언, 공유 술어의 논항, 앞 제목과 부제, 첫의 의미 범위, 마지막 접속항과 문장부호를 관계 페이지에도 함께 제시합니다. 원본과 HEAD가 같은 논항도 해당 구조를 이해하는 데 필요하면 표시합니다.</p>'
+ for e in KEX.values():body+=section(e['title'],article(e['id']),e['id'])
+ body+=section('자료와 판정 범위','<p>문장 ID와 split, 현재 HEAD·DEPREL 및 원래 7·8열을 실제 자료와 대조했습니다. 사전 어의·PropBank 문형은 후보로 보존하며 독립적인 금 의미역·전체 트리 정확도로 해석하지 않습니다. 이 페이지 생성은 KLUE 원자료를 수정하지 않습니다.</p><p><a href="resources/klue-examples.json">선별 예문과 근거 JSON</a> · <a href="sources.html">자료와 출처</a></p>')
+ page('klue-examples.html','KLUE 예문과 적용 기준',body)
+
 FRAME_CONTEXT=load('dictionary-context.json') if (ROOT/'resources/dictionary-context.json').exists() else {}
 if __name__=='__main__':
  (ROOT/'style.css').write_bytes((ROOT/'resources/previous-style.css').read_bytes())
  (ROOT/'site-extra.css').write_bytes((ROOT/'resources/style-additions.css').read_bytes())
  for r in CAT:relation_page(r)
- principles();comparison();index();sources();data_audit()
- print(json.dumps({'HTML_pages':71,'previous_relations':66,'preserved_research_examples':PREV['research_examples'],'Penn_examples':len(EX),'Penn_relation_types':len(PENN['relation_counts'])},ensure_ascii=False))
+ principles();comparison();index();sources();data_audit();klue_examples()
+ print(json.dumps({'HTML_pages':72,'KLUE_examples':len(KEX),'previous_relations':66,'preserved_research_examples':PREV['research_examples'],'Penn_examples':len(EX),'Penn_relation_types':len(PENN['relation_counts'])},ensure_ascii=False))

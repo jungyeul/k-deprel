@@ -1,8 +1,9 @@
 # 다시 다시 쓰는 한국어 UD 주석 지침
 
-기존 「다시 쓰는 한국어 UD 주석 지침」의 관계 목록과 연구 예문을 유지하면서, 현재 Penn Korean 자료에 적용한 한국어 핵 선택·관계표지·구문 범위를 기술합니다.
+기존 「다시 쓰는 한국어 UD 주석 지침」의 관계 목록과 연구 예문을 유지하면서, 현재 Penn Korean·KLUE 자료에 적용한 한국어 핵 선택·관계표지·구문 범위를 기술합니다.
 
 - [지침 첫 화면](https://jungyeul.github.io/k-deprel/)
+- [KLUE 실제 예문](https://jungyeul.github.io/k-deprel/klue-examples.html)
 - [공통 주석 원칙](https://jungyeul.github.io/k-deprel/principles.html)
 - [이전 지침과의 비교](https://jungyeul.github.io/k-deprel/comparison.html)
 - [지침과 자료의 대응 점검](https://jungyeul.github.io/k-deprel/data-audit.html)
@@ -116,3 +117,17 @@ npm run check
 이미 설치된 Chrome을 사용할 수도 있습니다. 렌더러 자산은 기존 사이트와 같은 고정 소스에서 받아 내용의 일치를 확인하고 `.cache/`에 보관합니다. 이 캐시와 실행 환경은 Git에 포함하지 않습니다. 게시되는 페이지는 정적 HTML·CSS·SVG이므로 사이트를 읽을 때 별도 프로그램이나 브라우저 스크립트가 필요하지 않습니다. HTML만 다시 생성할 때도 최신 SVG가 필요하며, 예문·HEAD·표지가 바뀌면 그림을 먼저 다시 생성해야 합니다.
 
 `style.css`는 이전 사이트의 기본 스타일과 동일하고 새 비교·근거 내용에 필요한 최소한의 배치만 `site-extra.css`에 둡니다. SVG 출처·고정 버전·스타일 검증은 `scripts/renderer-assets.json`과 `resources/diagram-style-validation.json`에 기록합니다.
+
+
+## KLUE 예문
+
+최종 KLUE 의존구조의7문장에서12사례를 선별해 관계별 페이지와 [KLUE 예문 모음](https://jungyeul.github.io/k-deprel/klue-examples.html)에 함께 제시합니다. 분리 계사·보조용언, 공유 술어, 앞 제목·부제, 첫의 수식 범위, 마지막 접속항·쉼표, 격·한정사·선택 사격을 포함합니다. 실제11·12열과 원래7·8열을 구별하며, 사례·토큰·split·사전 근거를 보존합니다. 구구조 대응 자료는 의존구조에서 유도한 silver이며 독립적인 원본 정답이 아닙니다. 문형 후보를 KLUE 금 의미역 주석으로 취급하지 않습니다.
+
+```sh
+python3 scripts/prepare_klue_examples.py --corpus "$KLUE_CURRENT" --dictionary "$SEJONG_DICTIONARY"
+python3 scripts/build_diagrams.py
+python3 scripts/build_site.py
+python3 scripts/validate_site.py --previous "$PREVIOUS_GUIDE" --corpus "$PENN_CURRENT" --klue-corpus "$KLUE_CURRENT"
+```
+
+[선별 기준](https://github.com/jungyeul/k-deprel/blob/main/resources/klue-example-selection.json)과 [예문·현재 관계·근거](https://github.com/jungyeul/k-deprel/blob/main/resources/klue-examples.json)를 공개합니다. 전체 말뭉치와 사전은 포함하지 않습니다. SVG는 기존 연구·Penn과 동일한 고정 brat 렌더러를 사용합니다.
