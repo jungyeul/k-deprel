@@ -4,7 +4,7 @@ from __future__ import annotations
 import html,json,re,math
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-TITLE='다시 다시 쓰는 한국어 UD 주석 지침'
+TITLE='다시 쓰는 한국어 UD 주석 지침'
 REPO='https://github.com/jungyeul/k-deprel'
 def esc(x):return html.escape(str(x),quote=True)
 def slug(x):return x.replace(':','-')
