@@ -1,8 +1,8 @@
 {
   "renderer": "brat; identical pinned engine and SVG stylesheet to k-ud-deprel",
   "renderer_commit": "fb0791777acd3b750d55cc1ce76cffa12842a4db",
-  "Penn_diagrams": 85,
-  "arcs": 199,
+  "Penn_diagrams": 89,
+  "arcs": 221,
   "exact_HEAD_and_DEPREL_preserved": true,
   "original_token_IDs_preserved_in_metadata": true
 }

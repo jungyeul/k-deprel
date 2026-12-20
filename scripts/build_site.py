@@ -68,6 +68,7 @@ def evidence(e):
    # Prefer attested constructional frames over an unrelated first lexical sense.
    pool=FRAME_CONTEXT.get(d['lemma'],[])
    if d['lemma'] in {'오다','있다','싶다'} and (e['relation']=='ccomp' or 'aux' in ev.get('rule','')):fs=[f for f in pool if 'aux' in f['pattern']] or fs
+   if d['lemma']=='이다':fs=[f for f in pool if f['frame_id'].startswith('va:이다:')] or fs
    if d['lemma']=='설명하다' and 'quote' in ev.get('rule',''):fs=[f for f in pool if '=S' in f['pattern']] or fs
    if fs:out+='<ul>'+''.join('<li><code>'+esc(f['frame_id'])+'</code> · '+esc(f['pattern'])+'</li>' for f in fs[:3])+'</ul>'
    out+='</li>'
@@ -149,7 +150,9 @@ DIFFERENCES=[
  ('flat','성명·호칭과 명칭의 대표','flat',['307010-s00024-t1','316009-s00001-t20']),
  ('iobj','수신자와 선택된 사격 논항','iobj',['307008-s00028-t2','320005-s00015-t4']),
  ('punct','종결·인용 범위와 열거 쉼표','punct',['303002-s00031-t7','302005-s00004-t4']),
- ('orphan','술어 생략과 명시 성분의 승격','orphan',['303003-s00031-t4'])]
+ ('cop','분리 계사의 기능핵과 명사 서술','cop',['303003-s00003-t14']),
+ ('appos','앞 제목과 뒤 부제','appos',['308004-s00015-t15']),
+ ('orphan','실제 공유 술어와 원본 보존 생략','orphan',['303000-s00051-t3','320005-s00040-t13'])]
 
 def comparison():
  body='<div class="hero"><h1>이전 지침과의 비교</h1><p>핵 선택·관계표지·구문 범위가 어디에서 달라지고 어디에서 유지되는지 이전 연구와 현재 Penn 예문으로 설명합니다.</p></div>'
@@ -166,7 +169,9 @@ def comparison():
  'flat':('첫 요소를 편의상 대표로 선택','확인된 명칭·호칭의 대표와 내부 경로 보존'),
  'iobj':('수신자 iobj와 obl의 연구별 차이','수신자·목적어 지위·선택 사격을 분리'),
  'punct':('구문 범위에 따른 문장부호 부착','원칙 유지; 현재 핵과 뒤 접속항 범위를 명시'),
- 'orphan':('생략과 핵 인상; 적용 여부에 연구별 차이','원칙 유지; 마지막 접속항과 잔여 성분 명시')}
+ 'cop':('명사 술어 → 종속 계사','계사 → 명사 서술 성분, cop'),
+ 'appos':('동격 설명의 구문 범위','앞 주제목 핵; 뒤 부제 appos'),
+ 'orphan':('생략과 핵 인상; 적용 여부에 연구별 차이','같은 실제 술어의 논항은 직접 연결; 비대칭 원본 보존')}
  for ident,title,label,ids in DIFFERENCES:rows+='<tr><th><a href="#'+ident+'">'+esc(title)+'</a></th><td>'+esc(brief[ident][0])+'</td><td>'+esc(brief[ident][1])+'</td></tr>'
  body+=rows+'</tbody></table></div>'
  for ident,title,label,ids in DIFFERENCES:
