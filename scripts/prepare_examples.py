@@ -88,7 +88,7 @@ BUNDLES={('320001.fid.utf8-s00018',13):[10,13,17,21,23,25],('302001.fid.utf8-s00
 def portable(e):
  keep=['source_sent_id','sent_id','split','token_id','form','head','head_form','proposed_deprel','rule','group','reason','dictionary','dictionary_case_bindings','constituency','propbank','native_analysis','head_native_analysis','predicate_lookup_status']
  z={k:e[k] for k in keep if k in e}
- for typ in ['detached_function_revision','klue_policy_transfer_revision','separated_marker_revision','open_head_rejudgment','residual_rejudgment','quotation_rejudgment','auxiliary_rejudgment','recipient_rejudgment','auxiliary_policy_adoption']:
+ for typ in ['coordination_star_revision','detached_function_revision','klue_policy_transfer_revision','separated_marker_revision','open_head_rejudgment','residual_rejudgment','quotation_rejudgment','auxiliary_rejudgment','recipient_rejudgment','auxiliary_policy_adoption']:
   if not e.get(typ):continue
   p=e[typ];z[typ]={k:p[k] for k in ['dictionary_frame_status','governing_dictionary','inner_dictionary','direct_head_dictionary','original_span','original_category','selected_frame_evidence','lookup_normalizations','kind'] if k in p}
   refs=[]

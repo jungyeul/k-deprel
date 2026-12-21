@@ -4812,7 +4812,7 @@
           "xpos": "NNC+NNC",
           "original_head": 3,
           "original_relation": "conj",
-          "head": 3,
+          "head": 5,
           "relation": "conj"
         },
         {
@@ -4888,13 +4888,38 @@
         "split": "train",
         "token_id": 1,
         "form": "법무장관",
-        "head": 3,
-        "head_form": "재무",
+        "head": 5,
+        "head_form": "공보장관은",
         "proposed_deprel": "conj",
-        "rule": "conjunct",
-        "group": "대등접속 성분",
-        "reason": "원본·통합 구구조로 확인한 접속항 경로이다. 마지막 접속항 핵과 기존 내부 사슬을 우선한다.",
-        "dictionary": [],
+        "rule": "coordination_star_direct_final_conjunct__conj",
+        "group": "마지막 접속항 직접 연결",
+        "reason": "사용자 확정 접속 기준에 따라 기존 conj 사슬의 마지막 접속항에 직접 연결한다. 접속항 내부 논항·수식, 외부 지배소와 원본 구구조는 유지한다.",
+        "dictionary": [
+          {
+            "lemma": "유임되다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:유임되다:1"
+            ],
+            "candidate_frame_ids": [
+              "vv:유임되다:1.1.1.1",
+              "vv:유임되다:1.1.2.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:유임되다:1.1.1.1",
+                "pattern": "X=N0-이 V",
+                "sem_class": "피동적행위"
+              },
+              {
+                "frame_id": "vv:유임되다:1.1.2.1",
+                "pattern": "X=N0-이 Y=N1-에|로 V",
+                "sem_class": "피동적행위"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
         "dictionary_case_bindings": [],
         "constituency": {
           "original_penn": {
@@ -4953,11 +4978,63 @@
           "upos": "NOUN"
         },
         "head_native_analysis": {
-          "lemma": "재무",
-          "xpos": "NNC",
+          "lemma": "공보+장관+은",
+          "xpos": "NNC+NNC+PAU",
           "upos": "NOUN"
         },
-        "predicate_lookup_status": "not_a_recovered_lexical_predicate"
+        "predicate_lookup_status": "available",
+        "coordination_star_revision": {
+          "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+          "governing_dictionary": [
+            {
+              "lemma": "유임되다",
+              "status": "entry_with_frames",
+              "entry_ids": [
+                "vv:유임되다:1"
+              ],
+              "candidate_frame_ids": [
+                "vv:유임되다:1.1.1.1",
+                "vv:유임되다:1.1.2.1"
+              ],
+              "example_frames": [
+                {
+                  "frame_id": "vv:유임되다:1.1.1.1",
+                  "pattern": "X=N0-이 V",
+                  "sem_class": "피동적행위"
+                },
+                {
+                  "frame_id": "vv:유임되다:1.1.2.1",
+                  "pattern": "X=N0-이 Y=N1-에|로 V",
+                  "sem_class": "피동적행위"
+                }
+              ],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "inner_dictionary": [],
+          "direct_head_dictionary": [],
+          "original_span": [
+            1
+          ],
+          "original_category": "NP",
+          "lookup_normalizations": [],
+          "kind": "direct_final_conjunct",
+          "stdict_references": [
+            {
+              "query": "유임되다",
+              "status": "verified_entries",
+              "references": [
+                {
+                  "word_no": 257471,
+                  "headword": "유임-되다",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=257471&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 431363
+                }
+              ]
+            }
+          ]
+        }
       },
       "extra_construction": []
     },
@@ -5015,7 +5092,7 @@
           "xpos": "NNC+NNC",
           "original_head": 3,
           "original_relation": "conj",
-          "head": 3,
+          "head": 5,
           "relation": "conj"
         },
         {
@@ -19370,7 +19447,7 @@
           "xpos": "VV+ECS",
           "original_head": 26,
           "original_relation": "conj",
-          "head": 26,
+          "head": 32,
           "relation": "conj"
         },
         {
