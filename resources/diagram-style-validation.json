@@ -1,10 +1,10 @@
 {
   "renderer": "brat; identical pinned engine and SVG stylesheet to k-ud-deprel",
   "renderer_commit": "fb0791777acd3b750d55cc1ce76cffa12842a4db",
-  "arcs": 221,
+  "arcs": 254,
   "exact_HEAD_and_DEPREL_preserved": true,
   "original_token_IDs_preserved_in_metadata": true,
-  "Penn_diagrams": 89,
+  "Penn_diagrams": 94,
   "KLUE_diagrams": 23,
   "KLUE_arcs": 84,
   "both_corpora_use_same_renderer": true

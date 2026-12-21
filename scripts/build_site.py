@@ -13,6 +13,7 @@ PREV=load('previous-guidelines.json');RULES=load('annotation-rules.json');PENN=l
 KLUE=load('klue-examples.json')
 CAT={r['label']:r for r in PREV['relations']};EX={e['id']:e for e in PENN['examples']};KEX={e['id']:e for e in KLUE['examples']};ALL_EX={**EX,**KEX}
 ALIASES={'aux':['303002-s00031-t5',PENN['extra_constructions'].get('aux-spaced')],'aux:pass':[],
+ 'orphan':['320001-s00018-t13','302001-s00027-t3','320005-s00040-t13'],
  'mark':['302002-s00014-t10','307000-s00013-t27','303006-s00030-t17']}
 def page(name,title,content,wide=False):
  h='''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'''+esc(title+' | '+TITLE if title!=TITLE else TITLE)+'''</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="site-extra.css"></head><body><a class="skip" href="#main">본문으로 건너뛰기</a><header class="mast"><nav class="shell" aria-label="주 메뉴"><a class="brand" href="index.html">'''+TITLE+'''</a><div class="nav-links"><a href="index.html#relations">관계 색인</a><a href="research-examples.txt">예문 텍스트</a><a href="index.html#sources">논문 출처</a></div></nav></header><main id="main" class="'''+('shell' if wide else 'reading')+'">'+content+'''</main><footer><div class="shell">화살표는 핵 → 의존소입니다. 연구 예문은 원래 분석을 보존하고 Penn·KLUE 예문은 각 자료의 현재 HEAD·DEPREL을 표시합니다. <a href="https://jungyeul.github.io/k-ud-deprel/">이전 지침</a> · <a href="'''+REPO+'''">GitHub 저장소</a> · <a href="https://universaldependencies.org/u/dep/index.html">Universal Dependencies</a></div></footer></body></html>'''
@@ -42,6 +43,7 @@ def edge_text(e,original=False):
 def illustration(e,original=False):
  import xml.etree.ElementTree as ET
  path,edges,span=graph(e,original);name='KLUE' if e.get('corpus')=='klue' else 'Penn';caption=(('토큰 정렬 후 원래 KLUE 주석 · 7·8열' if name=='KLUE' else '원래 Penn UD 주석 · 7·8열') if original else '현재 '+name+' 분석 · 11·12열')
+ if not original and e.get('guideline_correspondence')=='prior_case_direction':caption='직전 KLUE 주석 · 새 분리 조사 기준 적용 전'
  crop=' · 발췌 토큰 '+str(span[0])+'–'+str(span[1]) if span!=[1,len(e['tokens'])] else ''
  svg=ET.parse(ROOT/path).getroot()
  return '<figure class="dependency-figure" tabindex="0" aria-label="의존 구문 그림"><img class="dependency-diagram" src="'+path+'" width="'+svg.attrib['width']+'" height="'+svg.attrib['height']+'" alt="'+esc(caption)+'" loading="lazy"><figcaption>'+caption+crop+' · <a href="'+path+'" download>SVG 저장</a></figcaption></figure>'
@@ -95,6 +97,7 @@ def evidence(e):
 def article(identifier,original_details=True,compact=False):
  e=ALL_EX[identifier];primary=e['tokens'][e['primary']-1];h=primary['head'];hform=e['tokens'][h-1]['form'] if h else 'ROOT'
  out='<article class="example penn-example"><p class="sentence">'+esc(e['text'])+'</p><p class="metadata"><code>'+esc(e['source_sent_id'])+'</code>'+(' · '+esc(e['sent_id']) if e['sent_id']!=e['source_sent_id'] else '')+' · '+esc(e['split'])+' · <code>'+esc(primary['relation'])+'</code></p>'
+ if e.get('guideline_correspondence')=='prior_case_direction':out+='<p class="unit-note">이 그림은 직전 KLUE 자료의 실제 주석입니다. 새 기준의 조사 → 체언(case)과 반대인 기존 방향을 비교용으로 보존하며, 현재 지침의 적용 완료 예문으로 제시하지 않습니다.</p>'
  # The stored surface offsets show touching rows, rather than a guessed space.
  spans=e.get('token_spans');touch=[]
  if spans:
@@ -133,6 +136,7 @@ def relation_page(label):
  if related:body+='<p class="related">함께 볼 관계 '+' '.join(tag(x) for x in related)+'</p>'
  info='<p class="diagram-key">화살표는 핵에서 의존소를 향합니다. 그림에는 이 페이지에서 다루는 관계를 표시합니다.</p><div class="example-group"><h3>현재 Penn Korean<small>확정한 HEAD·관계표지</small></h3><p class="metadata">전체 자료의 해당 관계 '+f'{n:,}'+'건 중 선별한 용례입니다. 한 건은 이 관계를 갖는 의존소 한 행입니다.</p>'
  if ids:
+  if label=='orphan':info+='<p>아래에서는 뒤 대응 항·실제 술어를 확인해 해소한 직접 논항 예문과, 원본 범위를 보존해 orphan으로 남긴 예문을 구별합니다.</p>'
   if not n:info+='<p>아래는 이 표지를 새 방향으로 붙인 가상 예문이 아니라, 해당 구성에 현재 채택한 다른 관계표지를 사용하는 실제 예문입니다.</p>'
   info+=''.join(article(i) for i in ids)
  else:info+='<p>현재 Penn 자료에는 이 표지의 예문이 없습니다. 한국어에서 이 관계가 불가능하다는 뜻은 아니며, 가상의 Penn 예문을 만들지 않았습니다.</p>'
@@ -153,11 +157,11 @@ def relation_page(label):
  page(r['file'],label+' · '+r['name'],body)
 
 DIFFERENCES=[
- ('case','일반 격조사와 명사 서술 보어 표지','case',['302002-s00029-t8','310004-s00001-t8']),
+ ('case','일반 격조사와 명사 서술 보어 표지','case',['302002-s00029-t8','310004-s00001-t4']),
  ('aux','보조용언의 작용 범위와 복합체의 대표','aux',['303002-s00031-t5',PENN['extra_constructions'].get('aux-spaced')]),
  ('conj','대등접속과 마지막 접속항','conj',['302005-s00004-t1','306003-s00020-t5']),
  ('mark','분리 인용 표지와 내용절','mark',['302002-s00014-t10']),
- ('xcomp','명명·평가와 이차 서술','xcomp',['302002-s00029-t8','307000-s00013-t27']),
+ ('xcomp','명명·평가와 이차 서술','xcomp',['302002-s00029-t10','307000-s00013-t27']),
  ('nmod','이름·제목 수식의 중개','nmod',['303006-s00030-t17','306000-s00038-t13']),
  ('fixed','문법화된 기능 표현의 내부','fixed',['309009-s00030-t6']),
  ('flat','성명·호칭과 명칭의 대표','flat',['307010-s00024-t1','316009-s00001-t20']),
@@ -165,14 +169,14 @@ DIFFERENCES=[
  ('punct','종결·인용 범위와 열거 쉼표','punct',['303002-s00031-t7','302005-s00004-t4']),
  ('cop','분리 계사의 기능핵과 명사 서술','cop',['303003-s00003-t14']),
  ('appos','앞 제목과 뒤 부제','appos',['308004-s00015-t15']),
- ('orphan','실제 공유 술어와 원본 보존 생략','orphan',['303000-s00051-t3','320005-s00040-t13'])]
+ ('orphan','실제 공유 술어와 원본 보존 생략','orphan',['320001-s00018-t13','302001-s00027-t3','320005-s00040-t13'])]
 
 def comparison():
  body='<div class="hero"><h1>이전 지침과의 비교</h1><p>핵 선택·관계표지·구문 범위가 어디에서 달라지고 어디에서 유지되는지 이전 연구와 현재 Penn 예문으로 설명합니다.</p></div>'
  body+='<p>연구 예문과 Penn 예문은 서로 다른 문장입니다. 같은 문장의 두 주석처럼 취급하지 않습니다. 각 Penn 예문의 접힌 비교에는 원래 Penn UD의 실제 7·8열을 함께 제시합니다. 그것은 이전 지침 원칙을 자동 적용한 설명용 비교안과도 구별됩니다.</p>'
  rows='<div class="table-frame"><table><thead><tr><th>구성</th><th>이전 정의·연구</th><th>현재 채택</th></tr></thead><tbody>'
  brief={
- 'case':('명사 핵 → 분리 격조사, case','일반 격조사 유지; 서술 보어·명칭 표지는 중개'),
+ 'case':('명사 핵 → 분리 격조사, case','분리 조사 → 체언 case; 외부 기능은 조사에 부착'),
  'aux':('본용언 → 보조용언, aux','마지막 보조용언 → 하위 서술, ccomp'),
  'conj':('첫 접속항 핵이 기본; 일부 연구는 후행 핵','마지막 접속항 대표, 원본 내부 경로 보존'),
  'mark':('내용 술어 → 표지, mark','외부 지배소 → 표지 → 내용 핵'),

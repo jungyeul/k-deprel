@@ -38,30 +38,57 @@ def previous(source):
  shutil.copy2(source/'examples.txt',ROOT/'research-examples.txt')
  print(json.dumps({'previous_relations':len(data),'research_examples':sum(x['research_examples'] for x in data),'preserved_diagrams':len(diagrams)},ensure_ascii=False))
 
-PREFERRED={
- 'ccomp':[('302002.fid.utf8-s00014',10),('303002.fid.utf8-s00031',5),('306006.fid.utf8-s00005',19)],
- 'xcomp':[('307000.fid.utf8-s00013',27),('302002.fid.utf8-s00029',8)],'conj':[('302005.fid.utf8-s00004',1),('306003.fid.utf8-s00020',5)],
- 'punct':[('302005.fid.utf8-s00004',4),('303002.fid.utf8-s00031',7),('302002.fid.utf8-s00014',5)],
- 'nmod':[('303006.fid.utf8-s00030',17),('308009.fid.utf8-s00019',1),('306000.fid.utf8-s00038',13)],'flat':[('307010.fid.utf8-s00024',1),('316009.fid.utf8-s00001',20)],
- 'root':[('303002.fid.utf8-s00031',6)],'det':[('316009.fid.utf8-s00001',21),('307010.fid.utf8-s00024',3)],'fixed':[('309009.fid.utf8-s00030',6)],'advcl':[('303001.fid.utf8-s00002',7)],
- 'acl:relcl':[('306010.fid.utf8-s00043',3)],'case':[('310004.fid.utf8-s00001',8)],'amod':[('307009.fid.utf8-s00043',5)],'compound':[('310002.fid.utf8-s00022',3)],
- 'orphan':[('320005.fid.utf8-s00040',13)],'iobj':[('307008.fid.utf8-s00028',2)],'obl:arg':[('320005.fid.utf8-s00015',4),('320008.fid.utf8-s00041',15)],
- 'nummod':[('303001.fid.utf8-s00022',14)],'cop':[('303003.fid.utf8-s00003',14)],'nsubj':[('303000.fid.utf8-s00051',3)],'appos':[('316009.fid.utf8-s00001',24),('308004.fid.utf8-s00015',15)]}
-BUNDLES={
- ('303001.fid.utf8-s00022',14):[14,15,18],
- ('303003.fid.utf8-s00003',14):[14,16],('303000.fid.utf8-s00051',3):[3,5,7,9],('308004.fid.utf8-s00015',15):[11,12,13,15,16],('320005.fid.utf8-s00040',13):[11,13],
- ('302002.fid.utf8-s00029',8):[7,8,9,10],('306006.fid.utf8-s00005',19):[19,21],('306000.fid.utf8-s00038',13):[13,35],
- ('302002.fid.utf8-s00014',10):[5,9,10,11,12,14],('302002.fid.utf8-s00014',5):[5,9,10,11,12,14],
- ('303002.fid.utf8-s00031',5):[4,5,6,7],('303002.fid.utf8-s00031',6):[4,5,6,7],('303002.fid.utf8-s00031',7):[4,5,6,7],
- ('302005.fid.utf8-s00004',1):[1,2,3,4,5],('302005.fid.utf8-s00004',4):[1,2,3,4,5],
- ('303006.fid.utf8-s00030',17):[17,19],('307000.fid.utf8-s00013',27):[27,29],
- ('303000.fid.utf8-s00014',6):[3,5,6],('316001.fid.utf8-s00044',27):[27,28,29],
- ('303003.fid.utf8-s00031',4):[1,4,11],('316009.fid.utf8-s00001',20):[19,20,21,22,24,28],
- ('316009.fid.utf8-s00001',24):[19,20,21,22,24,28],('316009.fid.utf8-s00001',21):[19,20,21,22,24,28]}
+PREFERRED={'obj':[('302001.fid.utf8-s00027',3)],'ccomp': [('302002.fid.utf8-s00014', 10), ('303002.fid.utf8-s00031', 5), ('306006.fid.utf8-s00005', 21)],
+ 'xcomp': [('307000.fid.utf8-s00013', 27), ('302002.fid.utf8-s00029', 10)],
+ 'conj': [('302005.fid.utf8-s00004', 1), ('306003.fid.utf8-s00020', 5)],
+ 'punct': [('302005.fid.utf8-s00004', 4), ('303002.fid.utf8-s00031', 7), ('302002.fid.utf8-s00014', 5)],
+ 'nmod': [('303006.fid.utf8-s00030', 17), ('308009.fid.utf8-s00019', 1), ('306000.fid.utf8-s00038', 13)],
+ 'flat': [('307010.fid.utf8-s00024', 1), ('316009.fid.utf8-s00001', 20)],
+ 'root': [('303002.fid.utf8-s00031', 6)],
+ 'det': [('316009.fid.utf8-s00001', 21), ('307010.fid.utf8-s00024', 3)],
+ 'fixed': [('309009.fid.utf8-s00030', 6)],
+ 'advcl': [('303001.fid.utf8-s00002', 7)],
+ 'acl:relcl': [('306010.fid.utf8-s00043', 3)],
+ 'case': [('310004.fid.utf8-s00001', 4), ('302002.fid.utf8-s00029', 8)],
+ 'amod': [('307009.fid.utf8-s00043', 5)],
+ 'compound': [('310002.fid.utf8-s00022', 3)],
+ 'orphan': [('320005.fid.utf8-s00040', 13)],
+ 'iobj': [('307008.fid.utf8-s00028', 2)],
+ 'obl:arg': [('320005.fid.utf8-s00015', 4), ('320008.fid.utf8-s00041', 15)],
+ 'nummod': [('303001.fid.utf8-s00022', 14)],
+ 'cop': [('303003.fid.utf8-s00003', 14)],
+ 'nsubj': [('303000.fid.utf8-s00051', 3),('320001.fid.utf8-s00018',13)],
+ 'appos': [('316009.fid.utf8-s00001', 24), ('308004.fid.utf8-s00015', 15)]}
+BUNDLES={('320001.fid.utf8-s00018',13):[10,13,17,21,23,25],('302001.fid.utf8-s00027',3):[3,4,7,8,9],('310004.fid.utf8-s00001', 4): [4, 6, 8],
+ ('302002.fid.utf8-s00029', 10): [7, 8, 9, 10],
+ ('303001.fid.utf8-s00022', 14): [14, 15, 18],
+ ('303003.fid.utf8-s00003', 14): [14, 16],
+ ('303000.fid.utf8-s00051', 3): [3, 5, 7, 9],
+ ('308004.fid.utf8-s00015', 15): [11, 12, 13, 15, 16],
+ ('320005.fid.utf8-s00040', 13): [11, 13],
+ ('302002.fid.utf8-s00029', 8): [7, 8, 9, 10],
+ ('306006.fid.utf8-s00005', 19): [19, 21],
+ ('306000.fid.utf8-s00038', 13): [13, 35],
+ ('302002.fid.utf8-s00014', 10): [5, 9, 10, 11, 12, 14],
+ ('302002.fid.utf8-s00014', 5): [5, 9, 10, 11, 12, 14],
+ ('303002.fid.utf8-s00031', 5): [4, 5, 6, 7],
+ ('303002.fid.utf8-s00031', 6): [4, 5, 6, 7],
+ ('303002.fid.utf8-s00031', 7): [4, 5, 6, 7],
+ ('302005.fid.utf8-s00004', 1): [1, 2, 3, 4, 5],
+ ('302005.fid.utf8-s00004', 4): [1, 2, 3, 4, 5],
+ ('303006.fid.utf8-s00030', 17): [17, 19],
+ ('307000.fid.utf8-s00013', 27): [27, 29],
+ ('303000.fid.utf8-s00014', 6): [3, 5, 6],
+ ('316001.fid.utf8-s00044', 27): [27, 28, 29],
+ ('303003.fid.utf8-s00031', 4): [1, 4, 11],
+ ('316009.fid.utf8-s00001', 20): [19, 20, 21, 22, 24, 28],
+ ('316009.fid.utf8-s00001', 24): [19, 20, 21, 22, 24, 28],
+ ('316009.fid.utf8-s00001', 21): [19, 20, 21, 22, 24, 28],
+ ('306006.fid.utf8-s00005', 21): [19, 21]}
 def portable(e):
  keep=['source_sent_id','sent_id','split','token_id','form','head','head_form','proposed_deprel','rule','group','reason','dictionary','dictionary_case_bindings','constituency','propbank','native_analysis','head_native_analysis','predicate_lookup_status']
  z={k:e[k] for k in keep if k in e}
- for typ in ['klue_policy_transfer_revision','separated_marker_revision','open_head_rejudgment','residual_rejudgment','quotation_rejudgment','auxiliary_rejudgment','recipient_rejudgment','auxiliary_policy_adoption']:
+ for typ in ['detached_function_revision','klue_policy_transfer_revision','separated_marker_revision','open_head_rejudgment','residual_rejudgment','quotation_rejudgment','auxiliary_rejudgment','recipient_rejudgment','auxiliary_policy_adoption']:
   if not e.get(typ):continue
   p=e[typ];z[typ]={k:p[k] for k in ['dictionary_frame_status','governing_dictionary','inner_dictionary','direct_head_dictionary','original_span','original_category','selected_frame_evidence','lookup_normalizations','kind'] if k in p}
   refs=[]
@@ -79,7 +106,7 @@ def penn(source):
   e=json.loads(line);lab=e['proposed_deprel'];counts[lab]+=1;k=e['source_sent_id'],e['token_id']
   assert e['status']=='supported' and lab!='_'
   if k in needed:wanted[k]=e
-  eligible=(lab!='case' or e['form'] in {'은','는','이','가','을','를','에','의','와','과','로','으로','에게'}) and (lab!='nmod' or e['form'].endswith('의')) and (lab!='compound' or e['form']=='모금') and (lab!='xcomp' or e['rule']!='open_clause_audit')
+  eligible=True and (lab!='nmod' or e['form'].endswith('의')) and (lab!='compound' or e['form']=='모금') and (lab!='xcomp' or e['rule']!='open_clause_audit')
   if eligible and (lab not in best or score(e)<score(best[lab])):best[lab]=e
   # Extra construction-specific examples use actual attested tokens only.
   if lab=='advcl' and e['form']=='위해' and ('purpose' not in extra or score(e)<score(extra['purpose'])):extra['purpose']=e
