@@ -11,7 +11,7 @@
     "advcl": 4436,
     "advmod": 3577,
     "amod": 1004,
-    "appos": 247,
+    "appos": 703,
     "case": 796,
     "cc": 346,
     "ccomp": 8273,
@@ -22,9 +22,9 @@
     "csubj": 70,
     "det": 2276,
     "fixed": 571,
-    "flat": 2338,
+    "flat": 2489,
     "iobj": 157,
-    "nmod": 15744,
+    "nmod": 15137,
     "nsubj": 11658,
     "nummod": 7460,
     "obj": 9329,
@@ -55,6 +55,7 @@
       "307009-s00043-t5"
     ],
     "appos": [
+      "310011-s00002-t26",
       "316009-s00001-t24",
       "308004-s00015-t15"
     ],
@@ -99,6 +100,7 @@
       "306010-s00001-t5"
     ],
     "flat": [
+      "310011-s00002-t2",
       "307010-s00024-t1",
       "316009-s00001-t20"
     ],
@@ -6830,7 +6832,7 @@
           "xpos": "NPR+NNC",
           "original_head": 31,
           "original_relation": "appos",
-          "head": 31,
+          "head": 10,
           "relation": "obl"
         },
         {
@@ -6908,7 +6910,7 @@
           "original_head": 22,
           "original_relation": "compound",
           "head": 22,
-          "relation": "flat"
+          "relation": "nmod"
         },
         {
           "id": 20,
@@ -6918,7 +6920,7 @@
           "xpos": "NPR",
           "original_head": 22,
           "original_relation": "compound",
-          "head": 22,
+          "head": 19,
           "relation": "flat"
         },
         {
@@ -6929,7 +6931,7 @@
           "xpos": "NPR",
           "original_head": 22,
           "original_relation": "compound",
-          "head": 22,
+          "head": 19,
           "relation": "flat"
         },
         {
@@ -18804,7 +18806,7 @@
           "original_head": 17,
           "original_relation": "compound",
           "head": 17,
-          "relation": "flat"
+          "relation": "nmod"
         },
         {
           "id": 15,
@@ -18814,7 +18816,7 @@
           "xpos": "NPR",
           "original_head": 17,
           "original_relation": "compound",
-          "head": 17,
+          "head": 14,
           "relation": "flat"
         },
         {
@@ -19070,6 +19072,1374 @@
       "extra_construction": [
         "quoted-fragment"
       ]
+    },
+    {
+      "id": "310011-s00002-t2",
+      "source_sent_id": "310011.fid.utf8-s00002",
+      "sent_id": "penn-train-s2649",
+      "split": "train",
+      "text": "너멀 앤드루스 UNEP 아태국장은 금주 초 약 1 천 200 군데의 산불이 수마트라와 보르네오의 칼리만탄에서 발견됐다고 말하고 이들 지역의 오염은 건강에 위험한 수준인 오염기준지수(PSI) 300을 넘었다고 지적했다.",
+      "token_spans": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          30,
+          33
+        ],
+        [
+          34,
+          37
+        ],
+        [
+          38,
+          41
+        ],
+        [
+          42,
+          47
+        ],
+        [
+          48,
+          53
+        ],
+        [
+          54,
+          60
+        ],
+        [
+          61,
+          66
+        ],
+        [
+          67,
+          70
+        ],
+        [
+          71,
+          73
+        ],
+        [
+          74,
+          77
+        ],
+        [
+          78,
+          81
+        ],
+        [
+          82,
+          85
+        ],
+        [
+          86,
+          89
+        ],
+        [
+          90,
+          93
+        ],
+        [
+          94,
+          100
+        ],
+        [
+          100,
+          101
+        ],
+        [
+          101,
+          104
+        ],
+        [
+          104,
+          105
+        ],
+        [
+          106,
+          110
+        ],
+        [
+          111,
+          115
+        ],
+        [
+          116,
+          120
+        ],
+        [
+          120,
+          121
+        ]
+      ],
+      "focus": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "primary": 2,
+      "relation": "flat",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "너멀",
+          "lemma": "너멀",
+          "upos": "PROPN",
+          "xpos": "NPR",
+          "original_head": 4,
+          "original_relation": "compound",
+          "head": 4,
+          "relation": "nmod"
+        },
+        {
+          "id": 2,
+          "form": "앤드루스",
+          "lemma": "앤드루스",
+          "upos": "PROPN",
+          "xpos": "NPR",
+          "original_head": 4,
+          "original_relation": "compound",
+          "head": 1,
+          "relation": "flat"
+        },
+        {
+          "id": 3,
+          "form": "UNEP",
+          "lemma": "UNEP",
+          "upos": "NOUN",
+          "xpos": "NFW",
+          "original_head": 4,
+          "original_relation": "compound",
+          "head": 4,
+          "relation": "nmod"
+        },
+        {
+          "id": 4,
+          "form": "아태국장은",
+          "lemma": "아태국장+은",
+          "upos": "NOUN",
+          "xpos": "NNC+PAU",
+          "original_head": 30,
+          "original_relation": "nsubj",
+          "head": 30,
+          "relation": "nsubj"
+        },
+        {
+          "id": 5,
+          "form": "금주",
+          "lemma": "금주",
+          "upos": "NOUN",
+          "xpos": "NNC",
+          "original_head": 6,
+          "original_relation": "compound",
+          "head": 6,
+          "relation": "compound"
+        },
+        {
+          "id": 6,
+          "form": "초",
+          "lemma": "초",
+          "upos": "NOUN",
+          "xpos": "NNX",
+          "original_head": 16,
+          "original_relation": "obl",
+          "head": 16,
+          "relation": "obl"
+        },
+        {
+          "id": 7,
+          "form": "약",
+          "lemma": "약",
+          "upos": "ADJ",
+          "xpos": "DAN",
+          "original_head": 11,
+          "original_relation": "amod",
+          "head": 11,
+          "relation": "det"
+        },
+        {
+          "id": 8,
+          "form": "1",
+          "lemma": "1",
+          "upos": "NUM",
+          "xpos": "NNU",
+          "original_head": 11,
+          "original_relation": "nummod",
+          "head": 11,
+          "relation": "nummod"
+        },
+        {
+          "id": 9,
+          "form": "천",
+          "lemma": "천",
+          "upos": "NUM",
+          "xpos": "NNU",
+          "original_head": 11,
+          "original_relation": "nummod",
+          "head": 11,
+          "relation": "nummod"
+        },
+        {
+          "id": 10,
+          "form": "200",
+          "lemma": "200",
+          "upos": "NUM",
+          "xpos": "NNU",
+          "original_head": 11,
+          "original_relation": "nummod",
+          "head": 11,
+          "relation": "nummod"
+        },
+        {
+          "id": 11,
+          "form": "군데의",
+          "lemma": "군데+의",
+          "upos": "NOUN",
+          "xpos": "NNX+PAN",
+          "original_head": 12,
+          "original_relation": "nmod",
+          "head": 12,
+          "relation": "nmod"
+        },
+        {
+          "id": 12,
+          "form": "산불이",
+          "lemma": "산불+이",
+          "upos": "NOUN",
+          "xpos": "NNC+PCA",
+          "original_head": 16,
+          "original_relation": "csubj",
+          "head": 16,
+          "relation": "nsubj"
+        },
+        {
+          "id": 13,
+          "form": "수마트라와",
+          "lemma": "수마트라+과",
+          "upos": "PROPN",
+          "xpos": "NPR+PCJ",
+          "original_head": 15,
+          "original_relation": "conj",
+          "head": 15,
+          "relation": "conj"
+        },
+        {
+          "id": 14,
+          "form": "보르네오의",
+          "lemma": "보르네오+의",
+          "upos": "PROPN",
+          "xpos": "NPR+PAN",
+          "original_head": 15,
+          "original_relation": "nmod",
+          "head": 15,
+          "relation": "nmod"
+        },
+        {
+          "id": 15,
+          "form": "칼리만탄에서",
+          "lemma": "칼리만탄+에서",
+          "upos": "PROPN",
+          "xpos": "NPR+PAD",
+          "original_head": 16,
+          "original_relation": "obl",
+          "head": 16,
+          "relation": "obl"
+        },
+        {
+          "id": 16,
+          "form": "발견됐다고",
+          "lemma": "발견+되+었+다+고",
+          "upos": "VERB",
+          "xpos": "NNC+XSV+EPF+EFN+PAD",
+          "original_head": 17,
+          "original_relation": "ccomp",
+          "head": 17,
+          "relation": "ccomp"
+        },
+        {
+          "id": 17,
+          "form": "말하고",
+          "lemma": "말하+고",
+          "upos": "VERB",
+          "xpos": "VV+ECS",
+          "original_head": 30,
+          "original_relation": "conj",
+          "head": 30,
+          "relation": "conj"
+        },
+        {
+          "id": 18,
+          "form": "이들",
+          "lemma": "이+들",
+          "upos": "PRON",
+          "xpos": "NPN+XSF",
+          "original_head": 19,
+          "original_relation": "compound",
+          "head": 19,
+          "relation": "compound"
+        },
+        {
+          "id": 19,
+          "form": "지역의",
+          "lemma": "지역+의",
+          "upos": "NOUN",
+          "xpos": "NNC+PAN",
+          "original_head": 20,
+          "original_relation": "nmod",
+          "head": 20,
+          "relation": "nmod"
+        },
+        {
+          "id": 20,
+          "form": "오염은",
+          "lemma": "오염+은",
+          "upos": "NOUN",
+          "xpos": "NNC+PAU",
+          "original_head": 29,
+          "original_relation": "csubj",
+          "head": 29,
+          "relation": "nsubj"
+        },
+        {
+          "id": 21,
+          "form": "건강에",
+          "lemma": "건강+에",
+          "upos": "NOUN",
+          "xpos": "NNC+PAD",
+          "original_head": 22,
+          "original_relation": "obl",
+          "head": 22,
+          "relation": "obl"
+        },
+        {
+          "id": 22,
+          "form": "위험한",
+          "lemma": "위험+하+은",
+          "upos": "ADJ",
+          "xpos": "NNC+XSJ+EAN",
+          "original_head": 23,
+          "original_relation": "acl",
+          "head": 23,
+          "relation": "amod"
+        },
+        {
+          "id": 23,
+          "form": "수준인",
+          "lemma": "수준+이+은",
+          "upos": "ADJ",
+          "xpos": "NNC+CO+EAN",
+          "original_head": 28,
+          "original_relation": "acl",
+          "head": 28,
+          "relation": "acl"
+        },
+        {
+          "id": 24,
+          "form": "오염기준지수",
+          "lemma": "오염+기준+지수",
+          "upos": "NOUN",
+          "xpos": "NNC+NNC+NNC",
+          "original_head": 28,
+          "original_relation": "compound",
+          "head": 28,
+          "relation": "nmod"
+        },
+        {
+          "id": 25,
+          "form": "(",
+          "lemma": "(",
+          "upos": "PUNCT",
+          "xpos": "SLQ",
+          "original_head": 26,
+          "original_relation": "punct",
+          "head": 26,
+          "relation": "punct"
+        },
+        {
+          "id": 26,
+          "form": "PSI",
+          "lemma": "PSI",
+          "upos": "NOUN",
+          "xpos": "NFW",
+          "original_head": 28,
+          "original_relation": "appos",
+          "head": 24,
+          "relation": "appos"
+        },
+        {
+          "id": 27,
+          "form": ")",
+          "lemma": ")",
+          "upos": "PUNCT",
+          "xpos": "SRQ",
+          "original_head": 26,
+          "original_relation": "punct",
+          "head": 26,
+          "relation": "punct"
+        },
+        {
+          "id": 28,
+          "form": "300을",
+          "lemma": "300+을",
+          "upos": "NUM",
+          "xpos": "NNU+PCA",
+          "original_head": 29,
+          "original_relation": "obj",
+          "head": 29,
+          "relation": "obj"
+        },
+        {
+          "id": 29,
+          "form": "넘었다고",
+          "lemma": "넘+었+다+고",
+          "upos": "VERB",
+          "xpos": "VV+EPF+EFN+PAD",
+          "original_head": 30,
+          "original_relation": "ccomp",
+          "head": 30,
+          "relation": "ccomp"
+        },
+        {
+          "id": 30,
+          "form": "지적했다",
+          "lemma": "지적+하+었+다",
+          "upos": "VERB",
+          "xpos": "NNC+XSV+EPF+EFN",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 31,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SFN",
+          "original_head": 30,
+          "original_relation": "punct",
+          "head": 30,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "source_sent_id": "310011.fid.utf8-s00002",
+        "sent_id": "penn-train-s2649",
+        "split": "train",
+        "token_id": 2,
+        "form": "앤드루스",
+        "head": 1,
+        "head_form": "너멀",
+        "proposed_deprel": "flat",
+        "rule": "name_parenthetical_entity_internal__flat",
+        "group": "개체명 내부 flat",
+        "reason": "원본의 한 개체명 범위를 첫 성분의 기술적 핵과 내부 flat으로 표현한다. 국가·기관 소속 및 직함은 명칭 내부와 구별하고 외부 문법 기능을 유지한다.",
+        "dictionary": [
+          {
+            "lemma": "지적하다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:지적하다:1"
+            ],
+            "candidate_frame_ids": [
+              "vv:지적하다:1.1.1.1",
+              "vv:지적하다:1.1.2.1",
+              "vv:지적하다:1.2.1.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:지적하다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
+                "sem_class": "결과행위"
+              },
+              {
+                "frame_id": "vv:지적하다:1.1.2.1",
+                "pattern": "X=N0-이 Y=S1-고 V",
+                "sem_class": "결과행위"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "@2",
+            "branch_category": "@2",
+            "span": [
+              2
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP-SBJ",
+            "parent_category": "NP",
+            "parent_span": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "PROPN",
+            "branch_category": "PROPN",
+            "span": [
+              2
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP-SBJ",
+            "parent_category": "NP",
+            "parent_span": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "propbank": [],
+        "native_analysis": {
+          "lemma": "앤드루스",
+          "xpos": "NPR",
+          "upos": "PROPN"
+        },
+        "head_native_analysis": {
+          "lemma": "너멀",
+          "xpos": "NPR",
+          "upos": "PROPN"
+        },
+        "predicate_lookup_status": "available",
+        "name_parenthetical_revision": {
+          "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+          "governing_dictionary": [
+            {
+              "lemma": "지적하다",
+              "status": "entry_with_frames",
+              "entry_ids": [
+                "vv:지적하다:1"
+              ],
+              "candidate_frame_ids": [
+                "vv:지적하다:1.1.1.1",
+                "vv:지적하다:1.1.2.1",
+                "vv:지적하다:1.2.1.1"
+              ],
+              "example_frames": [
+                {
+                  "frame_id": "vv:지적하다:1.1.1.1",
+                  "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
+                  "sem_class": "결과행위"
+                },
+                {
+                  "frame_id": "vv:지적하다:1.1.2.1",
+                  "pattern": "X=N0-이 Y=S1-고 V",
+                  "sem_class": "결과행위"
+                }
+              ],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "inner_dictionary": [],
+          "direct_head_dictionary": [],
+          "original_span": [
+            2
+          ],
+          "original_category": "@2",
+          "lookup_normalizations": [],
+          "kind": "entity_internal",
+          "stdict_references": [
+            {
+              "query": "지적하다",
+              "status": "verified_entries",
+              "references": [
+                {
+                  "word_no": 482107,
+                  "headword": "지적-하다",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=482107&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 334139
+                },
+                {
+                  "word_no": 482107,
+                  "headword": "지적-하다",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=482107&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 337502
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "extra_construction": []
+    },
+    {
+      "id": "310011-s00002-t26",
+      "source_sent_id": "310011.fid.utf8-s00002",
+      "sent_id": "penn-train-s2649",
+      "split": "train",
+      "text": "너멀 앤드루스 UNEP 아태국장은 금주 초 약 1 천 200 군데의 산불이 수마트라와 보르네오의 칼리만탄에서 발견됐다고 말하고 이들 지역의 오염은 건강에 위험한 수준인 오염기준지수(PSI) 300을 넘었다고 지적했다.",
+      "token_spans": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          30,
+          33
+        ],
+        [
+          34,
+          37
+        ],
+        [
+          38,
+          41
+        ],
+        [
+          42,
+          47
+        ],
+        [
+          48,
+          53
+        ],
+        [
+          54,
+          60
+        ],
+        [
+          61,
+          66
+        ],
+        [
+          67,
+          70
+        ],
+        [
+          71,
+          73
+        ],
+        [
+          74,
+          77
+        ],
+        [
+          78,
+          81
+        ],
+        [
+          82,
+          85
+        ],
+        [
+          86,
+          89
+        ],
+        [
+          90,
+          93
+        ],
+        [
+          94,
+          100
+        ],
+        [
+          100,
+          101
+        ],
+        [
+          101,
+          104
+        ],
+        [
+          104,
+          105
+        ],
+        [
+          106,
+          110
+        ],
+        [
+          111,
+          115
+        ],
+        [
+          116,
+          120
+        ],
+        [
+          120,
+          121
+        ]
+      ],
+      "focus": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "primary": 26,
+      "relation": "appos",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "너멀",
+          "lemma": "너멀",
+          "upos": "PROPN",
+          "xpos": "NPR",
+          "original_head": 4,
+          "original_relation": "compound",
+          "head": 4,
+          "relation": "nmod"
+        },
+        {
+          "id": 2,
+          "form": "앤드루스",
+          "lemma": "앤드루스",
+          "upos": "PROPN",
+          "xpos": "NPR",
+          "original_head": 4,
+          "original_relation": "compound",
+          "head": 1,
+          "relation": "flat"
+        },
+        {
+          "id": 3,
+          "form": "UNEP",
+          "lemma": "UNEP",
+          "upos": "NOUN",
+          "xpos": "NFW",
+          "original_head": 4,
+          "original_relation": "compound",
+          "head": 4,
+          "relation": "nmod"
+        },
+        {
+          "id": 4,
+          "form": "아태국장은",
+          "lemma": "아태국장+은",
+          "upos": "NOUN",
+          "xpos": "NNC+PAU",
+          "original_head": 30,
+          "original_relation": "nsubj",
+          "head": 30,
+          "relation": "nsubj"
+        },
+        {
+          "id": 5,
+          "form": "금주",
+          "lemma": "금주",
+          "upos": "NOUN",
+          "xpos": "NNC",
+          "original_head": 6,
+          "original_relation": "compound",
+          "head": 6,
+          "relation": "compound"
+        },
+        {
+          "id": 6,
+          "form": "초",
+          "lemma": "초",
+          "upos": "NOUN",
+          "xpos": "NNX",
+          "original_head": 16,
+          "original_relation": "obl",
+          "head": 16,
+          "relation": "obl"
+        },
+        {
+          "id": 7,
+          "form": "약",
+          "lemma": "약",
+          "upos": "ADJ",
+          "xpos": "DAN",
+          "original_head": 11,
+          "original_relation": "amod",
+          "head": 11,
+          "relation": "det"
+        },
+        {
+          "id": 8,
+          "form": "1",
+          "lemma": "1",
+          "upos": "NUM",
+          "xpos": "NNU",
+          "original_head": 11,
+          "original_relation": "nummod",
+          "head": 11,
+          "relation": "nummod"
+        },
+        {
+          "id": 9,
+          "form": "천",
+          "lemma": "천",
+          "upos": "NUM",
+          "xpos": "NNU",
+          "original_head": 11,
+          "original_relation": "nummod",
+          "head": 11,
+          "relation": "nummod"
+        },
+        {
+          "id": 10,
+          "form": "200",
+          "lemma": "200",
+          "upos": "NUM",
+          "xpos": "NNU",
+          "original_head": 11,
+          "original_relation": "nummod",
+          "head": 11,
+          "relation": "nummod"
+        },
+        {
+          "id": 11,
+          "form": "군데의",
+          "lemma": "군데+의",
+          "upos": "NOUN",
+          "xpos": "NNX+PAN",
+          "original_head": 12,
+          "original_relation": "nmod",
+          "head": 12,
+          "relation": "nmod"
+        },
+        {
+          "id": 12,
+          "form": "산불이",
+          "lemma": "산불+이",
+          "upos": "NOUN",
+          "xpos": "NNC+PCA",
+          "original_head": 16,
+          "original_relation": "csubj",
+          "head": 16,
+          "relation": "nsubj"
+        },
+        {
+          "id": 13,
+          "form": "수마트라와",
+          "lemma": "수마트라+과",
+          "upos": "PROPN",
+          "xpos": "NPR+PCJ",
+          "original_head": 15,
+          "original_relation": "conj",
+          "head": 15,
+          "relation": "conj"
+        },
+        {
+          "id": 14,
+          "form": "보르네오의",
+          "lemma": "보르네오+의",
+          "upos": "PROPN",
+          "xpos": "NPR+PAN",
+          "original_head": 15,
+          "original_relation": "nmod",
+          "head": 15,
+          "relation": "nmod"
+        },
+        {
+          "id": 15,
+          "form": "칼리만탄에서",
+          "lemma": "칼리만탄+에서",
+          "upos": "PROPN",
+          "xpos": "NPR+PAD",
+          "original_head": 16,
+          "original_relation": "obl",
+          "head": 16,
+          "relation": "obl"
+        },
+        {
+          "id": 16,
+          "form": "발견됐다고",
+          "lemma": "발견+되+었+다+고",
+          "upos": "VERB",
+          "xpos": "NNC+XSV+EPF+EFN+PAD",
+          "original_head": 17,
+          "original_relation": "ccomp",
+          "head": 17,
+          "relation": "ccomp"
+        },
+        {
+          "id": 17,
+          "form": "말하고",
+          "lemma": "말하+고",
+          "upos": "VERB",
+          "xpos": "VV+ECS",
+          "original_head": 30,
+          "original_relation": "conj",
+          "head": 30,
+          "relation": "conj"
+        },
+        {
+          "id": 18,
+          "form": "이들",
+          "lemma": "이+들",
+          "upos": "PRON",
+          "xpos": "NPN+XSF",
+          "original_head": 19,
+          "original_relation": "compound",
+          "head": 19,
+          "relation": "compound"
+        },
+        {
+          "id": 19,
+          "form": "지역의",
+          "lemma": "지역+의",
+          "upos": "NOUN",
+          "xpos": "NNC+PAN",
+          "original_head": 20,
+          "original_relation": "nmod",
+          "head": 20,
+          "relation": "nmod"
+        },
+        {
+          "id": 20,
+          "form": "오염은",
+          "lemma": "오염+은",
+          "upos": "NOUN",
+          "xpos": "NNC+PAU",
+          "original_head": 29,
+          "original_relation": "csubj",
+          "head": 29,
+          "relation": "nsubj"
+        },
+        {
+          "id": 21,
+          "form": "건강에",
+          "lemma": "건강+에",
+          "upos": "NOUN",
+          "xpos": "NNC+PAD",
+          "original_head": 22,
+          "original_relation": "obl",
+          "head": 22,
+          "relation": "obl"
+        },
+        {
+          "id": 22,
+          "form": "위험한",
+          "lemma": "위험+하+은",
+          "upos": "ADJ",
+          "xpos": "NNC+XSJ+EAN",
+          "original_head": 23,
+          "original_relation": "acl",
+          "head": 23,
+          "relation": "amod"
+        },
+        {
+          "id": 23,
+          "form": "수준인",
+          "lemma": "수준+이+은",
+          "upos": "ADJ",
+          "xpos": "NNC+CO+EAN",
+          "original_head": 28,
+          "original_relation": "acl",
+          "head": 28,
+          "relation": "acl"
+        },
+        {
+          "id": 24,
+          "form": "오염기준지수",
+          "lemma": "오염+기준+지수",
+          "upos": "NOUN",
+          "xpos": "NNC+NNC+NNC",
+          "original_head": 28,
+          "original_relation": "compound",
+          "head": 28,
+          "relation": "nmod"
+        },
+        {
+          "id": 25,
+          "form": "(",
+          "lemma": "(",
+          "upos": "PUNCT",
+          "xpos": "SLQ",
+          "original_head": 26,
+          "original_relation": "punct",
+          "head": 26,
+          "relation": "punct"
+        },
+        {
+          "id": 26,
+          "form": "PSI",
+          "lemma": "PSI",
+          "upos": "NOUN",
+          "xpos": "NFW",
+          "original_head": 28,
+          "original_relation": "appos",
+          "head": 24,
+          "relation": "appos"
+        },
+        {
+          "id": 27,
+          "form": ")",
+          "lemma": ")",
+          "upos": "PUNCT",
+          "xpos": "SRQ",
+          "original_head": 26,
+          "original_relation": "punct",
+          "head": 26,
+          "relation": "punct"
+        },
+        {
+          "id": 28,
+          "form": "300을",
+          "lemma": "300+을",
+          "upos": "NUM",
+          "xpos": "NNU+PCA",
+          "original_head": 29,
+          "original_relation": "obj",
+          "head": 29,
+          "relation": "obj"
+        },
+        {
+          "id": 29,
+          "form": "넘었다고",
+          "lemma": "넘+었+다+고",
+          "upos": "VERB",
+          "xpos": "VV+EPF+EFN+PAD",
+          "original_head": 30,
+          "original_relation": "ccomp",
+          "head": 30,
+          "relation": "ccomp"
+        },
+        {
+          "id": 30,
+          "form": "지적했다",
+          "lemma": "지적+하+었+다",
+          "upos": "VERB",
+          "xpos": "NNC+XSV+EPF+EFN",
+          "original_head": 0,
+          "original_relation": "root",
+          "head": 0,
+          "relation": "root"
+        },
+        {
+          "id": 31,
+          "form": ".",
+          "lemma": ".",
+          "upos": "PUNCT",
+          "xpos": "SFN",
+          "original_head": 30,
+          "original_relation": "punct",
+          "head": 30,
+          "relation": "punct"
+        }
+      ],
+      "evidence": {
+        "source_sent_id": "310011.fid.utf8-s00002",
+        "sent_id": "penn-train-s2649",
+        "split": "train",
+        "token_id": 26,
+        "form": "PSI",
+        "head": 24,
+        "head_form": "오염기준지수",
+        "proposed_deprel": "appos",
+        "rule": "name_parenthetical_parenthetical_content__appos",
+        "group": "선행 표현의 괄호 설명",
+        "reason": "원본에서 확인한 괄호 안 명사 설명·약칭을 바로 앞 표현의 실제 핵에 연결한다. 괄호 내부 핵과 짝 부호, 외부 논항 기능을 구별한다.",
+        "dictionary": [
+          {
+            "lemma": "넘다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:넘다:1"
+            ],
+            "candidate_frame_ids": [
+              "vv:넘다:1.1.1.1",
+              "vv:넘다:1.2.1.1",
+              "vv:넘다:1.3.1.1",
+              "vv:넘다:1.3.2.1",
+              "vv:넘다:1.4.1.1",
+              "vv:넘다:1.5.1.1",
+              "vv:넘다:1.6.1.1",
+              "vv:넘다:1.7.1.1",
+              "vv:넘다:1.8.1.1",
+              "vv:넘다:1.8.2.1",
+              "vv:넘다:1.8.3.1",
+              "vv:넘다:1.8.4.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:넘다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V",
+                "sem_class": "대상성몸짓"
+              },
+              {
+                "frame_id": "vv:넘다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V",
+                "sem_class": "대상성몸짓"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "PRN",
+            "branch_category": "PRN",
+            "span": [
+              25,
+              26,
+              27
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP",
+            "parent_category": "NP",
+            "parent_span": [
+              24,
+              25,
+              26,
+              27,
+              28
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "PRN",
+            "branch_category": "PRN",
+            "span": [
+              25,
+              26,
+              27
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP",
+            "parent_category": "NP",
+            "parent_span": [
+              24,
+              25,
+              26,
+              27,
+              28
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "propbank": [],
+        "native_analysis": {
+          "lemma": "PSI",
+          "xpos": "NFW",
+          "upos": "X"
+        },
+        "head_native_analysis": {
+          "lemma": "오염+기준+지수",
+          "xpos": "NNC+NNC+NNC",
+          "upos": "NOUN"
+        },
+        "predicate_lookup_status": "available",
+        "name_parenthetical_revision": {
+          "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+          "governing_dictionary": [
+            {
+              "lemma": "넘다",
+              "status": "entry_with_frames",
+              "entry_ids": [
+                "vv:넘다:1"
+              ],
+              "candidate_frame_ids": [
+                "vv:넘다:1.1.1.1",
+                "vv:넘다:1.2.1.1",
+                "vv:넘다:1.3.1.1",
+                "vv:넘다:1.3.2.1",
+                "vv:넘다:1.4.1.1",
+                "vv:넘다:1.5.1.1",
+                "vv:넘다:1.6.1.1",
+                "vv:넘다:1.7.1.1",
+                "vv:넘다:1.8.1.1",
+                "vv:넘다:1.8.2.1",
+                "vv:넘다:1.8.3.1",
+                "vv:넘다:1.8.4.1"
+              ],
+              "example_frames": [
+                {
+                  "frame_id": "vv:넘다:1.1.1.1",
+                  "pattern": "X=N0-이 Y=N1-을 V",
+                  "sem_class": "대상성몸짓"
+                },
+                {
+                  "frame_id": "vv:넘다:1.2.1.1",
+                  "pattern": "X=N0-이 Y=N1-을 V",
+                  "sem_class": "대상성몸짓"
+                }
+              ],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "inner_dictionary": [],
+          "direct_head_dictionary": [],
+          "original_span": [
+            25,
+            26,
+            27
+          ],
+          "original_category": "PRN",
+          "lookup_normalizations": [],
+          "kind": "parenthetical_content",
+          "stdict_references": [
+            {
+              "query": "넘다",
+              "status": "verified_entries",
+              "references": [
+                {
+                  "word_no": 411046,
+                  "headword": "넘다",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=411046&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 527403
+                },
+                {
+                  "word_no": 411046,
+                  "headword": "넘다",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=411046&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 517937
+                },
+                {
+                  "word_no": 411046,
+                  "headword": "넘다",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=411046&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 521420
+                },
+                {
+                  "word_no": 411046,
+                  "headword": "넘다",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=411046&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 522156
+                },
+                {
+                  "word_no": 411046,
+                  "headword": "넘다",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=411046&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 522414
+                },
+                {
+                  "word_no": 411046,
+                  "headword": "넘다",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=411046&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 522451
+                },
+                {
+                  "word_no": 411046,
+                  "headword": "넘다",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=411046&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 518027
+                },
+                {
+                  "word_no": 411046,
+                  "headword": "넘다",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=411046&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 521441
+                },
+                {
+                  "word_no": 411046,
+                  "headword": "넘다",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=411046&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": null
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "extra_construction": []
     },
     {
       "id": "316001-s00044-t27",
@@ -21608,8 +22978,8 @@
           "xpos": "NPR",
           "original_head": 20,
           "original_relation": "conj",
-          "head": 20,
-          "relation": "flat"
+          "head": 28,
+          "relation": "nmod"
         },
         {
           "id": 20,
@@ -21619,7 +22989,7 @@
           "xpos": "NPR",
           "original_head": 21,
           "original_relation": "conj",
-          "head": 28,
+          "head": 19,
           "relation": "flat"
         },
         {
@@ -21761,12 +23131,12 @@
         "split": "dev",
         "token_id": 20,
         "form": "나이스",
-        "head": 28,
-        "head_form": "태평양국장이",
+        "head": 19,
+        "head_form": "휴버트",
         "proposed_deprel": "flat",
-        "rule": "open_head_name_scope__flat",
-        "group": "인명·직함·약칭",
-        "reason": "원본 NP-SBJ의 휴버트 나이스는 한 인명이고 전 IMF 아시아·태평양국장은 그 직함이다. 인명을 관형사 전에 붙이지 않고 현재 직함 핵 태평양국장이에 flat으로 연결한다.",
+        "rule": "name_parenthetical_entity_internal__flat",
+        "group": "개체명 내부 flat",
+        "reason": "원본의 한 개체명 범위를 첫 성분의 기술적 핵과 내부 flat으로 표현한다. 국가·기관 소속 및 직함은 명칭 내부와 구별하고 외부 문법 기능을 유지한다.",
         "dictionary": [
           {
             "lemma": "전망하다",
@@ -21861,11 +23231,84 @@
           "upos": "PROPN"
         },
         "head_native_analysis": {
-          "lemma": "태평양+국장+이",
-          "xpos": "NPR+NNC+PCA",
-          "upos": "NOUN"
+          "lemma": "휴버트",
+          "xpos": "NPR",
+          "upos": "PROPN"
         },
         "predicate_lookup_status": "available",
+        "name_parenthetical_revision": {
+          "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+          "governing_dictionary": [
+            {
+              "lemma": "전망하다",
+              "status": "entry_with_frames",
+              "entry_ids": [
+                "vv:전망하다:1"
+              ],
+              "candidate_frame_ids": [
+                "vv:전망하다:1.1.1.1",
+                "vv:전망하다:1.1.2.1"
+              ],
+              "example_frames": [
+                {
+                  "frame_id": "vv:전망하다:1.1.1.1",
+                  "pattern": "X=N0-이 Y=N1-을 ADV V",
+                  "sem_class": "결과행위"
+                },
+                {
+                  "frame_id": "vv:전망하다:1.1.2.1",
+                  "pattern": "X=N0-이 Y=S1-다고 V",
+                  "sem_class": "결과행위"
+                }
+              ],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "inner_dictionary": [],
+          "direct_head_dictionary": [],
+          "original_span": [
+            20
+          ],
+          "original_category": "@25",
+          "lookup_normalizations": [],
+          "kind": "entity_internal",
+          "stdict_references": [
+            {
+              "query": "전망하다",
+              "status": "verified_entries",
+              "references": [
+                {
+                  "word_no": 296412,
+                  "headword": "전망-하다 1",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=296412&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": null
+                },
+                {
+                  "word_no": 296424,
+                  "headword": "전망-하다 2",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=296424&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 21050
+                },
+                {
+                  "word_no": 296424,
+                  "headword": "전망-하다 2",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=296424&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 53536
+                },
+                {
+                  "word_no": 474937,
+                  "headword": "전망-하다 3",
+                  "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=474937&searchKeywordTo=3",
+                  "pos": "「동사」",
+                  "sense_example_id": 360385
+                }
+              ]
+            }
+          ]
+        },
         "open_head_rejudgment": {
           "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
           "governing_dictionary": [
@@ -22493,8 +23936,8 @@
           "xpos": "NPR",
           "original_head": 20,
           "original_relation": "conj",
-          "head": 20,
-          "relation": "flat"
+          "head": 28,
+          "relation": "nmod"
         },
         {
           "id": 20,
@@ -22504,7 +23947,7 @@
           "xpos": "NPR",
           "original_head": 21,
           "original_relation": "conj",
-          "head": 28,
+          "head": 19,
           "relation": "flat"
         },
         {
@@ -23322,8 +24765,8 @@
           "xpos": "NPR",
           "original_head": 20,
           "original_relation": "conj",
-          "head": 20,
-          "relation": "flat"
+          "head": 28,
+          "relation": "nmod"
         },
         {
           "id": 20,
@@ -23333,7 +24776,7 @@
           "xpos": "NPR",
           "original_head": 21,
           "original_relation": "conj",
-          "head": 28,
+          "head": 19,
           "relation": "flat"
         },
         {
@@ -26775,8 +28218,8 @@
           "xpos": "NPR",
           "original_head": 4,
           "original_relation": "compound",
-          "head": 4,
-          "relation": "nmod"
+          "head": 1,
+          "relation": "flat"
         },
         {
           "id": 3,
@@ -26852,7 +28295,7 @@
           "xpos": "NNC",
           "original_head": 12,
           "original_relation": "appos",
-          "head": 12,
+          "head": 7,
           "relation": "nmod"
         },
         {

@@ -43,7 +43,7 @@ PREFERRED={'obj':[('302001.fid.utf8-s00027',3)],'ccomp': [('302002.fid.utf8-s000
  'conj': [('302005.fid.utf8-s00004', 1), ('306003.fid.utf8-s00020', 5)],
  'punct': [('302005.fid.utf8-s00004', 4), ('303002.fid.utf8-s00031', 7), ('302002.fid.utf8-s00014', 5)],
  'nmod': [('303006.fid.utf8-s00030', 17), ('308009.fid.utf8-s00019', 1), ('306000.fid.utf8-s00038', 13)],
- 'flat': [('307010.fid.utf8-s00024', 1), ('316009.fid.utf8-s00001', 20)],
+ 'flat': [('310011.fid.utf8-s00002',2),('307010.fid.utf8-s00024', 1), ('316009.fid.utf8-s00001', 20)],
  'root': [('303002.fid.utf8-s00031', 6)],
  'det': [('316009.fid.utf8-s00001', 21), ('307010.fid.utf8-s00024', 3)],
  'fixed': [('309009.fid.utf8-s00030', 6)],
@@ -58,8 +58,8 @@ PREFERRED={'obj':[('302001.fid.utf8-s00027',3)],'ccomp': [('302002.fid.utf8-s000
  'nummod': [('303001.fid.utf8-s00022', 14)],
  'cop': [('303003.fid.utf8-s00003', 14)],
  'nsubj': [('303000.fid.utf8-s00051', 3),('320001.fid.utf8-s00018',13)],
- 'appos': [('316009.fid.utf8-s00001', 24), ('308004.fid.utf8-s00015', 15)]}
-BUNDLES={('320001.fid.utf8-s00018',13):[10,13,17,21,23,25],('302001.fid.utf8-s00027',3):[3,4,7,8,9],('310004.fid.utf8-s00001', 4): [4, 6, 8],
+ 'appos': [('310011.fid.utf8-s00002',26),('316009.fid.utf8-s00001', 24), ('308004.fid.utf8-s00015', 15)]}
+BUNDLES={('310011.fid.utf8-s00002',2):[1,2,3,4],('310011.fid.utf8-s00002',26):[24,25,26,27,28],('320001.fid.utf8-s00018',13):[10,13,17,21,23,25],('302001.fid.utf8-s00027',3):[3,4,7,8,9],('310004.fid.utf8-s00001', 4): [4, 6, 8],
  ('302002.fid.utf8-s00029', 10): [7, 8, 9, 10],
  ('303001.fid.utf8-s00022', 14): [14, 15, 18],
  ('303003.fid.utf8-s00003', 14): [14, 16],
@@ -88,7 +88,7 @@ BUNDLES={('320001.fid.utf8-s00018',13):[10,13,17,21,23,25],('302001.fid.utf8-s00
 def portable(e):
  keep=['source_sent_id','sent_id','split','token_id','form','head','head_form','proposed_deprel','rule','group','reason','dictionary','dictionary_case_bindings','constituency','propbank','native_analysis','head_native_analysis','predicate_lookup_status']
  z={k:e[k] for k in keep if k in e}
- for typ in ['coordination_star_revision','detached_function_revision','klue_policy_transfer_revision','separated_marker_revision','open_head_rejudgment','residual_rejudgment','quotation_rejudgment','auxiliary_rejudgment','recipient_rejudgment','auxiliary_policy_adoption']:
+ for typ in ['name_parenthetical_revision','coordination_star_revision','detached_function_revision','klue_policy_transfer_revision','separated_marker_revision','open_head_rejudgment','residual_rejudgment','quotation_rejudgment','auxiliary_rejudgment','recipient_rejudgment','auxiliary_policy_adoption']:
   if not e.get(typ):continue
   p=e[typ];z[typ]={k:p[k] for k in ['dictionary_frame_status','governing_dictionary','inner_dictionary','direct_head_dictionary','original_span','original_category','selected_frame_evidence','lookup_normalizations','kind'] if k in p}
   refs=[]
